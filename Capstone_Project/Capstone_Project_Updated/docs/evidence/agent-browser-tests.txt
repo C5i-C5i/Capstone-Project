@@ -1,0 +1,42 @@
+Command: python -B scripts/verify_bot_browser.py
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51416)
+Traceback (most recent call last):
+  File "C:\Users\narasimha.murthy\AppData\Local\Programs\Python\Python315\Lib\socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\narasimha.murthy\AppData\Local\Programs\Python\Python315\Lib\socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\narasimha.murthy\AppData\Local\Programs\Python\Python315\Lib\socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\narasimha.murthy\AppData\Local\Programs\Python\Python315\Lib\http\server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\narasimha.murthy\AppData\Local\Programs\Python\Python315\Lib\http\server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\narasimha.murthy\AppData\Local\Programs\Python\Python315\Lib\socket.py", line 738, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+Traceback (most recent call last):
+  File "D:\narasimha.murthy-OneDrive\OneDrive - Course5 Intelligence Limted\New folder\Desktop\Capstone Project\Capstone Project\scripts\verify_bot_browser.py", line 189, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "D:\narasimha.murthy-OneDrive\OneDrive - Course5 Intelligence Limted\New folder\Desktop\Capstone Project\Capstone Project\scripts\verify_bot_browser.py", line 154, in main
+    result=subprocess.run(command,capture_output=True,text=True,encoding='utf-8',
+        errors='replace',timeout=55,creationflags=subprocess.CREATE_NO_WINDOW)
+  File "C:\Users\narasimha.murthy\AppData\Local\Programs\Python\Python315\Lib\subprocess.py", line 671, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\narasimha.murthy\AppData\Local\Programs\Python\Python315\Lib\subprocess.py", line 1395, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\narasimha.murthy\AppData\Local\Programs\Python\Python315\Lib\subprocess.py", line 1830, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe', '--headless', '--disable-gpu', '--no-first-run', '--no-default-browser-check', '--disable-background-networking', '--user-data-dir=C:\\Users\\NARASI~1.MUR\\AppData\\Local\\Temp\\capstone-widget-x38_ztna\\browser-supported', '--dump-dom', '--virtual-time-budget=12000', 'http://127.0.0.1:50263/browser-tests']' timed out after 55 seconds
+
+Exit status: 1

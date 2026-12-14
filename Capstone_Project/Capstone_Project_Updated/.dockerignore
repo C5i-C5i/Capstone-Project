@@ -1,0 +1,16 @@
+**
+!Dockerfile
+!src/
+!src/survey_agent/
+!src/survey_agent/*.py
+!contracts/
+!contracts/*.json
+!scripts/
+!scripts/healthcheck.py
+!scripts/smoke.py
+# Explicit exclusions in addition to the allowlist above.
+.env
+.env.*
+**/.env
+**/.env.*
+dist/

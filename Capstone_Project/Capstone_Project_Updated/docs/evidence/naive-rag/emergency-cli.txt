@@ -1,0 +1,13 @@
+{
+  "outcome": "emergency",
+  "answer": "Seek immediate help from local emergency services and qualified clinical staff. This synthetic policy demonstration cannot assess or manage emergencies.",
+  "citations": [],
+  "contexts": [],
+  "synthetic": true,
+  "request_id": "cba49bcf8d7847daa4a88d5dd70faab1",
+  "latency_ms": {
+    "total": 0.145
+  }
+}
+
+Actual exit: 0

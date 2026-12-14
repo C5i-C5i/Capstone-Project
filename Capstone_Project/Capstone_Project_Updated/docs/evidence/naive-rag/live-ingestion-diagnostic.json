@@ -1,0 +1,11 @@
+{
+  "synthetic_only": true,
+  "transport_events": [
+    {
+      "type": "HTTPError",
+      "http_status": 401
+    }
+  ],
+  "outcome": "failed",
+  "category": "ValueError"
+}

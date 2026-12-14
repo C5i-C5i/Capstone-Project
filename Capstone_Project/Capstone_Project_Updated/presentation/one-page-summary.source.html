@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>AI-Powered Data Agent — One-page summary</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#1d1633;font-size:8.8pt;line-height:1.3}
+.page{width:210mm;height:297mm;padding:10mm 13mm 10mm;position:relative;overflow:hidden}
+header{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(120deg,#2a1466,#6d3fe0);color:#fff;border-radius:10px;padding:10px 16px}
+header h1{margin:0;font-size:18pt;letter-spacing:-.3px}header p{margin:2px 0 0;font-size:9pt;color:#e3d9ff}
+header img{height:40px}
+h2{font-size:9.5pt;letter-spacing:.14em;text-transform:uppercase;color:#5b21b6;margin:8px 0 4px;border-bottom:1.5px solid #e4dcfb;padding-bottom:3px}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:5px 12px;margin-top:4px}
+.n{border:1.2px solid #8b5cf6;background:#f6f2ff;border-radius:6px;padding:3px 6px;font-size:7.8pt;position:relative}
+.n b{display:block;color:#3b1d8f;font-size:8.8pt}
+.n.u{border-style:dashed;border-color:#d99a00;background:#fff8e6}.n.u b{color:#8a5a00}
+.n.d{border-style:dashed;background:#fff}
+.n:not(:nth-child(5n)):after{content:"›";position:absolute;right:-10px;top:50%;transform:translateY(-55%);color:#8b5cf6;font-weight:bold;font-size:12pt}
+.band{background:#efe9ff;border:1.2px dashed #8b5cf6;border-radius:8px;padding:4px 6px 6px;margin-top:6px}
+.band .t{font-size:7.6pt;font-weight:bold;letter-spacing:.12em;color:#5b21b6;margin-bottom:3px}
+.flow.b{margin-top:2px}.flow.b .n{background:#fff}
+.cap{font-size:8pt;color:#5a4f7c;margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:7.9pt}
+th{background:#2a1466;color:#fff;text-align:left;padding:4px 6px;font-size:8pt;letter-spacing:.06em}
+td{padding:3px 6px;border-bottom:1px solid #e4dcfb;vertical-align:top}
+td:first-child{font-weight:bold;color:#3b1d8f;width:19%}tr:nth-child(even) td{background:#faf8ff}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ul{margin:0;padding-left:14px}li{margin:0 0 2px}
+.risk li::marker{color:#c2253a}
+.foot{position:absolute;left:13mm;right:13mm;bottom:7mm;font-size:7.6pt;color:#6b6190;border-top:1px solid #e4dcfb;padding-top:4px;display:flex;justify-content:space-between}
+</style></head><body><div class="page">
+<header><div><h1>AI-Powered Data Agent</h1><p>Project 34 · Architecture, trade-offs and limitations · Synthetic survey analytics prototype</p></div><img src="../assets/brand/C5i_logo_Full_White.png"></header>
+
+<h2>1 · Architecture: the model proposes, code decides</h2>
+<div class="flow">
+<div class="n"><b>Analyst</b>Plain-language question, survey / month / region</div>
+<div class="n"><b>Local UI</b>Dashboard + “Ask your data” popup</div>
+<div class="n"><b>Python HTTP API</b>Basic auth · CSP nonce · origin check</div>
+<div class="n"><b>Orchestrator</b>Question, scope and approved catalog</div>
+<div class="n u"><b>Responses API</b>Untrusted: returns metric ID + typed params only</div>
+</div>
+<div class="band"><div class="t">CODE-OWNED TRUST BOUNDARY</div>
+<div class="flow b">
+<div class="n"><b>Closed validation</b>Unknown metric / field is rejected</div>
+<div class="n"><b>Approved catalog</b>7 owner-approved versions + journal</div>
+<div class="n"><b>Compiler</b>Finite, code-owned SQL templates</div>
+<div class="n"><b>SQL guard</b>Binds, authorizer, limits</div>
+<div class="n"><b>SQLite, read-only</b>Synthetic snapshot, seed 42</div>
+</div></div>
+<div class="flow" style="margin-top:6px">
+<div class="n"><b>Result bundle</b>Values + definition, filters, SQL, snapshot</div>
+<div class="n"><b>Shared renderer</b>One result feeds every view</div>
+<div class="n"><b>Answer · chart · report</b>Rendered from the same bundle</div>
+<div class="n d"><b>Data owner CLI</b>Approves exact versions (offline)</div>
+<div class="n d"><b>Seeded generator</b>Builds the snapshot (offline)</div>
+</div>
+<p class="cap">The model never returns SQL, numbers or approvals. Code computes from integer operands and exact fractions (HALF_UP once), so chat, charts and reports cannot disagree. A separate optional document-Q&amp;A mode (Streamlit, Chroma) is off the metric path.</p>
+
+<h2>2 · Trade-offs</h2>
+<table><tr><th>Decision</th><th>Chosen</th><th>Rejected</th><th>Why</th></tr>
+<tr><td>SQL authority</td><td>Approved templates with binds, authorizer, read-only connection</td><td>Model-written SQL; keyword blacklist</td><td>A valid SELECT does not make a metric approved; templates are finite and testable.</td></tr>
+<tr><td>Model use</td><td>Responses API proposing a closed metric ID</td><td>Agents SDK, MCP, Apps SDK, Realtime</td><td>Finite workflow; extra moving parts add risk without a stated need. Not claimed as implemented.</td></tr>
+<tr><td>Knowledge</td><td>Structured, versioned, owner-approved catalog</td><td>RAG for metric meaning</td><td>Retrieval cites sources but cannot approve or calculate; kept as a separate mode.</td></tr>
+<tr><td>Stack</td><td>Python stdlib, SQLite, Docker, GitHub Actions</td><td>Chart / UI frameworks, extra packages</td><td>Only the authorised tools; nothing added to the core path.</td></tr>
+<tr><td>Evidence</td><td>Deterministic oracle plus separately labelled live smoke cases</td><td>Editing oracles to go green; calling dev cases “held-out”</td><td>A pass only means something if the expected answers are independent.</td></tr></table>
+
+<h2>3 · Results at a glance (dated, with run type)</h2>
+<div class="cols"><ul>
+<li><b>Deterministic (Nov 11):</b> 40/40 exact answers, 18/18 refusals, 5/5 clarifications, 7/7 approvals, 140/140 chart and report figures, 35/35 planted SQL attacks blocked, 5/5 valid kept.</li>
+<li><b>Live:</b> five smoke cases passed (three answers, one causal refusal, one clarification).</li></ul>
+<ul><li><b>Not yet shown:</b> 100-request p95 (target ≤ 15 s), blocked merge, current-build deployment, analyst baseline.</li>
+<li><b>Latest recorded full suite:</b> 342 tests, 8 failures, 1 error (open defect).</li></ul></div>
+
+<h2>4 · Limitations and residual risk</h2>
+<div class="cols"><div><ul>
+<li>Synthetic, frozen snapshot (Jan–Sep 2026): 800 participants, 2,400 invitations, 1,800 responses.</li>
+<li>Seven approved metric versions; descriptive answers only. No causes, forecasts or writes.</li>
+<li>Single trusted local operator: no SSO, multi-tenant isolation or hosted scheduler.</li>
+<li>Guided examples are “No model call” controls, not AI evidence. Voice is browser-dependent.</li></ul></div>
+<div><ul class="risk">
+<li>A credential found in the source archive must be revoked; use a scoped key from a secret manager.</li>
+<li>No current security scan, effective branch rules or real blocked merge on record.</li>
+<li>Docker rollback evidence is historical (Nov 6); the current snapshot is not redeployed.</li>
+<li>No measured business impact: no time-saved or ROI claim is made.</li></ul></div></div>
+
+<h2>5 · Path to production</h2>
+<p style="margin:0">Revoke and replace the key → fix and rerun the full suite → measure against an analyst baseline (100 live requests, p95, cost) → enforce the CI gate with a demonstrated blocked merge → deploy the exact commit to non-production and rehearse rollback → add SSO, per-user authorisation and a data-owner process for real data.</p>
+<div class="foot"><span>Sources: docs/architecture.md, docs/capstone-readiness.md, docs/limitations.md, eval summaries</span><span>C5i · Synthetic data only</span></div>
+</div></body></html>

@@ -1,0 +1,25 @@
+Command: .venv\Scripts\python.exe -B -m unittest discover -s tests -p test_naive_rag*.py -k test_real_chroma_top_four_known_vectors
+F
+======================================================================
+FAIL: test_real_chroma_top_four_known_vectors (test_naive_rag_integration.NaiveIntegrationTests.test_real_chroma_top_four_known_vectors)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\narasimha.murthy-OneDrive\OneDrive - Course5 Intelligence Limted\New folder\Desktop\Capstone Project\Capstone Project\tests\test_naive_rag_integration.py", line 13, in test_real_chroma_top_four_known_vectors
+    with self.assertRaises(ValueError):retrieve('Synthetic',FakeCollection(),FakeEmbedder())
+                                       ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\narasimha.murthy-OneDrive\OneDrive - Course5 Intelligence Limted\New folder\Desktop\Capstone Project\Capstone Project\tests\naive_support.py", line 17, in <lambda>
+    return lambda *a,**k: observed(test,MissingBehavior('naive_rag.'+module+'.'+name))
+                          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\narasimha.murthy-OneDrive\OneDrive - Course5 Intelligence Limted\New folder\Desktop\Capstone Project\Capstone Project\tests\behavior_support.py", line 45, in observed
+    test.assertNotIsInstance(result, MissingBehavior,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+                             f"Missing required behavior: {getattr(result, 'capability', '')}; no application implementation exists for this boundary")
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: MissingBehavior(capability='naive_rag.retrieval.retrieve') is an instance of <class 'behavior_support.MissingBehavior'> : Missing required behavior: naive_rag.retrieval.retrieve; no application implementation exists for this boundary
+
+----------------------------------------------------------------------
+Ran 1 test in 0.054s
+
+FAILED (failures=1)
+
+Exit status: 1

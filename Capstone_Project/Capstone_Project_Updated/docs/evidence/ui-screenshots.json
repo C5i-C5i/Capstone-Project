@@ -1,0 +1,19 @@
+{
+  "browser": "Installed Edge headless",
+  "viewport": "1440x1100",
+  "source": "actual HTTP HTML snapshots, rendered locally",
+  "runs": [
+    {
+      "snapshot": "ui-before.html",
+      "image": "ui-before.png",
+      "exit": 0,
+      "created": true
+    },
+    {
+      "snapshot": "ui-after.html",
+      "image": "ui-after.png",
+      "exit": 0,
+      "created": true
+    }
+  ]
+}

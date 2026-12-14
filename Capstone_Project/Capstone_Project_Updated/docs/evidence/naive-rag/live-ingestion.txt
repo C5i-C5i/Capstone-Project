@@ -1,0 +1,3 @@
+{"error": "Operation failed. Check private configuration, installed dependencies and synthetic provenance. No fallback was used."}
+
+Actual exit: 1

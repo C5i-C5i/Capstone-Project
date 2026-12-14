@@ -1,0 +1,8 @@
+Command: D:\narasimha.murthy-OneDrive\OneDrive - Course5 Intelligence Limted\New folder\Desktop\Capstone Project\Capstone Project\.venv\Scripts\python.exe -B -m unittest discover -s tests -p test_naive_rag*.py -k GenerationTests
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.313s
+
+OK
+
+Exit status: 0

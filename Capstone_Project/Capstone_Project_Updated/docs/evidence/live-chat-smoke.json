@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "kind": "single_live_chat_smoke",
+  "configured_model": "gpt-6-luna",
+  "requests": 1,
+  "http_status": 200,
+  "outcome": "answer",
+  "exact": true,
+  "request_id": "request-13a26b65cd3340d3b35838c39f0a6f23",
+  "client_seconds": 3.4620801999699324
+}

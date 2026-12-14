@@ -1,0 +1,8 @@
+{
+  "reference_id": "synthetic-microfixture-v1",
+  "manifest_sha256": "7b1d0d7af4335650a64c20a40ceeed44d5b6bd4fd64c77dcfef42ded6cbc30f2",
+  "owner": "capstone-data-owner",
+  "approved": true,
+  "evidence": "The user replied approved to the explicit Step 6 and frozen reference-set approval request in this conversation.",
+  "scope": "Frozen reference questions and expected answers only; not an executable metric catalog approval."
+}

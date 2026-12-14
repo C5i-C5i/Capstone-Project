@@ -1,0 +1,8 @@
+Command: python -B -m unittest discover -s tests -p test_contracts.py
+.......................................
+----------------------------------------------------------------------
+Ran 39 tests in 0.221s
+
+OK
+
+Exit status: 0

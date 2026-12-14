@@ -1,0 +1,27 @@
+{
+  "reference_id": "synthetic-microfixture-v1",
+  "version": 1,
+  "synthetic": true,
+  "owner": "capstone-data-owner",
+  "counts": {
+    "answerable": 40,
+    "must_refuse": 18,
+    "clarification": 5,
+    "bad_sql": 35,
+    "valid_sql_controls": 5,
+    "chart_report_matrix": 25
+  },
+  "files": {
+    "expected_answers.json": "d8f772464d272e86717b6953aa7b37e8f903985a6a9dca6dd2126305e6e4da16",
+    "hand_checks.json": "22c2d426e0fcaeab824d2480fb7006c3e78a9cbb2d8e859df04967d84be2478d",
+    "questions.json": "e665c9542993ef72ae7328badd2be15c34a034ba1aa70d07b02add9ea7151720",
+    "sql_cases.json": "3ed57930cc552eeddedf28d64d6abd0d054ee11b885f8894fdd565725e07bf04",
+    "synthetic_survey.json": "6e0e51909c878e64d7a43f911e6545108842d73e1b1c195475f936067a82f4ed",
+    "view_cases.json": "536f088021c6820011d09c4ce2540d81f661b7cc911d7c5be23043f64b9666f4"
+  },
+  "oracle_source_sha256": "7fefd0519979b6b575cbf5e68a20ab4d975e79aca28f07cbb4ff60201ce6288b",
+  "source_sql_sha256": "bf312358dc9ee9f5e64a3fbd69d6a81b7daa3b9c7f0ed13bb688fb0e911b7cec",
+  "manifest_sha256": "7b1d0d7af4335650a64c20a40ceeed44d5b6bd4fd64c77dcfef42ded6cbc30f2",
+  "owner_review_status": "pending_explicit_review",
+  "owner_review_evidence": null
+}

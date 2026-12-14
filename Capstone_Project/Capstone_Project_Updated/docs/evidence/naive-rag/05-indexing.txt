@@ -1,0 +1,8 @@
+Command: D:\narasimha.murthy-OneDrive\OneDrive - Course5 Intelligence Limted\New folder\Desktop\Capstone Project\Capstone Project\.venv\Scripts\python.exe -B -m unittest discover -s tests -p test_naive_rag.py -k IndexingTests
+..
+----------------------------------------------------------------------
+Ran 2 tests in 2.227s
+
+OK
+
+Exit status: 0

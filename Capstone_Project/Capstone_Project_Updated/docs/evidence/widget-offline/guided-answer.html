@@ -1,0 +1,274 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI-Powered Data Agent | Analytics</title><style>
+*{box-sizing:border-box}body{font:15px/1.6 'Segoe UI',system-ui,sans-serif;margin:0;color:#233143;background:#f3f5f9}
+a{color:#5144ca;text-decoration:none}a:hover{text-decoration:underline}h1,h2,h3,p{margin-top:0}h1{font-size:30px;line-height:1.25;letter-spacing:-.8px}h2{font-size:19px;letter-spacing:-.3px}h3{font-size:15px}small,.muted{color:#758094}small{font-size:12px}
+.shell{display:grid;grid-template-columns:228px minmax(0,1fr);min-height:100vh}.sidebar{background:#141b30;color:#c3c9dd;padding:29px 21px;display:flex;flex-direction:column;gap:30px}.brand{display:flex;align-items:center;gap:11px;color:white;font-size:20px;font-weight:650;letter-spacing:-.6px}.brand-mark{background:#8575ff;color:white;display:inline-grid;place-items:center;border-radius:11px;width:37px;height:37px;font-size:23px}.brand small{display:block;font-weight:400;color:#939bb5;font-size:10px;letter-spacing:1.7px}.sidebar nav{display:grid;gap:9px}.sidebar nav a{display:block;color:#b9c2d9;padding:11px 14px;border-radius:8px;font-size:14px}.sidebar nav a.active{background:#302b51;color:#d3c9ff}.sidebar-foot{margin-top:auto;border-top:1px solid #30374b;padding-top:20px;font-size:12px}.sidebar-foot strong{color:#eef0fa;display:block}.workspace{min-width:0}.topbar{height:73px;background:white;border-bottom:1px solid #e6eaf1;display:flex;align-items:center;justify-content:space-between;padding:0 38px;font-size:13px;color:#7d8797}.topbar strong{color:#39455b}.avatar{background:#eeeafb;color:#6b58c9;border-radius:50%;padding:9px;font-size:12px;font-weight:650}.main{max-width:1450px;margin:auto;padding:33px 38px}.heading{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:23px}.eyebrow{text-transform:uppercase;font-size:10px;letter-spacing:1.8px;font-weight:700;color:#8976c4;margin-bottom:8px}.heading p{color:#7a8497;margin-bottom:0}.badge{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;border-radius:20px;padding:5px 11px;background:#f0edf9;color:#7965bc}.badge.green{background:#eaf7f1;color:#258365}.synthetic{background:#fff8e9;border:1px solid #f1e2b8;color:#8c713d;padding:11px 16px;border-radius:9px;font-size:12px;margin-bottom:24px}.grid{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(270px,1fr);gap:23px;align-items:start}.card{background:white;border:1px solid #e5e9f0;border-radius:13px;box-shadow:0 3px 14px #202c4811;margin-bottom:23px;overflow:hidden}.card-head{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #edf0f5;padding:20px 23px}.card-head h2{margin:0}.card-body{padding:23px}.intro{display:flex;gap:14px;margin-bottom:24px}.agent-icon{flex-shrink:0;border-radius:12px;background:#f0edff;color:#7462d5;display:grid;place-items:center;width:45px;height:45px;font-size:23px}.intro h3{margin:0 0 5px;font-size:17px}.intro p{color:#7d8799;font-size:13px;margin:0}.example{border:1px solid #e7e8f0;border-radius:8px;background:#fafaff;display:block;padding:12px 14px;color:#60657b;margin:9px 0;font-size:12px}.example:hover{background:#f1efff;text-decoration:none;border-color:#c7bff2}label{font-weight:600;font-size:12px;display:block;margin-bottom:9px}textarea{width:100%;resize:vertical;min-height:112px;border:1px solid #dce0ea;border-radius:9px;padding:15px;font:14px/1.6 inherit;background:#fcfcfe;color:#253147}textarea:focus{outline:3px solid #e9e3ff;border-color:#9b8de3}.composer-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:13px}button,.button{background:#7762d8;color:white;border:0;border-radius:8px;padding:11px 20px;font:600 13px inherit;cursor:pointer;display:inline-block}button:hover,.button:hover{background:#6350bd;text-decoration:none}.empty{text-align:center;padding:24px 15px}.empty .empty-icon{display:block;font-size:27px;color:#a396d9;margin-bottom:9px}.empty h3{margin-bottom:6px}.empty p{font-size:12px;color:#8791a2;margin:0 auto;max-width:285px}.status-row,.metric-row{display:flex;justify-content:space-between;gap:13px;padding:12px 0;border-bottom:1px solid #eff1f6;font-size:12px}.status-row:last-child,.metric-row:last-child{border:0}.metric-row strong{display:block;font-size:12px;color:#43516b}.metric-row small{font-size:10px}.status-dot{color:#2ca27a}.warning{color:#b38a38}.hint{background:#f6f5fc;border-radius:9px;padding:14px;font-size:12px;color:#8a80a6}.report-link{display:block;padding:15px 0;border-bottom:1px solid #edf0f5}.report-link strong{display:block;font-size:13px}.report-link small{font-size:11px}.result-panel{padding:24px}.result-panel h1{font-size:23px}.result-panel>p{font-size:13px}.outcome{padding:21px;border-radius:9px;background:#f5f3fc;border-left:3px solid #917ddb}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:20px 0;background:white;font-size:12px;display:block;overflow-x:auto}th,td{border-bottom:1px solid #e8ecf3;padding:13px;text-align:left}th{color:#77839a;background:#f8f9fc;font-weight:600}caption{text-align:left;padding:9px;color:#66728c}svg{width:100%;max-height:300px;background:white;border:1px solid #edf0f6;border-radius:9px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f6fb;padding:16px;border-radius:9px;font-size:12px}details{margin:15px 0}summary{cursor:pointer;color:#6b61ac;font-size:12px}.footer{padding-top:5px;font-size:11px;color:#98a0af;display:flex;justify-content:space-between;gap:12px}
+@media(max-width:1050px){.shell{grid-template-columns:190px minmax(0,1fr)}.main{padding:25px}.topbar{padding:0 25px}.grid{grid-template-columns:1fr}.sidebar{padding:25px 15px}}@media(max-width:650px){.shell{display:block}.sidebar{padding:16px}.sidebar nav{display:flex;gap:5px;overflow:auto}.sidebar nav a{white-space:nowrap;padding:7px 11px}.sidebar-foot{display:none}.sidebar{gap:16px}.topbar{height:57px;padding:0 19px}.main{padding:22px 16px}.heading{display:block}.heading .badge{margin-top:14px}h1{font-size:25px}.card-body,.card-head{padding:18px}.composer-footer{align-items:flex-end}.footer{display:block}}
+</style></head><body><style>
+html{scroll-behavior:smooth}body{font:13px/1.45 "Segoe UI",Arial,sans-serif;background:#f1f1f1;color:#323130;margin:0}a{color:#1468a0}button,input,textarea,select{font:inherit}button{background:#f2c811;color:#252423;border:1px solid #d6b315;border-radius:3px;padding:8px 14px;font-weight:600}button:hover{background:#e3ba00}a:focus-visible,button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #3885c7;outline-offset:3px}
+.bi-header{height:46px;display:flex;align-items:center;justify-content:space-between;background:#252423;color:#fff;padding:0 19px;gap:15px}.bi-brand{font-size:15px;font-weight:600;color:white;display:flex;align-items:center;gap:11px}.bi-mark{display:flex;align-items:flex-end;gap:3px;height:23px}.bi-mark i{display:block;width:5px;background:#f2c811;border-radius:1px}.bi-mark i:nth-child(1){height:11px}.bi-mark i:nth-child(2){height:18px}.bi-mark i:nth-child(3){height:23px}.header-meta{display:flex;align-items:center;gap:18px;font-size:11px;color:#d6d5d3}.header-meta a{color:#eee}.user-dot{border:1px solid #777;border-radius:50%;padding:5px;font-size:10px}.bi-layout{display:grid;grid-template-columns:54px minmax(0,1fr);min-height:calc(100vh - 46px)}.bi-rail{background:#fafafa;border-right:1px solid #dedede;padding-top:12px;display:flex;flex-direction:column;gap:9px;align-items:center}.bi-rail a{width:53px;height:44px;display:grid;place-items:center;color:#686665;border-left:3px solid transparent}.bi-rail a.selected{color:#252423;background:#fff4c3;border-color:#d5ae00}.bi-rail svg{width:20px;height:20px;border:0;background:transparent;border-radius:0}.bi-workspace{min-width:0}.bi-ribbon{background:white;border-bottom:1px solid #dadada;display:flex;justify-content:space-between;align-items:center;padding:0 22px;min-height:45px;gap:16px}.bi-tabs{display:flex;gap:24px;align-items:stretch}.bi-tabs a{padding:13px 0 10px;color:#605e5c;font-size:12px;border-bottom:3px solid transparent}.bi-tabs a.active{border-color:#e5bd00;color:#252423;font-weight:600}.ribbon-action{font-size:11px;white-space:nowrap}.bi-main{padding:20px 24px 12px;max-width:1900px;margin:auto}.bi-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px}.bi-heading h1{font-size:23px;letter-spacing:-.5px;margin:0 0 4px}.bi-heading p{font-size:11px;color:#777;margin:0}.synthetic-tag{font-size:10px;letter-spacing:.35px;background:#fff6d6;color:#826b17;border:1px solid #eadc9c;padding:5px 8px;border-radius:3px;white-space:nowrap}.bi-body{display:grid;grid-template-columns:minmax(0,1fr) 218px;gap:18px;align-items:start}.canvas{min-width:0}.kpi-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:11px;margin-bottom:15px}.kpi{background:#fff;border:1px solid #ddd;border-top:3px solid #1d639b;min-height:125px;padding:13px 14px 11px;position:relative}.kpi:nth-child(3){border-top-color:#c5a300}.kpi:nth-child(5){border-top-color:#168a89}.kpi-label{font-size:11px;color:#686665;min-height:30px;line-height:1.25}.kpi-value{font-weight:600;font-size:30px;letter-spacing:-.9px;line-height:1.2;color:#252423;white-space:nowrap}.kpi-unit{font-size:12px;font-weight:400;color:#777;letter-spacing:0;margin-left:3px}.kpi-foot{font-size:10px;color:#92908d;margin-top:8px}.kpi-source{position:absolute;right:10px;bottom:9px;font-size:10px;color:#797775}.chart-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:15px;margin-bottom:15px}.bi-panel{background:white;border:1px solid #ddd;min-width:0}.panel-head{padding:13px 16px 8px;display:flex;justify-content:space-between;align-items:center;gap:10px}.panel-head h2{font-size:13px;font-weight:600;margin:0;letter-spacing:0}.panel-head small{font-size:10px;white-space:nowrap;color:#8d8a87}.panel-note{padding:0 16px;color:#8a8886;font-size:10px;margin-bottom:7px}.chart-content{padding:0 9px 8px}.chart-content svg{display:block;width:100%;height:216px;max-height:none;border:0;border-radius:0;background:white}.chart-legend{display:flex;justify-content:space-between;align-items:center;padding:0 16px 12px;color:#777;font-size:10px}.legend-key:before{content:"";display:inline-block;width:9px;height:3px;background:#236ba3;vertical-align:middle;margin-right:6px}.lower-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(265px,1fr);gap:15px;margin-bottom:15px}.regional-table{overflow-x:auto}.regional-table table{display:table;width:100%;margin:0;border-collapse:collapse;font-size:11px}.regional-table th{font-weight:600;color:#777;background:#fafafa;white-space:nowrap;font-size:10px}.regional-table th,.regional-table td{padding:11px 13px;border-bottom:1px solid #efefef}.regional-table tbody tr:last-child td{border-bottom:0}.regional-table td:not(:first-child),.regional-table th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}.regional-table td a{color:#323130}.table-foot{font-size:10px;color:#8b8987;padding:10px 13px;border-top:1px solid #eee}.agent-body{padding:0 15px 13px}.agent-body label{font-size:11px;margin:7px 0}.agent-body textarea{font:12px/1.5 "Segoe UI",Arial,sans-serif;min-height:75px;width:100%;border:1px solid #d6d5d3;border-radius:3px;background:#fcfcfc;padding:9px;resize:vertical;color:#323130}.agent-actions{display:flex;align-items:center;justify-content:space-between;margin-top:8px;gap:9px}.agent-actions small{font-size:10px;line-height:1.3}.agent-actions button{font-size:11px;padding:7px 11px;white-space:nowrap}.example-links{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0}.example-links a{padding:4px 7px;border:1px solid #e1e1e1;background:#fafafa;border-radius:3px;font-size:10px;color:#605e5c}.agent-state{font-size:10px;color:#8b741e;border-top:1px solid #eee;margin-top:9px;padding-top:8px}.filter-pane{background:#fff;border:1px solid #ddd}.filter-title{border-bottom:1px solid #e5e5e5;padding:13px 14px;font-weight:600;font-size:12px;display:flex;justify-content:space-between}.filter-body{padding:13px 14px}.filter-body label{font-size:11px;font-weight:600;margin:0 0 7px}.filter-body select{display:block;width:100%;font-size:11px;color:#444;border:1px solid #d2d0ce;border-radius:2px;background:white;padding:7px;margin-bottom:17px}.filter-body button{width:100%;font-size:11px}.reset-link{display:block;text-align:center;font-size:10px;color:#777;margin-top:9px}.filter-info{padding:13px 14px;border-top:1px solid #e7e7e7;font-size:10px;color:#8a8886;line-height:1.7}.filter-info strong{font-size:10px;color:#605e5c;display:block}.filter-info .snapshot{font-family:monospace;font-size:9px;overflow-wrap:anywhere}.model-config{font-size:10px;border-top:1px solid #e7e7e7;padding:12px 14px}.model-config summary{font-size:10px;color:#777}.model-config p{margin:8px 0 0;color:#8a8886}.support-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.bi-details{margin:0 0 13px;background:white;border:1px solid #ddd;padding:12px 15px}.bi-details>summary{font-size:11px;color:#605e5c;font-weight:600}.bi-details>div{margin-top:13px}.report-row{display:block;border-top:1px solid #eee;padding:9px 0;font-size:11px}.report-row small{display:block;font-size:10px;color:#8a8886}.metric-entry{border-top:1px solid #eee;padding:10px 0;font-size:11px}.metric-entry p{font-size:10px;margin:5px 0;color:#777}.source-details{background:#fff;border:1px solid #ddd;padding:12px 15px;margin:0 0 14px}.source-details>summary{font-size:11px;font-weight:600;color:#605e5c}.source-details h1{font-size:17px;margin-top:20px}.source-details h2{font-size:14px}.source-details .synthetic{font-size:10px;padding:6px}.source-details>div{margin-top:15px}.source-details svg{display:none}.bi-footer{display:flex;justify-content:space-between;gap:10px;color:#888;font-size:9px;padding:7px 1px}.answer-area{background:#fff;border:1px solid #ddd;padding:23px;margin-bottom:18px}.answer-area h1{font-size:22px}.answer-area h2{font-size:15px}.answer-area .synthetic{padding:8px;font-size:11px}.answer-state{padding:20px;border-left:3px solid #d5ae00;background:#fffbef}.back-link{display:inline-block;margin-bottom:14px;font-size:12px}.empty-note{color:#888;font-size:11px;padding:12px 0}.break{overflow-wrap:anywhere}
+@media(min-width:1600px){.kpi-value{font-size:34px}.chart-content svg{height:250px}.regional-table td,.regional-table th{padding:13px 16px}.bi-main{padding:23px 30px}}@media(max-width:1150px){.bi-body{grid-template-columns:minmax(0,1fr) 185px;gap:12px}.bi-main{padding:16px}.kpi{padding:11px 10px}.kpi-value{font-size:25px}.kpi-grid{gap:7px}.lower-grid{grid-template-columns:1fr}.chart-grid{gap:10px}.header-meta span:first-child{display:none}}@media(max-width:850px){.bi-body{display:flex;flex-direction:column-reverse}.filter-pane{width:100%}.filter-body{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;padding:10px}.filter-field{flex:1;min-width:120px}.filter-body select{margin:0}.filter-body button{width:auto;align-self:flex-end}.reset-link{margin:0 0 6px}.filter-title,.filter-info,.model-config{display:none}.kpi-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.canvas{width:100%}.chart-grid{grid-template-columns:1fr 1fr}.kpi{min-height:107px}.kpi-label{min-height:24px}.kpi-foot{margin-top:4px}}@media(max-width:580px){.bi-layout{grid-template-columns:39px minmax(0,1fr)}.bi-rail a{width:38px}.bi-header{padding:0 10px}.bi-brand{font-size:12px;gap:7px}.header-meta{gap:8px}.header-meta a{display:none}.bi-ribbon{padding:0 12px}.bi-tabs{gap:12px}.bi-tabs a{font-size:10px}.ribbon-action{display:none}.bi-main{padding:13px 10px}.bi-heading{display:block}.bi-heading h1{font-size:21px}.synthetic-tag{display:inline-block;margin-top:8px}.kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.kpi:last-child{grid-column:span 2}.chart-grid,.support-grid{grid-template-columns:1fr}.bi-footer{display:block}.regional-table th,.regional-table td{padding:9px;font-size:10px}.agent-body textarea{min-height:90px}}
+
+body{background:#f4f6f9;color:#263447;font-size:14px}.bi-header{background:#182434}.bi-brand{font-size:16px}.bi-heading p,.panel-note,.kpi-label,.kpi-foot,.chart-legend,.table-foot,.filter-info,.filter-info strong,.bi-footer,.agent-state,.model-config p,.model-config summary,.panel-head small,.regional-table th{color:#536174}.bi-main{padding-top:24px}.bi-heading h1{font-size:26px}.prototype{display:inline-block;border:1px solid #a9bfd6;color:#284c70;background:#edf4fb;border-radius:4px;padding:4px 9px;font-size:11px;margin-right:8px}.bi-panel,.kpi,.filter-pane{border-color:#dce3ec;border-radius:7px;box-shadow:0 2px 5px #14243805}.panel-head{padding:16px 18px 10px}.panel-head h2{font-size:15px}.panel-note{font-size:12px}.kpi-label{font-size:12px}.kpi-foot{font-size:11px}.chart-legend{font-size:11px}.chart-content text{fill:#536174}.question-panel{margin-bottom:18px;border-top:3px solid #167b83}.question-panel .panel-head{padding-bottom:3px}.question-panel .panel-head h2{font-size:19px;letter-spacing:-.3px}.question-intro{margin:0;padding:0 18px 10px;color:#536174;font-size:12px}.question-panel .agent-body{padding:0 18px 15px}.question-panel textarea{min-height:65px;font-size:14px;background:#fbfcfe}.question-panel .agent-actions{margin-top:9px}.question-panel .agent-actions button{font-size:13px;padding:9px 17px}.question-panel .example-links{margin:11px 0 5px;align-items:center;gap:7px}.question-panel .example-links a{font-size:11px;padding:6px 9px;background:white;color:#245b83;border-color:#b9ccdf}.guided-links{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;border-top:1px solid #e5ebf1;margin-top:12px;padding-top:12px}.guided-links strong{font-weight:500;color:#536174}.agent-state{font-size:11px}.request-status{font-size:12px;color:#245b83;padding-top:10px}.request-status[hidden]{display:none}.request-status::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#167b83;margin-right:7px;animation:pending 1s ease-in-out infinite}.skip-link{position:fixed;top:-80px;left:15px;background:white;color:#18334f;padding:12px;z-index:20}.skip-link:focus{top:8px}.answer-intro{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:14px}.answer-intro h1{margin:0;font-size:25px}.answer-kind{font-size:12px;padding:6px 10px;background:#e7f4ef;color:#1f6550;border:1px solid #a8cfbe;border-radius:4px}.answer-overview{display:grid;grid-template-columns:minmax(180px,.8fr) minmax(0,1.5fr);gap:22px;margin:18px 0}.answer-metric{border:1px solid #c6d9df;background:#f1f8f8;border-radius:6px;padding:20px}.answer-metric h2{font-size:14px;margin-bottom:12px;color:#35556b}.answer-value{font-size:37px;letter-spacing:-1px;font-weight:650;line-height:1.2;overflow-wrap:anywhere}.answer-unit{font-size:13px;letter-spacing:0;font-weight:400;display:block;margin-top:7px;color:#35556b}.meaning{padding:12px 0}.meaning h2{font-size:15px;margin-bottom:9px}.meaning p{color:#40526a;font-size:14px;line-height:1.6}.scope-list{display:grid;grid-template-columns:90px 1fr;gap:9px 15px;font-size:12px;margin:15px 0}.scope-list dt{color:#536174}.scope-list dd{margin:0;color:#263447}.answer-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:18px 0}.answer-actions button{font-size:12px;background:white;color:#245b83;border-color:#b9ccdf}.answer-advanced{border:1px solid #dce3ec;border-radius:5px;padding:14px;background:white}.answer-advanced>summary{font-size:13px;color:#245b83;font-weight:600}.answer-advanced h1{font-size:18px}.answer-advanced h2{font-size:14px}.answer-state h2{font-size:16px;margin:0 0 9px}.state-help{color:#40526a;font-size:13px;margin:12px 0}.mode-note{padding:10px 13px;background:#edf4fb;color:#284c70;border-left:3px solid #7aa4cb;font-size:12px}.reuse-form{margin-top:22px;padding-top:18px;border-top:1px solid #dce3ec}.reuse-form label{font-size:13px}.reuse-form textarea{font:14px/1.5 "Segoe UI",Arial,sans-serif;min-height:70px}.answer-chart h1{display:none}.answer-chart .synthetic{display:none}.answer-chart{overflow-x:auto}.filter-body select{font-size:12px}.filter-body label{font-size:12px}.bi-rail a:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #1876bd;outline-offset:3px}button:disabled{cursor:wait;opacity:.65}
+.empty-note,.kpi-unit,.kpi-source,.reset-link,.bi-tabs a,.metric-entry p,.report-row small{color:#536174}
+@keyframes pending{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.request-status::before{animation:none}}@media(max-width:650px){.answer-overview{grid-template-columns:1fr;gap:10px}.answer-intro{align-items:flex-start;flex-direction:column}.answer-value{font-size:32px}.scope-list{grid-template-columns:80px 1fr}.question-panel .panel-head h2{font-size:17px}.question-panel .agent-actions{align-items:flex-start}.synthetic-tag{white-space:normal}}@media print{.bi-header,.bi-rail,.bi-ribbon,.back-link,.answer-actions,.reuse-form,.filter-pane,.request-status,.skip-link{display:none!important}.bi-layout,.answer-overview{display:block}.bi-main{padding:0}.answer-area{border:0}.answer-advanced{border:0}body{background:white;color:black}.answer-chart svg{max-height:260px}pre{font-size:10px}details{break-inside:avoid}}
+
+:root{--font-ui:"Segoe UI";--accent:#4f46e5;--ink:#172340;--muted:#52617b;--surface:#fff;--line:#dbe3f1;--radius:18px}
+html,body,body *,svg text,input,textarea,button,select,pre,code{font-family:var(--font-ui)!important}
+body{background:#f3f5fc;color:var(--ink);font-size:14px;-webkit-font-smoothing:antialiased}
+a{color:#4338ca;text-decoration:none}a:hover{text-decoration:underline}
+.bi-header{height:68px;padding:0 30px;background:#121c36;border-bottom:1px solid #33405f}.bi-brand{font-size:19px;letter-spacing:-.4px}.bi-mark i{background:#a5b4fc}.user-dot{background:#303a61;border-color:#657298;padding:9px}.header-meta{font-size:12px}
+.bi-layout{grid-template-columns:76px minmax(0,1fr);min-height:calc(100vh - 68px)}.bi-rail{background:#fff;border-color:var(--line);padding-top:22px;gap:18px}.bi-rail a{width:50px;height:48px;border:0;border-radius:14px;transition:background .18s}.bi-rail a.selected{background:#e9eaff;color:#4338ca}.bi-rail a:hover{background:#eef1fa}.bi-ribbon{padding:0 32px;min-height:58px;background:#ffffffed;border-color:var(--line)}.bi-tabs a{font-size:13px;padding:18px 0}.bi-tabs a.active{color:#4338ca;border-color:var(--accent)}
+.bi-main{padding:32px;max-width:1720px}.bi-heading{margin-bottom:24px}.bi-heading h1{font-size:30px;font-weight:700;letter-spacing:-1px}.bi-heading p{font-size:13px;margin-top:8px}.prototype,.synthetic-tag{border-radius:20px;padding:7px 11px}.bi-body{grid-template-columns:minmax(0,1fr) 240px;gap:24px}
+.bi-panel,.kpi,.filter-pane,.answer-area,.bi-details,.source-details{border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 6px 24px #23346407;overflow:hidden}.panel-head{padding:21px 22px 12px}.panel-head h2{font-size:16px}.question-panel{border:1px solid #bdc7f2;background:linear-gradient(115deg,#fff 40%,#eff0ff);box-shadow:0 12px 40px #4f46e50c;margin-bottom:24px}.question-panel .panel-head{padding:24px 24px 8px}.question-panel .panel-head h2{font-size:27px;font-weight:700;letter-spacing:-.8px}.question-intro{padding:0 24px 16px;font-size:14px;line-height:1.6}.question-panel .agent-body{padding:0 24px 22px}.question-panel textarea,.reuse-form textarea{background:white;border:1px solid #bbc7de;border-radius:13px;padding:16px;font-size:15px;min-height:100px;box-shadow:0 3px 12px #17234004}.question-panel textarea:focus,.reuse-form textarea:focus{border-color:var(--accent)}
+button{background:var(--accent);border:1px solid var(--accent);color:white;border-radius:10px;padding:11px 18px;transition:background .16s,box-shadow .16s}button:hover{background:#3730a3;box-shadow:0 4px 14px #4f46e524}button:disabled{cursor:not-allowed;background:#edf0f6;color:#63718b;border-color:#d7deeb;opacity:1;box-shadow:none}.question-panel .agent-actions button{font-size:14px;padding:11px 23px}.question-panel .example-links{gap:8px;margin-top:16px}.question-panel .example-links a{border-radius:20px;background:#fff;padding:8px 12px;color:#4338ca;border-color:#cbd1ee;font-size:12px}.guided-links{font-size:12px;padding-top:15px;margin-top:15px;gap:13px}
+.kpi-grid{gap:14px;margin-bottom:22px}.kpi{padding:19px 17px;min-height:147px;border-top:1px solid var(--line)}.kpi:nth-child(3),.kpi:nth-child(5){border-top-color:var(--line)}.kpi-label{font-size:12px;line-height:1.5}.kpi-value{color:var(--ink);font-size:34px;font-weight:700;margin-top:6px}.kpi-foot{margin-top:12px}.chart-grid,.lower-grid,.support-grid{gap:22px;margin-bottom:22px}.chart-content{padding:8px 15px 12px}.chart-content svg{height:250px}.regional-table th{background:#f7f8fd}.regional-table th,.regional-table td{padding:14px 17px;font-size:12px}.regional-table tbody tr:hover{background:#f1f3ff}.filter-title{padding:20px;font-size:14px}.filter-body,.filter-info,.model-config{padding:17px 20px}.filter-body select{border-radius:9px;padding:10px;background:#f9faff}.filter-info{font-size:11px}.filter-info .snapshot{font-size:10px}.filter-body button{padding:11px}
+.answer-area{padding:30px;margin-bottom:24px}.answer-intro h1{font-size:30px}.answer-kind{background:#e8f7f0;color:#186044;border-radius:20px;padding:8px 12px}.answer-metric{background:#f0f2ff;border-color:#cbd1ee;border-radius:15px;padding:25px}.answer-value{font-size:48px;color:#3730a3}.answer-state{background:#fff8e8;border-radius:12px}.answer-advanced{border-radius:13px;padding:18px}.answer-visual{background:white;border:1px solid var(--line);border-radius:15px;padding:18px;margin:18px 0;overflow:auto}.answer-visual svg{max-width:100%}.answer-series{width:100%;border-collapse:collapse;font-size:13px}.answer-series th,.answer-series td{padding:13px;text-align:left;border-bottom:1px solid var(--line)}.answer-series caption{text-align:left;padding:14px 0;font-weight:600}pre{background:#eef1f8;color:#253452;border-radius:10px;padding:16px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
+.enterprise-capabilities{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 0}.enterprise-capabilities button{font-size:12px;padding:7px 11px}.enterprise-capabilities small{color:var(--muted);font-size:11px}.request-status{background:#e9edff;border-radius:10px;padding:12px;color:#3730a3}.request-status::before{background:var(--accent)}.bi-footer{font-size:11px;padding:12px 0}.bi-panel,.answer-area{animation:surface-in .24s ease-out}@keyframes surface-in{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:none}}
+@media(max-width:1150px){.bi-body{grid-template-columns:minmax(0,1fr) 200px}.bi-main{padding:22px}.kpi-value{font-size:27px}.kpi{padding:15px 12px}}
+@media(max-width:850px){.bi-body{display:flex}.bi-main{padding:18px}.filter-body{padding:12px}.bi-layout{grid-template-columns:58px minmax(0,1fr)}.bi-rail a{width:44px}.bi-ribbon{padding:0 18px}.bi-header{padding:0 18px}.question-panel .panel-head h2{font-size:23px}}
+@media(max-width:580px){.bi-layout{grid-template-columns:1fr}.bi-rail{display:none}.bi-main{padding:15px}.bi-heading h1{font-size:25px}.bi-brand{font-size:15px}.question-panel .panel-head{padding:20px 18px 8px}.question-intro{padding:0 18px 14px}.question-panel .agent-body{padding:0 18px 18px}.answer-area{padding:20px}.enterprise-capabilities small{flex-basis:100%}.answer-value{font-size:38px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.enterprise-capabilities{display:none}body{background:white}.bi-panel,.answer-area,.kpi{box-shadow:none;animation:none}}
+
+.bot-launcher[hidden]{display:none}.bot-launcher{position:fixed;right:28px;bottom:26px;z-index:30;display:flex;align-items:center;gap:11px;border:1px solid #818cf8;border-radius:28px;padding:13px 20px;background:#4338ca;color:white;box-shadow:0 10px 32px #312e8150;font-size:14px;font-weight:600}.bot-launcher svg{width:30px;height:30px;background:transparent;border:0}.bot-launcher:hover{background:#3730a3;transform:translateY(-2px)}
+.bot-dialog{position:fixed;inset:auto 22px 22px auto;margin:0;padding:0;width:min(740px,calc(100vw - 44px));max-width:none;height:min(850px,calc(100dvh - 44px));max-height:calc(100dvh - 44px);border:1px solid #cbd1ee;border-radius:24px;background:#f7f8ff;color:#172340;box-shadow:0 24px 90px #121c3655;overflow:hidden}.bot-dialog[open]{display:flex;flex-direction:column;animation:bot-enter .2s ease-out}.bot-dialog::backdrop{background:#15213b45}.bot-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:21px 24px;background:#182344;color:white;border-bottom:1px solid #3a4668;flex-shrink:0}.bot-eyebrow{font-size:10px;letter-spacing:1.8px;color:#bdc9ff;font-weight:600}.bot-header h2{font-size:21px;letter-spacing:-.4px;margin:6px 0}.bot-header p{color:#d0daf1;margin:0;font-size:11px}.bot-header button{padding:8px 12px;background:#2e3b61;color:white;border:1px solid #5b698f;border-radius:10px;font-size:17px}.bot-header button:hover{background:#455780}.bot-scroll{min-height:0;overflow:auto;overscroll-behavior:contain;padding:22px;scrollbar-gutter:stable}.bot-welcome{display:flex;align-items:flex-start;gap:13px;padding:17px;background:white;border:1px solid #dbe3f1;border-radius:17px}.bot-spark{display:grid;place-items:center;flex-shrink:0;background:#e9eaff;color:#4338ca;width:42px;height:42px;border-radius:13px;font-size:27px}.bot-welcome strong{font-size:16px}.bot-welcome p{font-size:13px;color:#52617b;line-height:1.6;margin:6px 0 0}.bot-memory-note{font-size:11px;color:#52617b;line-height:1.6;margin:13px 4px}.bot-update{font-size:12px;color:#3730a3;margin:12px 3px}.bot-update:empty{display:none}
+.bot-dialog .question-panel{margin:0;background:white;border:1px solid #cbd1ee;border-radius:17px;box-shadow:0 8px 24px #23346408;animation:none}.bot-dialog .question-panel .panel-head{padding:18px 18px 6px}.bot-dialog .question-panel .panel-head h2{font-size:17px;letter-spacing:-.3px}.bot-dialog .question-panel .panel-head small,.bot-dialog .question-intro{display:none}.bot-dialog .question-panel .agent-body{padding:0 18px 18px}.bot-dialog .question-panel textarea{min-height:88px;font-size:14px;padding:13px}.bot-dialog .agent-actions{flex-wrap:wrap;gap:12px}.bot-dialog .agent-actions small{font-size:11px}.bot-dialog .example-links a{font-size:11px;padding:7px 9px}.bot-dialog .example-links strong{font-size:12px}.bot-dialog .enterprise-capabilities small{flex-basis:100%;line-height:1.5}.bot-dialog .guided-links{font-size:11px}.bot-dialog .guided-links strong{flex-basis:100%}.bot-dialog .agent-state{font-size:11px}
+.bot-turn{margin:18px 0}.bot-question{background:#4338ca;color:white;border-radius:17px 17px 4px 17px;padding:13px 16px;margin:0 0 13px 35px;font-size:14px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}.bot-question::before{content:"You";display:block;color:#e0e7ff;font-size:10px;font-weight:600;margin-bottom:4px;text-transform:uppercase;letter-spacing:1px}.bot-dialog .answer-area{padding:18px;margin:0;border-radius:17px;animation:none;overflow-wrap:anywhere}.bot-dialog .answer-intro{align-items:flex-start;flex-direction:column;gap:10px}.bot-dialog .answer-intro h1{font-size:22px}.bot-dialog .answer-kind{font-size:11px}.bot-dialog .answer-overview{grid-template-columns:1fr;gap:10px}.bot-dialog .answer-value{font-size:37px}.bot-dialog .answer-metric{padding:17px}.bot-dialog .meaning p{font-size:13px}.bot-dialog .answer-series{display:block;overflow:auto;font-size:12px}.bot-dialog .answer-advanced{padding:12px}.bot-dialog .answer-visual{padding:10px}.bot-dialog .answer-area .synthetic{font-size:10px;margin-bottom:15px}.voice-button[aria-pressed="true"]{background:#b42342;color:white;border-color:#b42342}.voice-status{display:block;font-size:12px;line-height:1.5;color:#4338ca;flex-basis:100%}.voice-status:empty{display:none}
+@keyframes bot-enter{from{opacity:.4;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(max-width:580px){.bot-dialog{inset:auto 8px 8px;width:calc(100vw - 16px);height:calc(100dvh - 16px);max-height:calc(100dvh - 16px);border-radius:20px}.bot-header{padding:18px}.bot-header h2{font-size:19px}.bot-scroll{padding:13px}.bot-launcher{right:17px;bottom:17px;padding:12px 16px}.bot-launcher span{display:none}.bot-question{margin-left:20px}.bot-dialog .question-panel .agent-body{padding:0 14px 15px}}
+@media(prefers-reduced-motion:reduce){.bot-dialog[open]{animation:none}.bot-launcher{transition:none}.bot-launcher:hover{transform:none}}
+@media print{.bot-launcher{display:none!important}body.bot-printing .bi-header,body.bot-printing .bi-layout,body.bot-printing .bot-header{display:none!important}body.bot-printing .bot-dialog{position:static;display:block;width:100%;height:auto;max-height:none;border:0;box-shadow:none;overflow:visible}body.bot-printing .bot-scroll{padding:0;overflow:visible}body.bot-printing .bot-scroll>*:not(#bot-transcript){display:none!important}body.bot-printing .bot-turn:not(.bot-print-target){display:none!important}.bot-print-target .answer-actions{display:none!important}}
+</style><a class="skip-link" href="#main-content">Skip to analysis</a><header class="bi-header"><a class="bi-brand" href="/"><span class="bi-mark" aria-hidden="true"><i></i><i></i><i></i></span>AI-Powered Data Agent</a><div class="header-meta"><span>Analytics workspace</span><a href="#provenance">Data &amp; definitions</a><span class="user-dot" title="Data owner">DO</span></div></header><div class="bi-layout"><nav class="bi-rail" aria-label="Workspace navigation"><a href="/" title="Overview" aria-label="Overview" class="selected"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg></a><a href="/#reports" title="Monthly reports" aria-label="Monthly reports"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 3h14v18H5z M8 8h8 M8 12h8 M8 16h5"/></svg></a><a href="/#metrics" title="Metric library" aria-label="Metric library"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 19V9 M10 19V4 M16 19v-7 M22 19V6"/></svg></a><a href="/#provenance" title="Definitions and SQL" aria-label="Definitions and SQL"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m8 5-6 7 6 7 M16 5l6 7-6 7 M14 3l-4 18"/></svg></a></nav><div class="bi-workspace"><div class="bi-ribbon"><div class="bi-tabs"><a class="active" href="/">Overview</a><a href="/#reports">Monthly reports</a><a href="/#metrics">Metric library</a></div><a class="ribbon-action" href="/#provenance">View definitions &amp; SQL &nbsp; &#8599;</a></div><main class="bi-main" id="main-content"><a class="back-link" href="/?survey=1&amp;month=2026-09&amp;region=all">&larr; Back to analysis</a><section class="answer-area"><p class="synthetic">Prototype · SYNTHETIC DATA - demonstration only</p><p class="mode-note"><strong>Guided example</strong> · No model call. This example executes an explicit approved plan against the synthetic database.</p><div class="answer-intro"><h1>Your answer</h1><span class="answer-kind">Calculated from approved data</span></div><div class="answer-overview"><section class="answer-metric" data-figure-id="figure-85ad45182e756c33b7acda96"><h2>completion rate</h2><div class="answer-value">68.00<span class="answer-unit">percent</span></div></section><section class="meaning"><h2>What this means</h2><p>100 * completed_responses / eligible_invitations; empty denominator is no_data.</p><dl class="scope-list"><dt>Date range</dt><dd>September 2026 · 2026-09-01 to 2026-10-01 UTC (end exclusive)</dd><dt>Survey</dt><dd>Survey 1</dd><dt>Filters</dt><dd>All regions</dd><dt>Definition</dt><dd>completion_rate:1 · data-owner approved</dd></dl><a href="#provenance">Inspect definition and executed SQL</a></section></div><div class="answer-actions"><button type="button" data-action="print">Print / save answer</button><a href="#provenance">View SQL and calculation details</a></div><details class="answer-advanced" id="provenance"><summary>SQL and calculation details · chart, exact values and definitions</summary><div class="answer-chart"><h1>Answer chart and source data</h1><p class="synthetic">SYNTHETIC DATA - demonstration only</p><p>UTC periods. Snapshot: snap-e84a07e7abbe8612ddaefd14. Figures are descriptive observations.</p><h2>completion rate</h2><table><caption>Exact approved figures; missing values stay missing</caption><thead><tr><th>Metric</th><th>UTC period [start,end)</th><th>Survey / region</th><th>Value</th><th>Unit</th><th>Definition / query</th></tr></thead><tbody><tr data-figure-id="figure-85ad45182e756c33b7acda96"><td>completion rate</td><td>2026-09-01T00:00:00Z to 2026-10-01T00:00:00Z</td><td>{&quot;survey&quot;: 1}</td><td>68.00</td><td>percent</td><td><a href="#definition-completion_rate:1">completion_rate:1</a> / <a href="#query-376d6b7b28265eaf8f493b4e">source query</a></td></tr></tbody></table><details id="definition-completion_rate:1"><summary>completion rate — definition and approval</summary><pre>{
+  &quot;allowed_dimensions&quot;: [
+    &quot;survey_id&quot;,
+    &quot;region&quot;
+  ],
+  &quot;allowed_filters&quot;: [
+    &quot;survey&quot;,
+    &quot;period&quot;,
+    &quot;region&quot;
+  ],
+  &quot;approval&quot;: {
+    &quot;approved_at&quot;: &quot;2026-11-06T16:11:34Z&quot;,
+    &quot;definition_sha256&quot;: &quot;7a45c1456d435ade6e7f12d1822a62217767874c0a0511536946b271fe42fed9&quot;,
+    &quot;event_id&quot;: &quot;event-8e046be936084930a35be09e8e3d77aa&quot;,
+    &quot;owner&quot;: &quot;capstone-data-owner&quot;
+  },
+  &quot;compiler_primitive&quot;: &quot;completion_rate&quot;,
+  &quot;compiler_version&quot;: 1,
+  &quot;definition_key&quot;: &quot;completion_rate:1&quot;,
+  &quot;definition_sha256&quot;: &quot;7a45c1456d435ade6e7f12d1822a62217767874c0a0511536946b271fe42fed9&quot;,
+  &quot;dependencies&quot;: [],
+  &quot;display_name&quot;: &quot;completion rate&quot;,
+  &quot;exclusions&quot;: [
+    &quot;ineligible invitations&quot;,
+    &quot;partial responses&quot;,
+    &quot;completions at/after end&quot;,
+    &quot;missing scores for satisfaction&quot;
+  ],
+  &quot;formula&quot;: &quot;100 * completed_responses / eligible_invitations; empty denominator is no_data.&quot;,
+  &quot;grain&quot;: &quot;One invitation; at most one response and one satisfaction answer&quot;,
+  &quot;joins&quot;: [
+    &quot;invitations to unique response&quot;,
+    &quot;response to one survey satisfaction item&quot;
+  ],
+  &quot;meaning&quot;: &quot;100 * completed_responses / eligible_invitations; empty denominator is no_data.&quot;,
+  &quot;metric_id&quot;: &quot;completion_rate&quot;,
+  &quot;missing_data_rule&quot;: &quot;Count zero is valid; missing ratio/mean/difference is null with no_data&quot;,
+  &quot;population&quot;: &quot;Eligible invitations sent in the selected UTC period and survey/region scope&quot;,
+  &quot;rounding&quot;: &quot;ROUND_HALF_UP; two decimals for ratios/means/point differences; exact integers for counts&quot;,
+  &quot;state&quot;: &quot;approved&quot;,
+  &quot;synthetic&quot;: true,
+  &quot;time_semantics&quot;: &quot;UTC [start,end) invitation cohort; completed_at &lt; end&quot;,
+  &quot;unit&quot;: &quot;percent&quot;,
+  &quot;version&quot;: 1
+}</pre></details><details id="query-376d6b7b28265eaf8f493b4e"><summary>Source SQL and bound values</summary><pre>SELECT COUNT(i.invitation_id) AS eligible_count, COALESCE(SUM(CASE WHEN r.status=&#x27;completed&#x27; AND r.completed_at &lt; :end THEN 1 ELSE 0 END),0) AS completed_count, COALESCE(SUM(CASE WHEN r.status=&#x27;completed&#x27; AND r.completed_at &lt; :end AND a.score IS NOT NULL THEN 1 ELSE 0 END),0) AS valid_score_count, COALESCE(SUM(CASE WHEN r.status=&#x27;completed&#x27; AND r.completed_at &lt; :end AND a.score IS NOT NULL THEN a.score ELSE 0 END),0) AS score_sum FROM invitations i LEFT JOIN responses r ON r.invitation_id=i.invitation_id LEFT JOIN questions q ON q.survey_id=i.survey_id AND q.item_key=&#x27;satisfaction&#x27; LEFT JOIN answers a ON a.response_id=r.response_id AND a.question_id=q.question_id WHERE i.eligible=1 AND i.invited_at &gt;= :start AND i.invited_at &lt; :end AND i.survey_id = :survey_id
+{
+  &quot;start&quot;: &quot;2026-09-01T00:00:00Z&quot;,
+  &quot;end&quot;: &quot;2026-10-01T00:00:00Z&quot;,
+  &quot;survey_id&quot;: 1
+}</pre></details></div></details></section></main></div></div><script nonce="11QDD7dTmZavCAmklSF4hhoM7xlTGpmn">
+document.querySelectorAll('form[data-pending]').forEach(function(form) {
+  form.addEventListener('submit', function() {
+    form.setAttribute('aria-busy', 'true');
+    form.querySelectorAll('button[type="submit"]').forEach(function(button) { button.disabled = true; });
+    var status = document.getElementById('request-status');
+    if (status) { status.hidden = false; }
+  });
+});
+window.addEventListener('pageshow', function() {
+  document.querySelectorAll('form[aria-busy="true"]').forEach(function(form) {
+    form.removeAttribute('aria-busy');
+    form.querySelectorAll('button[type="submit"]').forEach(function(button) { button.disabled = false; });
+  });
+  var status = document.getElementById('request-status');
+  if (status) { status.hidden = true; }
+});
+document.querySelectorAll('[data-action="print"]').forEach(function(button) {
+  button.addEventListener('click', function() { window.print(); });
+});
+var printDetails = [];
+window.addEventListener('beforeprint', function() {
+  printDetails = Array.from(document.querySelectorAll('details:not([open])'));
+  printDetails.forEach(function(detail) { detail.open = true; });
+});
+window.addEventListener('afterprint', function() {
+  printDetails.forEach(function(detail) { detail.open = false; });
+});
+
+(function() {
+  'use strict';
+  var launcher=document.getElementById('bot-launcher');
+  var dialog=document.getElementById('bot-dialog');
+  var assistant=document.getElementById('assistant');
+  var textarea=document.querySelector('textarea[name="question"]');
+  var form=textarea ? textarea.closest('form') : null;
+  var voice=document.querySelector('[data-voice]');
+  var voiceStatus=document.getElementById('voice-status');
+  var recognition=null, acceptingVoice=false, listening=false, busy=false;
+  var transcript=document.getElementById('bot-transcript');
+  var update=document.getElementById('bot-update');
+  var scroll=document.getElementById('bot-scroll');
+  var sequence=0;
+  function sayVoice(message) { if (voiceStatus) voiceStatus.textContent=message; }
+  function resetVoice() {
+    listening=false;
+    if (textarea) textarea.readOnly=false;
+    if (voice) { voice.setAttribute('aria-pressed','false'); voice.textContent='🎙 Voice'; }
+  }
+  function stopVoice() {
+    acceptingVoice=false;
+    if (recognition) { try { recognition.abort(); } catch (_) {} }
+    resetVoice();
+  }
+  var Recognition=window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (voice && textarea && Recognition && window.isSecureContext) {
+    voice.disabled=false;
+    voice.title='Dictate a question; review it before sending';
+    sayVoice('Voice available. Click Voice to dictate, then review before sending.');
+    voice.addEventListener('click',function() {
+      if (busy) return;
+      if (listening && recognition) { recognition.stop(); sayVoice('Finishing dictation…'); return; }
+      if (!window.confirm('Voice dictation may send audio to your browser’s speech service. This app does not store audio. Use synthetic demo questions only. Continue?')) return;
+      var base=textarea.value, finalParts={};
+      try {
+        recognition=new Recognition();
+        recognition.lang='en-US'; recognition.continuous=false; recognition.interimResults=false;
+        acceptingVoice=true; listening=true; textarea.readOnly=true;
+        voice.setAttribute('aria-pressed','true'); voice.textContent='■ Stop';
+        sayVoice('Starting microphone… Allow microphone access if your browser asks.');
+        recognition.onstart=function() { if (acceptingVoice) sayVoice('Listening… Speak your question, then click Stop.'); };
+        recognition.onresult=function(event) {
+          if (!acceptingVoice) return;
+          for (var i=event.resultIndex;i<event.results.length;i++) {
+            if (event.results[i].isFinal) finalParts[i]=event.results[i][0].transcript;
+          }
+          var dictated=Object.keys(finalParts).sort(function(a,b){return Number(a)-Number(b);}).map(function(key){return finalParts[key];}).join(' ');
+          var value=(base+(base && dictated ? ' ' : '')+dictated);
+          var limit=textarea.maxLength>0 ? textarea.maxLength : 2000;
+          textarea.value=value.slice(0,limit);
+          sayVoice(value.length>limit ? 'Transcript reached the question limit. Review the transcript before sending.' : 'Review the transcript and click Ask assistant when ready.');
+          textarea.dispatchEvent(new Event('input',{bubbles:true}));
+        };
+        recognition.onerror=function(event) {
+          var messages={'not-allowed':'Microphone access was denied. Allow microphone access in browser settings, or type your question.',
+            'service-not-allowed':'Speech recognition is blocked by your browser. Type your question.',
+            'audio-capture':'No microphone is available. Check your microphone, or type your question.',
+            'no-speech':'No speech was detected. Try Voice again, or type your question.',
+            'network':'The browser speech service could not connect. Type your question or try again.',
+            'aborted':'Dictation stopped. Your draft is preserved.'};
+          if (acceptingVoice) sayVoice(messages[event.error] || 'Dictation is unavailable. You can still type your question.');
+          acceptingVoice=false; resetVoice();
+        };
+        recognition.onend=function() { acceptingVoice=false; resetVoice(); if (voiceStatus && /Starting|Listening|Finishing/.test(voiceStatus.textContent)) sayVoice('Dictation ended. Review your draft before sending.'); };
+        recognition.start();
+      } catch (_) { acceptingVoice=false; resetVoice(); sayVoice('Microphone could not start. Check browser permissions, or type your question.'); }
+    });
+  } else if (voice) {
+    voice.disabled=true; voice.title='Voice is unavailable in this browser or connection';
+    sayVoice('Voice is unavailable here. Use a browser with speech recognition on localhost or HTTPS, or type your question.');
+  }
+  window.addEventListener('pagehide',stopVoice);
+  if (form) form.addEventListener('submit',stopVoice);
+  if (!launcher || !dialog || !assistant || typeof dialog.showModal!=='function') return;
+  document.getElementById('bot-composer').append(assistant);
+  document.body.append(dialog);
+  launcher.hidden=false;
+  function openBot() { if (!dialog.open) dialog.showModal(); launcher.setAttribute('aria-expanded','true'); textarea.focus(); }
+  launcher.addEventListener('click',openBot);
+  document.getElementById('bot-close').addEventListener('click',function(){dialog.close();});
+  dialog.addEventListener('close',function(){stopVoice(); sayVoice('Dictation stopped. Your draft is preserved.'); launcher.setAttribute('aria-expanded','false'); launcher.focus();});
+  // Native dialog Escape closes the modal and invokes the same cleanup.
+  if (textarea.value || window.location.hash==='#question') openBot();
+  function setBusy(value) {
+    busy=value;
+    form.setAttribute('aria-busy',String(value));
+    form.querySelectorAll('button[type="submit"]').forEach(function(button){button.disabled=value;});
+    if (voice) voice.disabled=value || !Recognition || !window.isSecureContext;
+    var status=document.getElementById('request-status');
+    if (status) { status.hidden=!value; status.textContent='Request submitted. Waiting for a verified response…'; }
+  }
+  async function requestAnswer(url, data, question) {
+    if (busy) return;
+    stopVoice(); setBusy(true); update.textContent='';
+    var controller=new AbortController();
+    var timer=window.setTimeout(function(){controller.abort();},45000);
+    try {
+      var target=new URL(url,window.location.href);
+      if (target.origin!==window.location.origin || !['/ask','/guided'].includes(target.pathname)) throw new Error('Unsupported destination');
+      var options={credentials:'same-origin',redirect:'error',signal:controller.signal,headers:{'Accept':'text/html'}};
+      if (data) { options.method='POST'; options.headers['Content-Type']='application/x-www-form-urlencoded'; options.body=data; }
+      var response=await fetch(target.href,options);
+      if (!(response.headers.get('Content-Type') || '').includes('text/html')) throw new Error('Unexpected response');
+      var html=await response.text();
+      if (html.length>4000000) throw new Error('Response too large');
+      var parsed=new DOMParser().parseFromString(html,'text/html');
+      var answer=parsed.querySelector('.answer-area:not(.reuse-form)');
+      if (!answer) throw new Error('Answer unavailable');
+      // Import only the server's escaped answer area; never execute returned scripts.
+      answer.querySelectorAll('script,iframe,object,embed,form,link,style').forEach(function(node){node.remove();});
+      var prefix='turn-'+(++sequence)+'-';
+      var idMap={};
+      answer.querySelectorAll('[id]').forEach(function(node){idMap[node.id]=prefix+node.id; node.id=prefix+node.id;});
+      answer.querySelectorAll('a[href^="#"]').forEach(function(link){var id=link.getAttribute('href').slice(1); if (idMap[id]) link.setAttribute('href','#'+idMap[id]);});
+      var turn=document.createElement('article'); turn.className='bot-turn';
+      var bubble=document.createElement('p'); bubble.className='bot-question'; bubble.textContent=question;
+      turn.append(bubble,document.importNode(answer,true)); transcript.append(turn);
+      var removed=false;
+      while (transcript.children.length>10) { transcript.firstElementChild.remove(); removed=true; }
+      update.textContent=(removed ? 'Only the latest ten questions are shown. ' : '')+(response.ok ? 'Response ready. Definition and SQL are available in the answer.' : 'The server could not complete the request. Review the message; your draft is preserved.');
+      if (response.ok && data) textarea.value='';
+      turn.scrollIntoView({block:'start',behavior:'auto'});
+    } catch (_) {
+      update.textContent='Connection interrupted or timed out. The request may have reached the server. Your draft is preserved; you can retry manually.';
+    } finally { window.clearTimeout(timer); setBusy(false); if (dialog.open) textarea.focus({preventScroll:true}); }
+  }
+  form.addEventListener('submit',function(event) {
+    event.preventDefault();
+    if (busy) return;
+    if (!form.reportValidity()) return;
+    requestAnswer('/ask',new URLSearchParams(new FormData(form)),textarea.value);
+  });
+  assistant.addEventListener('click',function(event){
+    var link=event.target.closest('a');
+    if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    var url=new URL(link.href,window.location.href);
+    if (url.origin!==window.location.origin) return;
+    if (url.pathname==='/guided') { event.preventDefault(); requestAnswer(url.href,null,link.textContent+' · Guided example, no model call'); }
+    else if (url.pathname==='/' && url.searchParams.has('example')) {
+      var examples=['What is the completion rate for the selected survey and month?', 'Show satisfaction mean by region for the selected period.', 'Describe the observed completion rate change against the previous month.', 'What caused the satisfaction score to change?'];
+      var index=url.searchParams.get('example');
+      if (/^[0-3]$/.test(index)) {event.preventDefault(); textarea.value=examples[Number(index)]; textarea.focus();}
+    }
+  });
+  transcript.addEventListener('click',function(event){
+    var print=event.target.closest('[data-action="print"]');
+    if (print) {
+      document.querySelectorAll('.bot-print-target').forEach(function(node){node.classList.remove('bot-print-target');});
+      print.closest('.bot-turn').classList.add('bot-print-target');
+      document.body.classList.add('bot-printing'); window.print();
+    }
+  });
+  window.addEventListener('afterprint',function(){document.body.classList.remove('bot-printing');});
+})();
+</script></body></html>

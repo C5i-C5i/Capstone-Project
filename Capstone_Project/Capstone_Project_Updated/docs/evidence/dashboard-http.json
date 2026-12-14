@@ -1,0 +1,78 @@
+{
+  "synthetic": true,
+  "source": "actual loopback HTTP + independent record oracle",
+  "cases": [
+    {
+      "filters": {
+        "survey": "all",
+        "month": "2026-09",
+        "region": "all"
+      },
+      "http_status": 200,
+      "observed_kpis": {
+        "eligible_invitations": "281",
+        "completed_responses": "154",
+        "completion_rate": "54.80%",
+        "satisfaction_valid_responses": "141",
+        "satisfaction_mean": "2.82"
+      },
+      "independent_expected": {
+        "eligible_invitations": "281",
+        "completed_responses": "154",
+        "completion_rate": "54.80%",
+        "satisfaction_valid_responses": "141",
+        "satisfaction_mean": "2.82"
+      },
+      "charts": 12,
+      "passed": true
+    },
+    {
+      "filters": {
+        "survey": "1",
+        "month": "2026-09",
+        "region": "all"
+      },
+      "http_status": 200,
+      "observed_kpis": {
+        "eligible_invitations": "25",
+        "completed_responses": "17",
+        "completion_rate": "68.00%",
+        "satisfaction_valid_responses": "17",
+        "satisfaction_mean": "3.47"
+      },
+      "independent_expected": {
+        "eligible_invitations": "25",
+        "completed_responses": "17",
+        "completion_rate": "68.00%",
+        "satisfaction_valid_responses": "17",
+        "satisfaction_mean": "3.47"
+      },
+      "charts": 12,
+      "passed": true
+    },
+    {
+      "filters": {
+        "survey": "1",
+        "month": "2026-08",
+        "region": "north"
+      },
+      "http_status": 200,
+      "observed_kpis": {
+        "eligible_invitations": "6",
+        "completed_responses": "5",
+        "completion_rate": "83.33%",
+        "satisfaction_valid_responses": "4",
+        "satisfaction_mean": "3.25"
+      },
+      "independent_expected": {
+        "eligible_invitations": "6",
+        "completed_responses": "5",
+        "completion_rate": "83.33%",
+        "satisfaction_valid_responses": "4",
+        "satisfaction_mean": "3.25"
+      },
+      "charts": 12,
+      "passed": true
+    }
+  ]
+}

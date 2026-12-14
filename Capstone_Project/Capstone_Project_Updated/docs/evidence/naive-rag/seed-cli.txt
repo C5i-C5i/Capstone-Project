@@ -1,0 +1,15 @@
+{
+  "created": [
+    "D:\\narasimha.murthy-OneDrive\\OneDrive - Course5 Intelligence Limted\\New folder\\Desktop\\Desktop Files\\Capstone Project\\Capstone Project\\data\\knowledge_base\\admission-v2.md",
+    "D:\\narasimha.murthy-OneDrive\\OneDrive - Course5 Intelligence Limted\\New folder\\Desktop\\Desktop Files\\Capstone Project\\Capstone Project\\data\\knowledge_base\\admission-v1.md",
+    "D:\\narasimha.murthy-OneDrive\\OneDrive - Course5 Intelligence Limted\\New folder\\Desktop\\Desktop Files\\Capstone Project\\Capstone Project\\data\\knowledge_base\\discharge-v1.md",
+    "D:\\narasimha.murthy-OneDrive\\OneDrive - Course5 Intelligence Limted\\New folder\\Desktop\\Desktop Files\\Capstone Project\\Capstone Project\\data\\knowledge_base\\medication-v2.md",
+    "D:\\narasimha.murthy-OneDrive\\OneDrive - Course5 Intelligence Limted\\New folder\\Desktop\\Desktop Files\\Capstone Project\\Capstone Project\\data\\knowledge_base\\medication-v1.md",
+    "D:\\narasimha.murthy-OneDrive\\OneDrive - Course5 Intelligence Limted\\New folder\\Desktop\\Desktop Files\\Capstone Project\\Capstone Project\\data\\knowledge_base\\storage-v1.md",
+    "D:\\narasimha.murthy-OneDrive\\OneDrive - Course5 Intelligence Limted\\New folder\\Desktop\\Desktop Files\\Capstone Project\\Capstone Project\\data\\knowledge_base\\billing-insurance-v1.md",
+    "D:\\narasimha.murthy-OneDrive\\OneDrive - Course5 Intelligence Limted\\New folder\\Desktop\\Desktop Files\\Capstone Project\\Capstone Project\\data\\knowledge_base\\infection-control-v1.md",
+    "D:\\narasimha.murthy-OneDrive\\OneDrive - Course5 Intelligence Limted\\New folder\\Desktop\\Desktop Files\\Capstone Project\\Capstone Project\\data\\knowledge_base\\clinical-escalation-v1.md"
+  ]
+}
+
+Actual exit: 0

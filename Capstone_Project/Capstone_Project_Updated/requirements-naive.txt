@@ -1,0 +1,5 @@
+# Approved direct dependencies; tested transitive versions recorded after installation.
+# 1.67's bundled agent templates exceeded this workspace's Windows path limit.
+streamlit==1.50.0
+chromadb>=1.5.9,<2
+pypdf>=7.1.1,<8

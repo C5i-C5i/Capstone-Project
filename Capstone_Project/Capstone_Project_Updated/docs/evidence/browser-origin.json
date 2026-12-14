@@ -1,0 +1,20 @@
+[
+  {
+    "origin": "http://127.0.0.1:8765",
+    "http_status": 503,
+    "accepted_form": true,
+    "missing_configuration_explained": true
+  },
+  {
+    "origin": "http://localhost:8765",
+    "http_status": 503,
+    "accepted_form": true,
+    "missing_configuration_explained": true
+  },
+  {
+    "origin": "https://synthetic-attacker.invalid",
+    "http_status": 403,
+    "accepted_form": false,
+    "missing_configuration_explained": false
+  }
+]

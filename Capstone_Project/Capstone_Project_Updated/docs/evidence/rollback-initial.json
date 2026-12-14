@@ -1,0 +1,947 @@
+{
+  "kind": "rollback",
+  "synthetic": true,
+  "worker_disabled": true,
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\Posa.krishna\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+        "-B",
+        "scripts/prepare_demo.py",
+        "--output",
+        "C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\docs\\evidence\\deploy-work\\outputs"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"published\": 1, \"duplicates\": 0, \"synthetic\": true}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "build",
+        "--build-arg",
+        "RELEASE_ID=capstone-a",
+        "-t",
+        "survey-metric-assistant:capstone-a",
+        "."
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "#0 building with \"desktop-linux\" instance using docker driver\n\n#1 [internal] load build definition from Dockerfile\n#1 transferring dockerfile: 802B 0.0s done\n#1 DONE 0.0s\n\n#2 [internal] load metadata for docker.io/library/python:3.14.0-slim-bookworm@sha256:d13fa0424035d290decef3d575cea23d1b7d5952cdf429df8f5542c71e961576\n#2 DONE 0.1s\n\n#3 [internal] load .dockerignore\n#3 transferring context: 187B 0.0s done\n#3 DONE 0.0s\n\n#4 [1/7] FROM docker.io/library/python:3.14.0-slim-bookworm@sha256:d13fa0424035d290decef3d575cea23d1b7d5952cdf429df8f5542c71e961576\n#4 resolve docker.io/library/python:3.14.0-slim-bookworm@sha256:d13fa0424035d290decef3d575cea23d1b7d5952cdf429df8f5542c71e961576 0.0s done\n#4 DONE 0.0s\n\n#5 [internal] load build context\n#5 transferring context: 39.39kB 0.0s done\n#5 DONE 0.0s\n\n#6 [2/7] WORKDIR /app\n#6 CACHED\n\n#7 [3/7] COPY src /app/src\n#7 DONE 0.0s\n\n#8 [4/7] COPY contracts /app/contracts\n#8 DONE 0.1s\n\n#9 [5/7] COPY scripts/healthcheck.py /app/healthcheck.py\n#9 DONE 0.1s\n\n#10 [6/7] COPY scripts/smoke.py /app/smoke.py\n#10 DONE 0.1s\n\n#11 [7/7] RUN mkdir -p /outputs /snapshot /catalog /authority && chown -R 10001:10001 /outputs\n#11 DONE 0.4s\n\n#12 exporting to image\n#12 exporting layers\n#12 exporting layers 0.3s done\n#12 exporting manifest sha256:3c8fabbbc6cf1d5a891908a0bd7d1ba947723cb36a7cb78635d0d4432f3b658d 0.0s done\n#12 exporting config sha256:ecedce452ef3d5117bd69216ebc333e23f0ca3afc9d5c01a623c6e54c9d9b59a 0.0s done\n#12 exporting attestation manifest sha256:a99f0443eacdd7a0d311679ca8a4b9f6ad952573fafa48905fe3e813b254f665 0.0s done\n#12 exporting manifest list sha256:792e00b4af272b7ee880164efa4d44bc45282d23bb1ad306f7bdc04efa6c28db 0.0s done\n#12 naming to docker.io/library/survey-metric-assistant:capstone-a done\n#12 unpacking to docker.io/library/survey-metric-assistant:capstone-a 0.1s done\n#12 DONE 0.5s\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "build",
+        "--build-arg",
+        "RELEASE_ID=capstone-b",
+        "-t",
+        "survey-metric-assistant:capstone-b",
+        "."
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "#0 building with \"desktop-linux\" instance using docker driver\n\n#1 [internal] load build definition from Dockerfile\n#1 transferring dockerfile: 802B 0.0s done\n#1 DONE 0.0s\n\n#2 [internal] load metadata for docker.io/library/python:3.14.0-slim-bookworm@sha256:d13fa0424035d290decef3d575cea23d1b7d5952cdf429df8f5542c71e961576\n#2 DONE 0.0s\n\n#3 [internal] load .dockerignore\n#3 transferring context: 187B 0.0s done\n#3 DONE 0.0s\n\n#4 [1/7] FROM docker.io/library/python:3.14.0-slim-bookworm@sha256:d13fa0424035d290decef3d575cea23d1b7d5952cdf429df8f5542c71e961576\n#4 resolve docker.io/library/python:3.14.0-slim-bookworm@sha256:d13fa0424035d290decef3d575cea23d1b7d5952cdf429df8f5542c71e961576 0.0s done\n#4 DONE 0.1s\n\n#5 [internal] load build context\n#5 transferring context: 1.12kB 0.0s done\n#5 DONE 0.0s\n\n#6 [2/7] WORKDIR /app\n#6 CACHED\n\n#7 [3/7] COPY src /app/src\n#7 CACHED\n\n#8 [4/7] COPY contracts /app/contracts\n#8 CACHED\n\n#9 [5/7] COPY scripts/healthcheck.py /app/healthcheck.py\n#9 CACHED\n\n#10 [6/7] COPY scripts/smoke.py /app/smoke.py\n#10 CACHED\n\n#11 [7/7] RUN mkdir -p /outputs /snapshot /catalog /authority && chown -R 10001:10001 /outputs\n#11 DONE 0.2s\n\n#12 exporting to image\n#12 exporting layers 0.1s done\n#12 exporting manifest sha256:2df7c618dfbe243deba13fc973fbaf5ec9bfed5c3e616ac5564a2e7008e3c938 0.0s done\n#12 exporting config sha256:121073e152ac8e0c008363f6968316ada4fdac6b1f8844436b37fea34c128633 0.0s done\n#12 exporting attestation manifest sha256:e2aef39196e3e5a808f38d5252d822e44db0cef250c91a5dadc11939000fd1f6 0.0s done\n#12 exporting manifest list sha256:1794bd76ba270fb767f5df5b8c67751f2bff11d9c661ae490810629126a43f71 0.0s done\n#12 naming to docker.io/library/survey-metric-assistant:capstone-b done\n#12 unpacking to docker.io/library/survey-metric-assistant:capstone-b 0.0s done\n#12 DONE 0.3s\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "run",
+        "-d",
+        "--name",
+        "survey-capstone-d99bfa57-0",
+        "--read-only",
+        "--cap-drop=ALL",
+        "--security-opt=no-new-privileges",
+        "--tmpfs",
+        "/tmp:rw,noexec,nosuid,size=16m",
+        "-p",
+        "127.0.0.1:8765:8000",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\data,target=/snapshot,readonly",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\knowledge\\catalog,target=/catalog,readonly",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\knowledge\\catalog,target=/authority,readonly",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\docs\\evidence\\deploy-work\\release-a.json,target=/release.json,readonly",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\docs\\evidence\\deploy-work\\outputs,target=/outputs",
+        "-e",
+        "SURVEY_RELEASE_MANIFEST=/release.json",
+        "-e",
+        "SURVEY_APPROVAL_JOURNAL=/authority/events.jsonl",
+        "survey-metric-assistant:capstone-a"
+      ],
+      "exit_code": 0,
+      "stdout": "9e454ea94ff1d438336e0aec1ee4b59ca4d06fa04cc6aede6a2df1db55022dbc\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-0"
+      ],
+      "exit_code": 0,
+      "stdout": "\"starting\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-0"
+      ],
+      "exit_code": 0,
+      "stdout": "\"starting\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-0"
+      ],
+      "exit_code": 0,
+      "stdout": "\"starting\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-0"
+      ],
+      "exit_code": 0,
+      "stdout": "\"starting\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-0"
+      ],
+      "exit_code": 0,
+      "stdout": "\"starting\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-0"
+      ],
+      "exit_code": 0,
+      "stdout": "\"healthy\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "exec",
+        "survey-capstone-d99bfa57-0",
+        "python",
+        "-B",
+        "/app/smoke.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"passed\": true, \"cases\": 3, \"figures\": [{\"definition_key\": \"completion_rate:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-09-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"68.00\", \"unit\": \"percent\"}}, {\"definition_key\": \"satisfaction_mean:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-09-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"3.47\", \"unit\": \"points\"}}, {\"definition_key\": \"completion_rate:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-08-01T00:00:00Z\", \"end\": \"2026-09-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"54.29\", \"unit\": \"percent\"}}, {\"definition_key\": \"completion_rate:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-09-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"68.00\", \"unit\": \"percent\"}}, {\"definition_key\": \"period_change:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-09-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"13.71\", \"unit\": \"percentage_points\"}}], \"snapshot\": {\"snapshot_id\": \"snap-e84a07e7abbe8612ddaefd14\", \"logical_sha256\": \"e84a07e7abbe8612ddaefd144c22886e29fec51626eb1c14e2bf56384f5852f3\", \"file_sha256\": \"16d286a41c661e45c33a68495dad01f7ced81b51ae4347b2d436c5dc1ca9dc25\", \"schema_version\": 1, \"coverage\": {\"start\": \"2026-01-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}, \"as_of\": \"2026-10-01T00:00:00Z\", \"synthetic\": true}, \"duplicate_reports\": 1, \"catalog_sha256\": \"6ad63e2690d91fc84f1abb10832a88c53c6d6550bb831a383daa311fc5cda581\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{.Image}}",
+        "survey-capstone-d99bfa57-0"
+      ],
+      "exit_code": 0,
+      "stdout": "sha256:792e00b4af272b7ee880164efa4d44bc45282d23bb1ad306f7bdc04efa6c28db\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .HostConfig}}",
+        "survey-capstone-d99bfa57-0"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"Binds\":null,\"ContainerIDFile\":\"\",\"LogConfig\":{\"Type\":\"local\",\"Config\":{}},\"NetworkMode\":\"bridge\",\"PortBindings\":{\"8000/tcp\":[{\"HostIp\":\"127.0.0.1\",\"HostPort\":\"8765\"}]},\"RestartPolicy\":{\"Name\":\"no\",\"MaximumRetryCount\":0},\"AutoRemove\":false,\"VolumeDriver\":\"\",\"VolumesFrom\":null,\"ConsoleSize\":[0,0],\"CapAdd\":null,\"CapDrop\":[\"ALL\"],\"CgroupnsMode\":\"private\",\"Dns\":null,\"DnsOptions\":[],\"DnsSearch\":[],\"ExtraHosts\":null,\"GroupAdd\":null,\"IpcMode\":\"private\",\"Cgroup\":\"\",\"Links\":null,\"OomScoreAdj\":0,\"PidMode\":\"\",\"Privileged\":false,\"PublishAllPorts\":false,\"ReadonlyRootfs\":true,\"SecurityOpt\":[\"no-new-privileges\"],\"Tmpfs\":{\"/tmp\":\"rw,noexec,nosuid,size=16m\"},\"UTSMode\":\"\",\"UsernsMode\":\"\",\"ShmSize\":67108864,\"Runtime\":\"runc\",\"Isolation\":\"\",\"CpuShares\":0,\"Memory\":0,\"NanoCpus\":0,\"CgroupParent\":\"\",\"BlkioWeight\":0,\"BlkioWeightDevice\":[],\"BlkioDeviceReadBps\":[],\"BlkioDeviceWriteBps\":[],\"BlkioDeviceReadIOps\":[],\"BlkioDeviceWriteIOps\":[],\"CpuPeriod\":0,\"CpuQuota\":0,\"CpuRealtimePeriod\":0,\"CpuRealtimeRuntime\":0,\"CpusetCpus\":\"\",\"CpusetMems\":\"\",\"Devices\":[],\"DeviceCgroupRules\":null,\"DeviceRequests\":null,\"MemoryReservation\":0,\"MemorySwap\":0,\"MemorySwappiness\":null,\"OomKillDisable\":null,\"PidsLimit\":null,\"Ulimits\":null,\"CpuCount\":0,\"CpuPercent\":0,\"IOMaximumIOps\":0,\"IOMaximumBandwidth\":0,\"Mounts\":[{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\data\",\"Target\":\"/snapshot\",\"ReadOnly\":true},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\knowledge\\\\catalog\",\"Target\":\"/catalog\",\"ReadOnly\":true},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\knowledge\\\\catalog\",\"Target\":\"/authority\",\"ReadOnly\":true},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\docs\\\\evidence\\\\deploy-work\\\\release-a.json\",\"Target\":\"/release.json\",\"ReadOnly\":true},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\docs\\\\evidence\\\\deploy-work\\\\outputs\",\"Target\":\"/outputs\"}],\"MaskedPaths\":[\"/proc/acpi\",\"/proc/asound\",\"/proc/interrupts\",\"/proc/kcore\",\"/proc/keys\",\"/proc/latency_stats\",\"/proc/sched_debug\",\"/proc/scsi\",\"/proc/timer_list\",\"/proc/timer_stats\",\"/sys/devices/virtual/powercap\",\"/sys/firmware\"],\"ReadonlyPaths\":[\"/proc/bus\",\"/proc/fs\",\"/proc/irq\",\"/proc/sys\",\"/proc/sysrq-trigger\"]}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .Mounts}}",
+        "survey-capstone-d99bfa57-0"
+      ],
+      "exit_code": 0,
+      "stdout": "[{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\knowledge\\\\catalog\",\"Destination\":\"/authority\",\"Mode\":\"\",\"RW\":false,\"Propagation\":\"rprivate\"},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\knowledge\\\\catalog\",\"Destination\":\"/catalog\",\"Mode\":\"\",\"RW\":false,\"Propagation\":\"rprivate\"},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\docs\\\\evidence\\\\deploy-work\\\\outputs\",\"Destination\":\"/outputs\",\"Mode\":\"\",\"RW\":true,\"Propagation\":\"rprivate\"},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\docs\\\\evidence\\\\deploy-work\\\\release-a.json\",\"Destination\":\"/release.json\",\"Mode\":\"\",\"RW\":false,\"Propagation\":\"rprivate\"},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\data\",\"Destination\":\"/snapshot\",\"Mode\":\"\",\"RW\":false,\"Propagation\":\"rprivate\"}]\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{.Config.User}}",
+        "survey-capstone-d99bfa57-0"
+      ],
+      "exit_code": 0,
+      "stdout": "10001:10001\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "stop",
+        "survey-capstone-d99bfa57-0"
+      ],
+      "exit_code": 0,
+      "stdout": "survey-capstone-d99bfa57-0\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "run",
+        "-d",
+        "--name",
+        "survey-capstone-d99bfa57-1",
+        "--read-only",
+        "--cap-drop=ALL",
+        "--security-opt=no-new-privileges",
+        "--tmpfs",
+        "/tmp:rw,noexec,nosuid,size=16m",
+        "-p",
+        "127.0.0.1:8765:8000",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\data,target=/snapshot,readonly",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\knowledge\\catalog,target=/catalog,readonly",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\knowledge\\catalog,target=/authority,readonly",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\docs\\evidence\\deploy-work\\release-b.json,target=/release.json,readonly",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\docs\\evidence\\deploy-work\\outputs,target=/outputs",
+        "-e",
+        "SURVEY_RELEASE_MANIFEST=/release.json",
+        "-e",
+        "SURVEY_APPROVAL_JOURNAL=/authority/events.jsonl",
+        "survey-metric-assistant:capstone-b"
+      ],
+      "exit_code": 0,
+      "stdout": "6ef35967574f397b086ffdc521a71fe7d82856c1eeb2842ec2ee6c9b04f792a7\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-1"
+      ],
+      "exit_code": 0,
+      "stdout": "\"starting\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-1"
+      ],
+      "exit_code": 0,
+      "stdout": "\"starting\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-1"
+      ],
+      "exit_code": 0,
+      "stdout": "\"starting\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-1"
+      ],
+      "exit_code": 0,
+      "stdout": "\"starting\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-1"
+      ],
+      "exit_code": 0,
+      "stdout": "\"healthy\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "exec",
+        "survey-capstone-d99bfa57-1",
+        "python",
+        "-B",
+        "/app/smoke.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"passed\": true, \"cases\": 3, \"figures\": [{\"definition_key\": \"completion_rate:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-09-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"68.00\", \"unit\": \"percent\"}}, {\"definition_key\": \"satisfaction_mean:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-09-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"3.47\", \"unit\": \"points\"}}, {\"definition_key\": \"completion_rate:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-08-01T00:00:00Z\", \"end\": \"2026-09-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"54.29\", \"unit\": \"percent\"}}, {\"definition_key\": \"completion_rate:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-09-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"68.00\", \"unit\": \"percent\"}}, {\"definition_key\": \"period_change:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-09-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"13.71\", \"unit\": \"percentage_points\"}}], \"snapshot\": {\"snapshot_id\": \"snap-e84a07e7abbe8612ddaefd14\", \"logical_sha256\": \"e84a07e7abbe8612ddaefd144c22886e29fec51626eb1c14e2bf56384f5852f3\", \"file_sha256\": \"16d286a41c661e45c33a68495dad01f7ced81b51ae4347b2d436c5dc1ca9dc25\", \"schema_version\": 1, \"coverage\": {\"start\": \"2026-01-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}, \"as_of\": \"2026-10-01T00:00:00Z\", \"synthetic\": true}, \"duplicate_reports\": 1, \"catalog_sha256\": \"6ad63e2690d91fc84f1abb10832a88c53c6d6550bb831a383daa311fc5cda581\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{.Image}}",
+        "survey-capstone-d99bfa57-1"
+      ],
+      "exit_code": 0,
+      "stdout": "sha256:1794bd76ba270fb767f5df5b8c67751f2bff11d9c661ae490810629126a43f71\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .HostConfig}}",
+        "survey-capstone-d99bfa57-1"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"Binds\":null,\"ContainerIDFile\":\"\",\"LogConfig\":{\"Type\":\"local\",\"Config\":{}},\"NetworkMode\":\"bridge\",\"PortBindings\":{\"8000/tcp\":[{\"HostIp\":\"127.0.0.1\",\"HostPort\":\"8765\"}]},\"RestartPolicy\":{\"Name\":\"no\",\"MaximumRetryCount\":0},\"AutoRemove\":false,\"VolumeDriver\":\"\",\"VolumesFrom\":null,\"ConsoleSize\":[0,0],\"CapAdd\":null,\"CapDrop\":[\"ALL\"],\"CgroupnsMode\":\"private\",\"Dns\":null,\"DnsOptions\":[],\"DnsSearch\":[],\"ExtraHosts\":null,\"GroupAdd\":null,\"IpcMode\":\"private\",\"Cgroup\":\"\",\"Links\":null,\"OomScoreAdj\":0,\"PidMode\":\"\",\"Privileged\":false,\"PublishAllPorts\":false,\"ReadonlyRootfs\":true,\"SecurityOpt\":[\"no-new-privileges\"],\"Tmpfs\":{\"/tmp\":\"rw,noexec,nosuid,size=16m\"},\"UTSMode\":\"\",\"UsernsMode\":\"\",\"ShmSize\":67108864,\"Runtime\":\"runc\",\"Isolation\":\"\",\"CpuShares\":0,\"Memory\":0,\"NanoCpus\":0,\"CgroupParent\":\"\",\"BlkioWeight\":0,\"BlkioWeightDevice\":[],\"BlkioDeviceReadBps\":[],\"BlkioDeviceWriteBps\":[],\"BlkioDeviceReadIOps\":[],\"BlkioDeviceWriteIOps\":[],\"CpuPeriod\":0,\"CpuQuota\":0,\"CpuRealtimePeriod\":0,\"CpuRealtimeRuntime\":0,\"CpusetCpus\":\"\",\"CpusetMems\":\"\",\"Devices\":[],\"DeviceCgroupRules\":null,\"DeviceRequests\":null,\"MemoryReservation\":0,\"MemorySwap\":0,\"MemorySwappiness\":null,\"OomKillDisable\":null,\"PidsLimit\":null,\"Ulimits\":null,\"CpuCount\":0,\"CpuPercent\":0,\"IOMaximumIOps\":0,\"IOMaximumBandwidth\":0,\"Mounts\":[{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\data\",\"Target\":\"/snapshot\",\"ReadOnly\":true},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\knowledge\\\\catalog\",\"Target\":\"/catalog\",\"ReadOnly\":true},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\knowledge\\\\catalog\",\"Target\":\"/authority\",\"ReadOnly\":true},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\docs\\\\evidence\\\\deploy-work\\\\release-b.json\",\"Target\":\"/release.json\",\"ReadOnly\":true},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\docs\\\\evidence\\\\deploy-work\\\\outputs\",\"Target\":\"/outputs\"}],\"MaskedPaths\":[\"/proc/acpi\",\"/proc/asound\",\"/proc/interrupts\",\"/proc/kcore\",\"/proc/keys\",\"/proc/latency_stats\",\"/proc/sched_debug\",\"/proc/scsi\",\"/proc/timer_list\",\"/proc/timer_stats\",\"/sys/devices/virtual/powercap\",\"/sys/firmware\"],\"ReadonlyPaths\":[\"/proc/bus\",\"/proc/fs\",\"/proc/irq\",\"/proc/sys\",\"/proc/sysrq-trigger\"]}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .Mounts}}",
+        "survey-capstone-d99bfa57-1"
+      ],
+      "exit_code": 0,
+      "stdout": "[{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\knowledge\\\\catalog\",\"Destination\":\"/authority\",\"Mode\":\"\",\"RW\":false,\"Propagation\":\"rprivate\"},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\knowledge\\\\catalog\",\"Destination\":\"/catalog\",\"Mode\":\"\",\"RW\":false,\"Propagation\":\"rprivate\"},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\docs\\\\evidence\\\\deploy-work\\\\outputs\",\"Destination\":\"/outputs\",\"Mode\":\"\",\"RW\":true,\"Propagation\":\"rprivate\"},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\docs\\\\evidence\\\\deploy-work\\\\release-b.json\",\"Destination\":\"/release.json\",\"Mode\":\"\",\"RW\":false,\"Propagation\":\"rprivate\"},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\data\",\"Destination\":\"/snapshot\",\"Mode\":\"\",\"RW\":false,\"Propagation\":\"rprivate\"}]\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{.Config.User}}",
+        "survey-capstone-d99bfa57-1"
+      ],
+      "exit_code": 0,
+      "stdout": "10001:10001\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "stop",
+        "survey-capstone-d99bfa57-1"
+      ],
+      "exit_code": 0,
+      "stdout": "survey-capstone-d99bfa57-1\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "run",
+        "-d",
+        "--name",
+        "survey-capstone-d99bfa57-2",
+        "--read-only",
+        "--cap-drop=ALL",
+        "--security-opt=no-new-privileges",
+        "--tmpfs",
+        "/tmp:rw,noexec,nosuid,size=16m",
+        "-p",
+        "127.0.0.1:8765:8000",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\data,target=/snapshot,readonly",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\knowledge\\catalog,target=/catalog,readonly",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\knowledge\\catalog,target=/authority,readonly",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\docs\\evidence\\deploy-work\\release-a.json,target=/release.json,readonly",
+        "--mount",
+        "type=bind,source=C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\docs\\evidence\\deploy-work\\outputs,target=/outputs",
+        "-e",
+        "SURVEY_RELEASE_MANIFEST=/release.json",
+        "-e",
+        "SURVEY_APPROVAL_JOURNAL=/authority/events.jsonl",
+        "survey-metric-assistant:capstone-a"
+      ],
+      "exit_code": 0,
+      "stdout": "ac549ee30b6f155ae2ddcae52d79d2170407d6e138ea0883394f5bd6be7aa5b8\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-2"
+      ],
+      "exit_code": 0,
+      "stdout": "\"starting\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-2"
+      ],
+      "exit_code": 0,
+      "stdout": "\"starting\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-2"
+      ],
+      "exit_code": 0,
+      "stdout": "\"starting\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-2"
+      ],
+      "exit_code": 0,
+      "stdout": "\"starting\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State.Health.Status}}",
+        "survey-capstone-d99bfa57-2"
+      ],
+      "exit_code": 0,
+      "stdout": "\"healthy\"\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "exec",
+        "survey-capstone-d99bfa57-2",
+        "python",
+        "-B",
+        "/app/smoke.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"passed\": true, \"cases\": 3, \"figures\": [{\"definition_key\": \"completion_rate:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-09-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"68.00\", \"unit\": \"percent\"}}, {\"definition_key\": \"satisfaction_mean:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-09-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"3.47\", \"unit\": \"points\"}}, {\"definition_key\": \"completion_rate:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-08-01T00:00:00Z\", \"end\": \"2026-09-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"54.29\", \"unit\": \"percent\"}}, {\"definition_key\": \"completion_rate:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-09-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"68.00\", \"unit\": \"percent\"}}, {\"definition_key\": \"period_change:1\", \"scope\": {\"survey\": 1, \"period\": {\"start\": \"2026-09-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}}, \"dimensions\": {}, \"result\": {\"status\": \"ok\", \"value\": \"13.71\", \"unit\": \"percentage_points\"}}], \"snapshot\": {\"snapshot_id\": \"snap-e84a07e7abbe8612ddaefd14\", \"logical_sha256\": \"e84a07e7abbe8612ddaefd144c22886e29fec51626eb1c14e2bf56384f5852f3\", \"file_sha256\": \"16d286a41c661e45c33a68495dad01f7ced81b51ae4347b2d436c5dc1ca9dc25\", \"schema_version\": 1, \"coverage\": {\"start\": \"2026-01-01T00:00:00Z\", \"end\": \"2026-10-01T00:00:00Z\"}, \"as_of\": \"2026-10-01T00:00:00Z\", \"synthetic\": true}, \"duplicate_reports\": 1, \"catalog_sha256\": \"6ad63e2690d91fc84f1abb10832a88c53c6d6550bb831a383daa311fc5cda581\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{.Image}}",
+        "survey-capstone-d99bfa57-2"
+      ],
+      "exit_code": 0,
+      "stdout": "sha256:792e00b4af272b7ee880164efa4d44bc45282d23bb1ad306f7bdc04efa6c28db\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .HostConfig}}",
+        "survey-capstone-d99bfa57-2"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"Binds\":null,\"ContainerIDFile\":\"\",\"LogConfig\":{\"Type\":\"local\",\"Config\":{}},\"NetworkMode\":\"bridge\",\"PortBindings\":{\"8000/tcp\":[{\"HostIp\":\"127.0.0.1\",\"HostPort\":\"8765\"}]},\"RestartPolicy\":{\"Name\":\"no\",\"MaximumRetryCount\":0},\"AutoRemove\":false,\"VolumeDriver\":\"\",\"VolumesFrom\":null,\"ConsoleSize\":[0,0],\"CapAdd\":null,\"CapDrop\":[\"ALL\"],\"CgroupnsMode\":\"private\",\"Dns\":null,\"DnsOptions\":[],\"DnsSearch\":[],\"ExtraHosts\":null,\"GroupAdd\":null,\"IpcMode\":\"private\",\"Cgroup\":\"\",\"Links\":null,\"OomScoreAdj\":0,\"PidMode\":\"\",\"Privileged\":false,\"PublishAllPorts\":false,\"ReadonlyRootfs\":true,\"SecurityOpt\":[\"no-new-privileges\"],\"Tmpfs\":{\"/tmp\":\"rw,noexec,nosuid,size=16m\"},\"UTSMode\":\"\",\"UsernsMode\":\"\",\"ShmSize\":67108864,\"Runtime\":\"runc\",\"Isolation\":\"\",\"CpuShares\":0,\"Memory\":0,\"NanoCpus\":0,\"CgroupParent\":\"\",\"BlkioWeight\":0,\"BlkioWeightDevice\":[],\"BlkioDeviceReadBps\":[],\"BlkioDeviceWriteBps\":[],\"BlkioDeviceReadIOps\":[],\"BlkioDeviceWriteIOps\":[],\"CpuPeriod\":0,\"CpuQuota\":0,\"CpuRealtimePeriod\":0,\"CpuRealtimeRuntime\":0,\"CpusetCpus\":\"\",\"CpusetMems\":\"\",\"Devices\":[],\"DeviceCgroupRules\":null,\"DeviceRequests\":null,\"MemoryReservation\":0,\"MemorySwap\":0,\"MemorySwappiness\":null,\"OomKillDisable\":null,\"PidsLimit\":null,\"Ulimits\":null,\"CpuCount\":0,\"CpuPercent\":0,\"IOMaximumIOps\":0,\"IOMaximumBandwidth\":0,\"Mounts\":[{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\data\",\"Target\":\"/snapshot\",\"ReadOnly\":true},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\knowledge\\\\catalog\",\"Target\":\"/catalog\",\"ReadOnly\":true},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\knowledge\\\\catalog\",\"Target\":\"/authority\",\"ReadOnly\":true},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\docs\\\\evidence\\\\deploy-work\\\\release-a.json\",\"Target\":\"/release.json\",\"ReadOnly\":true},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\docs\\\\evidence\\\\deploy-work\\\\outputs\",\"Target\":\"/outputs\"}],\"MaskedPaths\":[\"/proc/acpi\",\"/proc/asound\",\"/proc/interrupts\",\"/proc/kcore\",\"/proc/keys\",\"/proc/latency_stats\",\"/proc/sched_debug\",\"/proc/scsi\",\"/proc/timer_list\",\"/proc/timer_stats\",\"/sys/devices/virtual/powercap\",\"/sys/firmware\"],\"ReadonlyPaths\":[\"/proc/bus\",\"/proc/fs\",\"/proc/irq\",\"/proc/sys\",\"/proc/sysrq-trigger\"]}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .Mounts}}",
+        "survey-capstone-d99bfa57-2"
+      ],
+      "exit_code": 0,
+      "stdout": "[{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\knowledge\\\\catalog\",\"Destination\":\"/authority\",\"Mode\":\"\",\"RW\":false,\"Propagation\":\"rprivate\"},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\knowledge\\\\catalog\",\"Destination\":\"/catalog\",\"Mode\":\"\",\"RW\":false,\"Propagation\":\"rprivate\"},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\docs\\\\evidence\\\\deploy-work\\\\outputs\",\"Destination\":\"/outputs\",\"Mode\":\"\",\"RW\":true,\"Propagation\":\"rprivate\"},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\docs\\\\evidence\\\\deploy-work\\\\release-a.json\",\"Destination\":\"/release.json\",\"Mode\":\"\",\"RW\":false,\"Propagation\":\"rprivate\"},{\"Type\":\"bind\",\"Source\":\"C:\\\\Users\\\\Posa.krishna\\\\Downloads\\\\Capstone Project\\\\data\",\"Destination\":\"/snapshot\",\"Mode\":\"\",\"RW\":false,\"Propagation\":\"rprivate\"}]\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{.Config.User}}",
+        "survey-capstone-d99bfa57-2"
+      ],
+      "exit_code": 0,
+      "stdout": "10001:10001\n",
+      "stderr": ""
+    }
+  ],
+  "stages": [
+    {
+      "container": "survey-capstone-d99bfa57-0",
+      "image_id": "sha256:792e00b4af272b7ee880164efa4d44bc45282d23bb1ad306f7bdc04efa6c28db",
+      "container_health": "healthy",
+      "health": {
+        "checks": {
+          "audit": "ok",
+          "catalog": "ok",
+          "chat_configuration": "missing",
+          "model_availability": "not_probed",
+          "outputs": "ok",
+          "read_only": "ok",
+          "service": "ok",
+          "snapshot": "ok"
+        },
+        "release_id": "capstone-a",
+        "request_id": "request-71d0343605254960ac26bcd5b16c1d2e",
+        "status": "not_ready",
+        "synthetic": true,
+        "synthetic_label": "SYNTHETIC DATA - demonstration only"
+      },
+      "smoke": {
+        "passed": true,
+        "cases": 3,
+        "figures": [
+          {
+            "definition_key": "completion_rate:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-09-01T00:00:00Z",
+                "end": "2026-10-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "68.00",
+              "unit": "percent"
+            }
+          },
+          {
+            "definition_key": "satisfaction_mean:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-09-01T00:00:00Z",
+                "end": "2026-10-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "3.47",
+              "unit": "points"
+            }
+          },
+          {
+            "definition_key": "completion_rate:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-08-01T00:00:00Z",
+                "end": "2026-09-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "54.29",
+              "unit": "percent"
+            }
+          },
+          {
+            "definition_key": "completion_rate:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-09-01T00:00:00Z",
+                "end": "2026-10-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "68.00",
+              "unit": "percent"
+            }
+          },
+          {
+            "definition_key": "period_change:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-09-01T00:00:00Z",
+                "end": "2026-10-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "13.71",
+              "unit": "percentage_points"
+            }
+          }
+        ],
+        "snapshot": {
+          "snapshot_id": "snap-e84a07e7abbe8612ddaefd14",
+          "logical_sha256": "e84a07e7abbe8612ddaefd144c22886e29fec51626eb1c14e2bf56384f5852f3",
+          "file_sha256": "16d286a41c661e45c33a68495dad01f7ced81b51ae4347b2d436c5dc1ca9dc25",
+          "schema_version": 1,
+          "coverage": {
+            "start": "2026-01-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          },
+          "as_of": "2026-10-01T00:00:00Z",
+          "synthetic": true
+        },
+        "duplicate_reports": 1,
+        "catalog_sha256": "6ad63e2690d91fc84f1abb10832a88c53c6d6550bb831a383daa311fc5cda581"
+      },
+      "catalog_sha256": "6ad63e2690d91fc84f1abb10832a88c53c6d6550bb831a383daa311fc5cda581",
+      "duplicate_reports": 1,
+      "restrictions": {
+        "readonly_root": true,
+        "nonroot": true,
+        "readonly_data": true,
+        "readonly_catalog": true,
+        "readonly_authority": true
+      }
+    },
+    {
+      "container": "survey-capstone-d99bfa57-1",
+      "image_id": "sha256:1794bd76ba270fb767f5df5b8c67751f2bff11d9c661ae490810629126a43f71",
+      "container_health": "healthy",
+      "health": {
+        "checks": {
+          "audit": "ok",
+          "catalog": "ok",
+          "chat_configuration": "missing",
+          "model_availability": "not_probed",
+          "outputs": "ok",
+          "read_only": "ok",
+          "service": "ok",
+          "snapshot": "ok"
+        },
+        "release_id": "capstone-b",
+        "request_id": "request-0c23dcd17662435ab16119faba1ee517",
+        "status": "not_ready",
+        "synthetic": true,
+        "synthetic_label": "SYNTHETIC DATA - demonstration only"
+      },
+      "smoke": {
+        "passed": true,
+        "cases": 3,
+        "figures": [
+          {
+            "definition_key": "completion_rate:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-09-01T00:00:00Z",
+                "end": "2026-10-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "68.00",
+              "unit": "percent"
+            }
+          },
+          {
+            "definition_key": "satisfaction_mean:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-09-01T00:00:00Z",
+                "end": "2026-10-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "3.47",
+              "unit": "points"
+            }
+          },
+          {
+            "definition_key": "completion_rate:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-08-01T00:00:00Z",
+                "end": "2026-09-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "54.29",
+              "unit": "percent"
+            }
+          },
+          {
+            "definition_key": "completion_rate:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-09-01T00:00:00Z",
+                "end": "2026-10-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "68.00",
+              "unit": "percent"
+            }
+          },
+          {
+            "definition_key": "period_change:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-09-01T00:00:00Z",
+                "end": "2026-10-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "13.71",
+              "unit": "percentage_points"
+            }
+          }
+        ],
+        "snapshot": {
+          "snapshot_id": "snap-e84a07e7abbe8612ddaefd14",
+          "logical_sha256": "e84a07e7abbe8612ddaefd144c22886e29fec51626eb1c14e2bf56384f5852f3",
+          "file_sha256": "16d286a41c661e45c33a68495dad01f7ced81b51ae4347b2d436c5dc1ca9dc25",
+          "schema_version": 1,
+          "coverage": {
+            "start": "2026-01-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          },
+          "as_of": "2026-10-01T00:00:00Z",
+          "synthetic": true
+        },
+        "duplicate_reports": 1,
+        "catalog_sha256": "6ad63e2690d91fc84f1abb10832a88c53c6d6550bb831a383daa311fc5cda581"
+      },
+      "catalog_sha256": "6ad63e2690d91fc84f1abb10832a88c53c6d6550bb831a383daa311fc5cda581",
+      "duplicate_reports": 1,
+      "restrictions": {
+        "readonly_root": true,
+        "nonroot": true,
+        "readonly_data": true,
+        "readonly_catalog": true,
+        "readonly_authority": true
+      }
+    },
+    {
+      "container": "survey-capstone-d99bfa57-2",
+      "image_id": "sha256:792e00b4af272b7ee880164efa4d44bc45282d23bb1ad306f7bdc04efa6c28db",
+      "container_health": "healthy",
+      "health": {
+        "checks": {
+          "audit": "ok",
+          "catalog": "ok",
+          "chat_configuration": "missing",
+          "model_availability": "not_probed",
+          "outputs": "ok",
+          "read_only": "ok",
+          "service": "ok",
+          "snapshot": "ok"
+        },
+        "release_id": "capstone-a",
+        "request_id": "request-38292b0c325e44e0a83405040f884468",
+        "status": "not_ready",
+        "synthetic": true,
+        "synthetic_label": "SYNTHETIC DATA - demonstration only"
+      },
+      "smoke": {
+        "passed": true,
+        "cases": 3,
+        "figures": [
+          {
+            "definition_key": "completion_rate:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-09-01T00:00:00Z",
+                "end": "2026-10-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "68.00",
+              "unit": "percent"
+            }
+          },
+          {
+            "definition_key": "satisfaction_mean:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-09-01T00:00:00Z",
+                "end": "2026-10-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "3.47",
+              "unit": "points"
+            }
+          },
+          {
+            "definition_key": "completion_rate:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-08-01T00:00:00Z",
+                "end": "2026-09-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "54.29",
+              "unit": "percent"
+            }
+          },
+          {
+            "definition_key": "completion_rate:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-09-01T00:00:00Z",
+                "end": "2026-10-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "68.00",
+              "unit": "percent"
+            }
+          },
+          {
+            "definition_key": "period_change:1",
+            "scope": {
+              "survey": 1,
+              "period": {
+                "start": "2026-09-01T00:00:00Z",
+                "end": "2026-10-01T00:00:00Z"
+              }
+            },
+            "dimensions": {},
+            "result": {
+              "status": "ok",
+              "value": "13.71",
+              "unit": "percentage_points"
+            }
+          }
+        ],
+        "snapshot": {
+          "snapshot_id": "snap-e84a07e7abbe8612ddaefd14",
+          "logical_sha256": "e84a07e7abbe8612ddaefd144c22886e29fec51626eb1c14e2bf56384f5852f3",
+          "file_sha256": "16d286a41c661e45c33a68495dad01f7ced81b51ae4347b2d436c5dc1ca9dc25",
+          "schema_version": 1,
+          "coverage": {
+            "start": "2026-01-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          },
+          "as_of": "2026-10-01T00:00:00Z",
+          "synthetic": true
+        },
+        "duplicate_reports": 1,
+        "catalog_sha256": "6ad63e2690d91fc84f1abb10832a88c53c6d6550bb831a383daa311fc5cda581"
+      },
+      "catalog_sha256": "6ad63e2690d91fc84f1abb10832a88c53c6d6550bb831a383daa311fc5cda581",
+      "duplicate_reports": 1,
+      "restrictions": {
+        "readonly_root": true,
+        "nonroot": true,
+        "readonly_data": true,
+        "readonly_catalog": true,
+        "readonly_authority": true
+      }
+    }
+  ],
+  "duration_seconds": 40.507373700034805,
+  "transition_seconds": [
+    8.28250550001394,
+    10.684632599994075,
+    10.454922700009774
+  ],
+  "active_container": "survey-capstone-d99bfa57-2",
+  "port": 8765
+}

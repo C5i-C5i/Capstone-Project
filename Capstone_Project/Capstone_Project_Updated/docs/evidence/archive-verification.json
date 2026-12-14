@@ -1,0 +1,9 @@
+{
+  "archive": "dist\\capstone-demo.zip",
+  "files": 141,
+  "sha256": "3fae8b45a92936ef4f9c9168dc001a92c102a5518a830a56be6981d72b67d54f",
+  "manifest_hashes_match": true,
+  "secret_files_excluded": true,
+  "key_pattern_scan_passed": true,
+  "passed": true
+}

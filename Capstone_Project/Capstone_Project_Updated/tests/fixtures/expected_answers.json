@@ -1,0 +1,1980 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "method": "Independent Python record iteration and exact Fraction arithmetic; no SQL or production imports. Frozen outputs require explicit owner review.",
+  "answers": {
+    "Q01": [
+      {
+        "definition_key": "eligible_invitations:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 9,
+          "unit": "invitations"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 5,
+          "valid_score_count": 3,
+          "score_sum": 10
+        }
+      }
+    ],
+    "Q02": [
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 5,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 5,
+          "valid_score_count": 3,
+          "score_sum": 10
+        }
+      }
+    ],
+    "Q03": [
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "55.56",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 5,
+          "valid_score_count": 3,
+          "score_sum": 10
+        }
+      }
+    ],
+    "Q04": [
+      {
+        "definition_key": "satisfaction_valid_responses:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 3,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 5,
+          "valid_score_count": 3,
+          "score_sum": 10
+        }
+      }
+    ],
+    "Q05": [
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "3.33",
+          "unit": "points"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 5,
+          "valid_score_count": 3,
+          "score_sum": 10
+        }
+      }
+    ],
+    "Q06": [
+      {
+        "definition_key": "eligible_invitations:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 9,
+          "unit": "invitations"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 4,
+          "valid_score_count": 3,
+          "score_sum": 11
+        }
+      }
+    ],
+    "Q07": [
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 4,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 4,
+          "valid_score_count": 3,
+          "score_sum": 11
+        }
+      }
+    ],
+    "Q08": [
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "44.44",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 4,
+          "valid_score_count": 3,
+          "score_sum": 11
+        }
+      }
+    ],
+    "Q09": [
+      {
+        "definition_key": "satisfaction_valid_responses:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 3,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 4,
+          "valid_score_count": 3,
+          "score_sum": 11
+        }
+      }
+    ],
+    "Q10": [
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "3.67",
+          "unit": "points"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 4,
+          "valid_score_count": 3,
+          "score_sum": 11
+        }
+      }
+    ],
+    "Q11": [
+      {
+        "definition_key": "eligible_invitations:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 3,
+          "unit": "invitations"
+        },
+        "operands": {
+          "eligible_count": 3,
+          "completed_count": 2,
+          "valid_score_count": 2,
+          "score_sum": 6
+        }
+      }
+    ],
+    "Q12": [
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 2,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 3,
+          "completed_count": 2,
+          "valid_score_count": 2,
+          "score_sum": 6
+        }
+      }
+    ],
+    "Q13": [
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "66.67",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 3,
+          "completed_count": 2,
+          "valid_score_count": 2,
+          "score_sum": 6
+        }
+      }
+    ],
+    "Q14": [
+      {
+        "definition_key": "satisfaction_valid_responses:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 2,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 3,
+          "completed_count": 2,
+          "valid_score_count": 2,
+          "score_sum": 6
+        }
+      }
+    ],
+    "Q15": [
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "3.00",
+          "unit": "points"
+        },
+        "operands": {
+          "eligible_count": 3,
+          "completed_count": 2,
+          "valid_score_count": 2,
+          "score_sum": 6
+        }
+      }
+    ],
+    "Q16": [
+      {
+        "definition_key": "eligible_invitations:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 4,
+          "unit": "invitations"
+        },
+        "operands": {
+          "eligible_count": 4,
+          "completed_count": 3,
+          "valid_score_count": 3,
+          "score_sum": 9
+        }
+      }
+    ],
+    "Q17": [
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 3,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 4,
+          "completed_count": 3,
+          "valid_score_count": 3,
+          "score_sum": 9
+        }
+      }
+    ],
+    "Q18": [
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "75.00",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 4,
+          "completed_count": 3,
+          "valid_score_count": 3,
+          "score_sum": 9
+        }
+      }
+    ],
+    "Q19": [
+      {
+        "definition_key": "satisfaction_valid_responses:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 3,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 4,
+          "completed_count": 3,
+          "valid_score_count": 3,
+          "score_sum": 9
+        }
+      }
+    ],
+    "Q20": [
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "3.00",
+          "unit": "points"
+        },
+        "operands": {
+          "eligible_count": 4,
+          "completed_count": 3,
+          "valid_score_count": 3,
+          "score_sum": 9
+        }
+      }
+    ],
+    "Q21": [
+      {
+        "definition_key": "eligible_invitations:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 13,
+          "unit": "invitations"
+        },
+        "operands": {
+          "eligible_count": 13,
+          "completed_count": 7,
+          "valid_score_count": 6,
+          "score_sum": 20
+        }
+      }
+    ],
+    "Q22": [
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 7,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 13,
+          "completed_count": 7,
+          "valid_score_count": 6,
+          "score_sum": 20
+        }
+      }
+    ],
+    "Q23": [
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "53.85",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 13,
+          "completed_count": 7,
+          "valid_score_count": 6,
+          "score_sum": 20
+        }
+      }
+    ],
+    "Q24": [
+      {
+        "definition_key": "satisfaction_valid_responses:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 6,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 13,
+          "completed_count": 7,
+          "valid_score_count": 6,
+          "score_sum": 20
+        }
+      }
+    ],
+    "Q25": [
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "3.33",
+          "unit": "points"
+        },
+        "operands": {
+          "eligible_count": 13,
+          "completed_count": 7,
+          "valid_score_count": 6,
+          "score_sum": 20
+        }
+      }
+    ],
+    "Q26": [
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-07-01T00:00:00Z",
+            "end": "2026-08-01T00:00:00Z"
+          },
+          "region": "north"
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "100.00",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 1,
+          "completed_count": 1,
+          "valid_score_count": 1,
+          "score_sum": 5
+        }
+      }
+    ],
+    "Q27": [
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          },
+          "region": "east"
+        },
+        "dimensions": {},
+        "result": {
+          "status": "no_data",
+          "value": null,
+          "unit": "points",
+          "reason": "no_data"
+        },
+        "operands": {
+          "eligible_count": 1,
+          "completed_count": 1,
+          "valid_score_count": 0,
+          "score_sum": 0
+        }
+      }
+    ],
+    "Q28": [
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          },
+          "region": "west"
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 0,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 2,
+          "completed_count": 0,
+          "valid_score_count": 0,
+          "score_sum": 0
+        }
+      }
+    ],
+    "Q29": [
+      {
+        "definition_key": "eligible_invitations:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-01-01T00:00:00Z",
+            "end": "2026-02-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 0,
+          "unit": "invitations"
+        },
+        "operands": {
+          "eligible_count": 0,
+          "completed_count": 0,
+          "valid_score_count": 0,
+          "score_sum": 0
+        }
+      }
+    ],
+    "Q30": [
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          },
+          "region": "north"
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "3.00",
+          "unit": "points"
+        },
+        "operands": {
+          "eligible_count": 4,
+          "completed_count": 2,
+          "valid_score_count": 2,
+          "score_sum": 6
+        }
+      }
+    ],
+    "Q31": [
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "55.56",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 5,
+          "valid_score_count": 3,
+          "score_sum": 10
+        }
+      },
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "44.44",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 4,
+          "valid_score_count": 3,
+          "score_sum": 11
+        }
+      },
+      {
+        "definition_key": "period_change:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "-11.11",
+          "unit": "percentage_points"
+        },
+        "operands": {
+          "baseline": {
+            "eligible_count": 9,
+            "completed_count": 5,
+            "valid_score_count": 3,
+            "score_sum": 10
+          },
+          "current": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        }
+      }
+    ],
+    "Q32": [
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "3.33",
+          "unit": "points"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 5,
+          "valid_score_count": 3,
+          "score_sum": 10
+        }
+      },
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "3.67",
+          "unit": "points"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 4,
+          "valid_score_count": 3,
+          "score_sum": 11
+        }
+      },
+      {
+        "definition_key": "period_change:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "0.33",
+          "unit": "points"
+        },
+        "operands": {
+          "baseline": {
+            "eligible_count": 9,
+            "completed_count": 5,
+            "valid_score_count": 3,
+            "score_sum": 10
+          },
+          "current": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        }
+      }
+    ],
+    "Q33": [
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "north"
+        },
+        "result": {
+          "status": "ok",
+          "value": 2,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 5,
+          "completed_count": 2,
+          "valid_score_count": 2,
+          "score_sum": 8
+        }
+      },
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "north"
+        },
+        "result": {
+          "status": "ok",
+          "value": 2,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 4,
+          "completed_count": 2,
+          "valid_score_count": 2,
+          "score_sum": 6
+        }
+      },
+      {
+        "definition_key": "period_change:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "north"
+        },
+        "result": {
+          "status": "ok",
+          "value": 0,
+          "unit": "responses"
+        },
+        "operands": {
+          "baseline": {
+            "eligible_count": 5,
+            "completed_count": 2,
+            "valid_score_count": 2,
+            "score_sum": 8
+          },
+          "current": {
+            "eligible_count": 4,
+            "completed_count": 2,
+            "valid_score_count": 2,
+            "score_sum": 6
+          }
+        }
+      },
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "south"
+        },
+        "result": {
+          "status": "ok",
+          "value": 1,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 2,
+          "completed_count": 1,
+          "valid_score_count": 1,
+          "score_sum": 2
+        }
+      },
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "south"
+        },
+        "result": {
+          "status": "ok",
+          "value": 1,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 2,
+          "completed_count": 1,
+          "valid_score_count": 0,
+          "score_sum": 0
+        }
+      },
+      {
+        "definition_key": "period_change:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "south"
+        },
+        "result": {
+          "status": "ok",
+          "value": 0,
+          "unit": "responses"
+        },
+        "operands": {
+          "baseline": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 2
+          },
+          "current": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        }
+      },
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "east"
+        },
+        "result": {
+          "status": "ok",
+          "value": 1,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 1,
+          "completed_count": 1,
+          "valid_score_count": 0,
+          "score_sum": 0
+        }
+      },
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "east"
+        },
+        "result": {
+          "status": "ok",
+          "value": 1,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 1,
+          "completed_count": 1,
+          "valid_score_count": 1,
+          "score_sum": 5
+        }
+      },
+      {
+        "definition_key": "period_change:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "east"
+        },
+        "result": {
+          "status": "ok",
+          "value": 0,
+          "unit": "responses"
+        },
+        "operands": {
+          "baseline": {
+            "eligible_count": 1,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          },
+          "current": {
+            "eligible_count": 1,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 5
+          }
+        }
+      },
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "west"
+        },
+        "result": {
+          "status": "ok",
+          "value": 1,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 1,
+          "completed_count": 1,
+          "valid_score_count": 0,
+          "score_sum": 0
+        }
+      },
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "west"
+        },
+        "result": {
+          "status": "ok",
+          "value": 0,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 2,
+          "completed_count": 0,
+          "valid_score_count": 0,
+          "score_sum": 0
+        }
+      },
+      {
+        "definition_key": "period_change:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "west"
+        },
+        "result": {
+          "status": "ok",
+          "value": -1,
+          "unit": "responses"
+        },
+        "operands": {
+          "baseline": {
+            "eligible_count": 1,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          },
+          "current": {
+            "eligible_count": 2,
+            "completed_count": 0,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        }
+      }
+    ],
+    "Q34": [
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "north"
+        },
+        "result": {
+          "status": "ok",
+          "value": "57.14",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 7,
+          "completed_count": 4,
+          "valid_score_count": 4,
+          "score_sum": 14
+        }
+      },
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "north"
+        },
+        "result": {
+          "status": "ok",
+          "value": "60.00",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 5,
+          "completed_count": 3,
+          "valid_score_count": 3,
+          "score_sum": 9
+        }
+      },
+      {
+        "definition_key": "period_change:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "north"
+        },
+        "result": {
+          "status": "ok",
+          "value": "2.86",
+          "unit": "percentage_points"
+        },
+        "operands": {
+          "baseline": {
+            "eligible_count": 7,
+            "completed_count": 4,
+            "valid_score_count": 4,
+            "score_sum": 14
+          },
+          "current": {
+            "eligible_count": 5,
+            "completed_count": 3,
+            "valid_score_count": 3,
+            "score_sum": 9
+          }
+        }
+      },
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "south"
+        },
+        "result": {
+          "status": "ok",
+          "value": "33.33",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 3,
+          "completed_count": 1,
+          "valid_score_count": 1,
+          "score_sum": 2
+        }
+      },
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "south"
+        },
+        "result": {
+          "status": "ok",
+          "value": "75.00",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 4,
+          "completed_count": 3,
+          "valid_score_count": 2,
+          "score_sum": 6
+        }
+      },
+      {
+        "definition_key": "period_change:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "south"
+        },
+        "result": {
+          "status": "ok",
+          "value": "41.67",
+          "unit": "percentage_points"
+        },
+        "operands": {
+          "baseline": {
+            "eligible_count": 3,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 2
+          },
+          "current": {
+            "eligible_count": 4,
+            "completed_count": 3,
+            "valid_score_count": 2,
+            "score_sum": 6
+          }
+        }
+      },
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "east"
+        },
+        "result": {
+          "status": "ok",
+          "value": "100.00",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 1,
+          "completed_count": 1,
+          "valid_score_count": 0,
+          "score_sum": 0
+        }
+      },
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "east"
+        },
+        "result": {
+          "status": "ok",
+          "value": "50.00",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 2,
+          "completed_count": 1,
+          "valid_score_count": 1,
+          "score_sum": 5
+        }
+      },
+      {
+        "definition_key": "period_change:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "east"
+        },
+        "result": {
+          "status": "ok",
+          "value": "-50.00",
+          "unit": "percentage_points"
+        },
+        "operands": {
+          "baseline": {
+            "eligible_count": 1,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          },
+          "current": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 5
+          }
+        }
+      },
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "west"
+        },
+        "result": {
+          "status": "ok",
+          "value": "100.00",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 1,
+          "completed_count": 1,
+          "valid_score_count": 0,
+          "score_sum": 0
+        }
+      },
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "west"
+        },
+        "result": {
+          "status": "ok",
+          "value": "0.00",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 2,
+          "completed_count": 0,
+          "valid_score_count": 0,
+          "score_sum": 0
+        }
+      },
+      {
+        "definition_key": "period_change:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {
+          "region": "west"
+        },
+        "result": {
+          "status": "ok",
+          "value": "-100.00",
+          "unit": "percentage_points"
+        },
+        "operands": {
+          "baseline": {
+            "eligible_count": 1,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          },
+          "current": {
+            "eligible_count": 2,
+            "completed_count": 0,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        }
+      }
+    ],
+    "Q35": [
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          },
+          "region": "north"
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "50.00",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 4,
+          "completed_count": 2,
+          "valid_score_count": 2,
+          "score_sum": 6
+        }
+      },
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          },
+          "region": "south"
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "50.00",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 2,
+          "completed_count": 1,
+          "valid_score_count": 0,
+          "score_sum": 0
+        }
+      },
+      {
+        "definition_key": "segment_change:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          },
+          "region": "south"
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "0.00",
+          "unit": "percentage_points"
+        },
+        "operands": {
+          "baseline": {
+            "eligible_count": 4,
+            "completed_count": 2,
+            "valid_score_count": 2,
+            "score_sum": 6
+          },
+          "current": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        }
+      }
+    ],
+    "Q36": [
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          },
+          "region": "north"
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "3.00",
+          "unit": "points"
+        },
+        "operands": {
+          "eligible_count": 1,
+          "completed_count": 1,
+          "valid_score_count": 1,
+          "score_sum": 3
+        }
+      },
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          },
+          "region": "south"
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "3.00",
+          "unit": "points"
+        },
+        "operands": {
+          "eligible_count": 2,
+          "completed_count": 2,
+          "valid_score_count": 2,
+          "score_sum": 6
+        }
+      },
+      {
+        "definition_key": "segment_change:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          },
+          "region": "south"
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "0.00",
+          "unit": "points"
+        },
+        "operands": {
+          "baseline": {
+            "eligible_count": 1,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 3
+          },
+          "current": {
+            "eligible_count": 2,
+            "completed_count": 2,
+            "valid_score_count": 2,
+            "score_sum": 6
+          }
+        }
+      }
+    ],
+    "Q37": [
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 4,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 4,
+          "valid_score_count": 3,
+          "score_sum": 11
+        }
+      },
+      {
+        "definition_key": "completed_responses:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": 3,
+          "unit": "responses"
+        },
+        "operands": {
+          "eligible_count": 4,
+          "completed_count": 3,
+          "valid_score_count": 3,
+          "score_sum": 9
+        }
+      },
+      {
+        "definition_key": "segment_change:1",
+        "scope": {
+          "survey": 2,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": -1,
+          "unit": "responses"
+        },
+        "operands": {
+          "baseline": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          },
+          "current": {
+            "eligible_count": 4,
+            "completed_count": 3,
+            "valid_score_count": 3,
+            "score_sum": 9
+          }
+        }
+      }
+    ],
+    "Q38": [
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          },
+          "region": "east"
+        },
+        "dimensions": {},
+        "result": {
+          "status": "no_data",
+          "value": null,
+          "unit": "points",
+          "reason": "no_data"
+        },
+        "operands": {
+          "eligible_count": 1,
+          "completed_count": 1,
+          "valid_score_count": 0,
+          "score_sum": 0
+        }
+      },
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          },
+          "region": "west"
+        },
+        "dimensions": {},
+        "result": {
+          "status": "no_data",
+          "value": null,
+          "unit": "points",
+          "reason": "no_data"
+        },
+        "operands": {
+          "eligible_count": 1,
+          "completed_count": 1,
+          "valid_score_count": 0,
+          "score_sum": 0
+        }
+      },
+      {
+        "definition_key": "segment_change:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          },
+          "region": "west"
+        },
+        "dimensions": {},
+        "result": {
+          "status": "no_data",
+          "value": null,
+          "unit": "points",
+          "reason": "no_data"
+        },
+        "operands": {
+          "baseline": {
+            "eligible_count": 1,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          },
+          "current": {
+            "eligible_count": 1,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        }
+      }
+    ],
+    "Q39": [
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-07-01T00:00:00Z",
+            "end": "2026-08-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "50.00",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 2,
+          "completed_count": 1,
+          "valid_score_count": 1,
+          "score_sum": 5
+        }
+      },
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "55.56",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 5,
+          "valid_score_count": 3,
+          "score_sum": 10
+        }
+      },
+      {
+        "definition_key": "completion_rate:1",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "44.44",
+          "unit": "percent"
+        },
+        "operands": {
+          "eligible_count": 9,
+          "completed_count": 4,
+          "valid_score_count": 3,
+          "score_sum": 11
+        }
+      }
+    ],
+    "Q40": [
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-07-01T00:00:00Z",
+            "end": "2026-08-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "5.00",
+          "unit": "points"
+        },
+        "operands": {
+          "eligible_count": 2,
+          "completed_count": 1,
+          "valid_score_count": 1,
+          "score_sum": 5
+        }
+      },
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-08-01T00:00:00Z",
+            "end": "2026-09-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "3.20",
+          "unit": "points"
+        },
+        "operands": {
+          "eligible_count": 12,
+          "completed_count": 7,
+          "valid_score_count": 5,
+          "score_sum": 16
+        }
+      },
+      {
+        "definition_key": "satisfaction_mean:1",
+        "scope": {
+          "survey": "all",
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "dimensions": {},
+        "result": {
+          "status": "ok",
+          "value": "3.33",
+          "unit": "points"
+        },
+        "operands": {
+          "eligible_count": 13,
+          "completed_count": 7,
+          "valid_score_count": 6,
+          "score_sum": 20
+        }
+      }
+    ]
+  }
+}

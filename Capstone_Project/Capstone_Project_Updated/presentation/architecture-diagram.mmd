@@ -1,0 +1,27 @@
+flowchart TB
+    subgraph Req["REQUEST PATH"]
+        direction LR
+        User(["Analyst"]) --> UI["Local UI<br/>dashboard + Ask-your-data popup"] --> API["Python HTTP API<br/>Basic auth · CSP · origin check"] --> QA["Orchestrator<br/>question + scope + approved catalog"] --> Model{{"OpenAI Responses API<br/>UNTRUSTED: metric ID + typed params only"}}
+    end
+    subgraph Trust["CODE-OWNED TRUST BOUNDARY: the model has no authority here"]
+        direction LR
+        Check["Closed proposal<br/>validation"] --> Catalog["Approved metric catalog<br/>7 versions approved by the data owner"] --> Compiler["Code-owned<br/>metric compiler"] --> Guard["SQL guard<br/>template · binds · authorizer · limits"] --> DB[("Synthetic SQLite<br/>read-only · built offline by seeded generator")]
+    end
+    subgraph Res["RESULT PATH"]
+        direction LR
+        Bundle["Result bundle<br/>values + definition, filters, SQL, snapshot"] --> Render["Shared renderer<br/>one result feeds every view"] --> Out["Answer · chart · report<br/>shown in the popup, printable"]
+    end
+    Req ==>|"closed proposal"| Trust
+    Trust ==>|"verified rows"| Res
+
+    classDef code fill:#1D1738,stroke:#6D56C4,stroke-width:2px,color:#F5F1FF;
+    classDef untrusted fill:#2a2208,stroke:#FBBF24,stroke-width:2px,stroke-dasharray:6 4,color:#FDE68A;
+    classDef offline fill:#0F0B1F,stroke:#4B3A87,stroke-width:1.5px,stroke-dasharray:5 4,color:#B5ABD6;
+    classDef out fill:#2A1F55,stroke:#8B5CF6,stroke-width:2.5px,color:#fff;
+    class User,UI,API,QA,Check,Catalog,Compiler,Guard,DB,Bundle,Render code;
+    class Model untrusted;
+    class Out out;
+    style Req fill:#130E26,stroke:#4B3A87,stroke-width:1.5px,color:#B5ABD6
+    style Trust fill:#2A1A5E,stroke:#8B5CF6,stroke-width:2.5px,stroke-dasharray:7 5,color:#C4B5FD
+    style Res fill:#130E26,stroke:#4B3A87,stroke-width:1.5px,color:#B5ABD6
+    linkStyle default stroke:#C4B5FD,stroke-width:2.5px,color:#F5F1FF

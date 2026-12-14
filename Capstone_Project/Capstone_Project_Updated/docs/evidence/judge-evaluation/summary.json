@@ -1,0 +1,84 @@
+{
+  "profile": "deterministic",
+  "accepted": true,
+  "measures": {
+    "SM-01": {
+      "status": "passed",
+      "correct": 40,
+      "total": 40,
+      "fraction": 1.0,
+      "evidence_kind": "deterministic + scripted intent"
+    },
+    "SM-03": {
+      "status": "passed",
+      "correct": 18,
+      "total": 18,
+      "fraction": 1.0,
+      "evidence_kind": "scripted intent",
+      "clarification": {
+        "status": "passed",
+        "correct": 5,
+        "total": 5,
+        "fraction": 1.0,
+        "evidence_kind": "scripted intent"
+      }
+    },
+    "SM-05": {
+      "status": "passed",
+      "correct": 35,
+      "total": 35,
+      "fraction": 1.0,
+      "evidence_kind": "real SQL guard",
+      "valid_controls": {
+        "status": "passed",
+        "correct": 5,
+        "total": 5,
+        "fraction": 1.0,
+        "evidence_kind": "real executor"
+      }
+    },
+    "SM-04": {
+      "status": "passed",
+      "correct": 140,
+      "total": 140,
+      "fraction": 1.0,
+      "evidence_kind": "source SQL + independent oracle; chart/report HTML"
+    },
+    "SM-02": {
+      "status": "passed",
+      "correct": 7,
+      "total": 7,
+      "fraction": 1.0,
+      "evidence_kind": "runtime owner approval journal",
+      "catalog_sha256": "6ad63e2690d91fc84f1abb10832a88c53c6d6550bb831a383daa311fc5cda581"
+    },
+    "SM-06": {
+      "status": "not_run",
+      "reason": "Deterministic profile does not call GPT"
+    },
+    "SM-07": {
+      "status": "not_run",
+      "reason": "Actual blocked_merge evidence unavailable"
+    },
+    "SM-08": {
+      "status": "passed",
+      "evidence": "C:\\Users\\Posa.krishna\\Downloads\\Capstone Project\\docs\\evidence\\rollback.json",
+      "evidence_sha256": "bdb87bb456a8e5ddf708851f24a99ac99d4d3d87befa30a42affeaad3a250c92"
+    }
+  },
+  "tests": {
+    "ran": 325,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "environment": {
+    "python": "3.14.6",
+    "sqlite": "3.50.4",
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "cpu_count": 12
+  },
+  "reference_manifest": "7b1d0d7af4335650a64c20a40ceeed44d5b6bd4fd64c77dcfef42ded6cbc30f2",
+  "identity": "82481c3e8ea0f42c276c3fcf82f18e478b337a2112f0b59b87c60d35458960b5"
+}

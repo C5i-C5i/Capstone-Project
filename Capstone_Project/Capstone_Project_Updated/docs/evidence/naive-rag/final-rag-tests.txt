@@ -1,0 +1,9 @@
+.....................................2026-12-14 11:21:58.537 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+.2026-12-14 11:22:01.335 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+.
+----------------------------------------------------------------------
+Ran 39 tests in 20.157s
+
+OK
+
+Actual exit: 0

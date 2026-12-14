@@ -1,0 +1,8 @@
+{
+  "status": "NOT RUN",
+  "reason": "Real synthetic embedding ingestion received HTTP 401; no complete provider-embedded index is available. Repeating generation/evaluation calls would not establish retrieval performance.",
+  "frozen_cases": 16,
+  "live_recall": null,
+  "live_pass_rate": null,
+  "fake_fallback_used": false
+}

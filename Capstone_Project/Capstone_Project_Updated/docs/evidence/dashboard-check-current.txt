@@ -1,0 +1,4 @@
+Command: python -B scripts/check_dashboard.py --url http://127.0.0.1:50246
+Actual HTTP dashboard: 3/3 scopes; 15/15 KPI values match independent records; charts and branding present.
+
+Exit status: 0

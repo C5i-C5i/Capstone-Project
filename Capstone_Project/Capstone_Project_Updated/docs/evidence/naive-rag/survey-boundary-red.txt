@@ -1,0 +1,25 @@
+Command: .venv\Scripts\python.exe -B -m unittest discover -s tests -p test_naive_rag.py -k test_document_mode_refuses_survey_metric_requests
+F
+======================================================================
+FAIL: test_document_mode_refuses_survey_metric_requests (test_naive_rag.SafetyTraceEvaluationTests.test_document_mode_refuses_survey_metric_requests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\narasimha.murthy-OneDrive\OneDrive - Course5 Intelligence Limted\New folder\Desktop\Capstone Project\Capstone Project\tests\test_naive_rag.py", line 210, in test_document_mode_refuses_survey_metric_requests
+    self.assertEqual(assess('Calculate the survey completion rate')['outcome'],'refusal')
+                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\narasimha.murthy-OneDrive\OneDrive - Course5 Intelligence Limted\New folder\Desktop\Capstone Project\Capstone Project\tests\naive_support.py", line 17, in <lambda>
+    return lambda *a,**k: observed(test,MissingBehavior('naive_rag.'+module+'.'+name))
+                          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\narasimha.murthy-OneDrive\OneDrive - Course5 Intelligence Limted\New folder\Desktop\Capstone Project\Capstone Project\tests\behavior_support.py", line 45, in observed
+    test.assertNotIsInstance(result, MissingBehavior,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+                             f"Missing required behavior: {getattr(result, 'capability', '')}; no application implementation exists for this boundary")
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: MissingBehavior(capability='naive_rag.safety.assess') is an instance of <class 'behavior_support.MissingBehavior'> : Missing required behavior: naive_rag.safety.assess; no application implementation exists for this boundary
+
+----------------------------------------------------------------------
+Ran 1 test in 0.080s
+
+FAILED (failures=1)
+
+Exit status: 1

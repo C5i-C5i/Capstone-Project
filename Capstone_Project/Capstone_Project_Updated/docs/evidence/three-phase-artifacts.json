@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-20",
+  "git_identity": "unavailable: workspace has no Git repository",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "6090dae22c17e6c878dcaa63133b9be47981dcf4b1a830dd5dcdad716f6e598c"
+    },
+    {
+      "path": ".env.example",
+      "sha256": "ce354d6adaa8298ba8e1e9e122f8721e8ff8b6d0362a5c29a6f261dd665a0cb2"
+    },
+    {
+      "path": "docs/planning/BACKLOG.md",
+      "sha256": "f7b4e8363325257414ca7d4e932460188782fd343d0631d7b18dc66af26bb6bd"
+    },
+    {
+      "path": "docs/planning/DECISIONS.md",
+      "sha256": "d48c5e08fe1bd58c7c4f7382ca1dac231a5725062d0651f5a37a68b285611d4f"
+    },
+    {
+      "path": "specs/agent-workflow.md",
+      "sha256": "820fa3b62427cd39d8e47eee3005a0e5f3b5dfe58434ad80c70da2ca0d870a4f"
+    },
+    {
+      "path": "docs/datasets.md",
+      "sha256": "57a6d398a1664e0536f0cae911f13468e546412fa8e1538ef9a376d2e23a733b"
+    },
+    {
+      "path": "docs/evidence/openai-live.md",
+      "sha256": "37bc90922d42d795a0fc6eab712ea158ebe1dc36534053a9b89c784feebdc1d6"
+    },
+    {
+      "path": "specs/security-and-logging.md",
+      "sha256": "045cb53219d2088f1780e8ec627bde7e0db6809037f47b68270c0a77fee19e9d"
+    },
+    {
+      "path": "eval/heldout-evaluation.md",
+      "sha256": "81f2978f51181d43ef25418f6e370c0e01d1e3274949ec17fc72a14d5a455bf6"
+    },
+    {
+      "path": "docs/evidence/retrieval-evaluation.md",
+      "sha256": "a9592e64b21b78263b1fc8c198cf34f55bdb9a094e14dbcb418aaf305e90c2e8"
+    },
+    {
+      "path": "docs/evidence/ui-review.md",
+      "sha256": "82d4d2c633bfcb0cb87cc700266a2797e464058a086b2cdca9e31ec3e1e5a7fa"
+    },
+    {
+      "path": "specs/agent-credentials.md",
+      "sha256": "b7f844890d8830589b6ca25355ff41cafc5e42c95c4bd38961e21c20955d4748"
+    },
+    {
+      "path": "specs/dashboard-ui.md",
+      "sha256": "253d22930167e70c5a60501eecb67fa48b530e4e910606f8072e6e96dc0e47fc"
+    },
+    {
+      "path": "contracts/schema.json",
+      "sha256": "e72d31a36c65e764850be7fed5123a3949ecfa96741b75191ed25802c82fa1df"
+    },
+    {
+      "path": "contracts/openapi.json",
+      "sha256": "22d251518f36a248cfa97f76029c921878c48011d0ab38ee8153284137f9b1fb"
+    },
+    {
+      "path": "src/survey_agent/local_environment.py",
+      "sha256": "540a69e7fa4a0647017afc26fc3b18bdd00808255318c9d0230ff29b0be6f786"
+    },
+    {
+      "path": "src/survey_agent/api.py",
+      "sha256": "608d83084a17c6fe3a388de9ffa7223ad59bd75b7ce5b6f2f9a6b231282e3934"
+    },
+    {
+      "path": "src/survey_agent/dashboard_view.py",
+      "sha256": "ae8d3628d8e39cfa0fc9bbed2c8339da289b71b73e0c584a270c6390b547ad88"
+    },
+    {
+      "path": "src/survey_agent/chat_widget.py",
+      "sha256": "7574bd9abf609b437cf3aa322279bd0b51185c09a67f4a3d487785f3197890af"
+    },
+    {
+      "path": "src/survey_agent/cinema.py",
+      "sha256": "add4b29077ee3cced2783189a5018bc811807b583c83d8587c103703a6b8a45f"
+    },
+    {
+      "path": "tests/test_runtime_security.py",
+      "sha256": "d1095a3bb6f4252b47f2d8708df6f243e4ffc399ca8a555066c27089ef0ed4f8"
+    },
+    {
+      "path": "tests/test_http_integration.py",
+      "sha256": "3e8ba9803e19a77d5f2b2a04e0cbf34f51bd32f81dff02ce358393fc03955a43"
+    },
+    {
+      "path": "tests/test_dashboard.py",
+      "sha256": "5f005f360368376685b2a2b949506fda33f9dc41d2b2fec1a0e604e4ec2da3ff"
+    },
+    {
+      "path": "tests/test_floating_bot.py",
+      "sha256": "3f792db158464627668d0d1a28ebfcb0ba5b83df09dcbbb28daddff43ad4ba69"
+    },
+    {
+      "path": "scripts/check_dashboard.py",
+      "sha256": "49a519991a55ff0a4f69df8fe90c8661b4b4cdb1a2a2dd028c4c9bd7032931f4"
+    },
+    {
+      "path": "scripts/verify_bot_browser.py",
+      "sha256": "4f6b472354fe0c4d9e6e72a7afb15cbed9b43a4cee3e187501c38b411d45a73a"
+    },
+    {
+      "path": "docs/demo-script.md",
+      "sha256": "356fc322066393b45028fee03fc645fe80c02b8df696d31985234c4c7b0f468e"
+    },
+    {
+      "path": "docs/evidence/floating-bot.md",
+      "sha256": "1d946e0ee78cac8883b334addddd1c0d632581373969b71b9bc80f65017d2dc2"
+    },
+    {
+      "path": "docs/evidence/ui-before.html",
+      "sha256": "03443a808faa6c7fc2b82244d15d8202dddbe0dcfd970c4e8f63c7e4289b7100"
+    },
+    {
+      "path": "docs/evidence/ui-before.png",
+      "sha256": "fe24e055ebe4935732a749b648d814cd2830171b07609556dae0029b7cbfe7c4"
+    },
+    {
+      "path": "docs/evidence/ui-after.html",
+      "sha256": "4e064d8caa0c7b20dc653d083ce10137150af7e688142cf4580c5aff9e12a2ad"
+    },
+    {
+      "path": "docs/evidence/ui-after.png",
+      "sha256": "f533c9a1232d28fa9150bd8d1b2d141aa90b2cbbda68c00ca6c8a93d63833475"
+    },
+    {
+      "path": "docs/evidence/ui-panel.png",
+      "sha256": "783570d54975ca6759e6584b589fbe45fbf792a669f862a94ababb8b83dd3400"
+    },
+    {
+      "path": "docs/evidence/ui-mobile-320.png",
+      "sha256": "86173b9b6ecefa9b8cf014b62eded452cb723983d0f733921e665fac3ee981d6"
+    },
+    {
+      "path": "docs/evidence/ui-browser-review.json",
+      "sha256": "fc3ca798820f694bf881e354fb3581ae289ffba0590e2a5942fb35e63b5b1b37"
+    }
+  ],
+  "snapshot_sha256": "16d286a41c661e45c33a68495dad01f7ced81b51ae4347b2d436c5dc1ca9dc25"
+}

@@ -1,0 +1,2466 @@
+{
+  "openapi": "3.1.1",
+  "jsonSchemaDialect": "https://json-schema.org/draft/2020-12/schema",
+  "info": {
+    "title": "Synthetic Survey Metric Assistant",
+    "version": "1.0.0",
+    "description": "Step 5 contract only; no API provider exists. Local demonstration with approved definitions/read-only SQL. Model and API key are server configuration, never client fields."
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:8000",
+      "description": "Local demonstration only"
+    }
+  ],
+  "security": [],
+  "paths": {
+    "/v1/chat": {
+      "post": {
+        "operationId": "askQuestion",
+        "summary": "Answer, clarify or refuse a natural-language question",
+        "responses": {
+          "200": {
+            "description": "Answer, clarify or refuse a natural-language question",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ChatSuccess"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request, query parameters or JSON",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Unapproved origin",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown opaque artifact ID",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method not allowed",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              },
+              "Allow": {
+                "schema": {
+                  "type": "string",
+                  "const": "POST"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Request body exceeds 16 KiB",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Expected application/json",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal integrity/audit/execution failure",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Local dependency/model unavailable",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          },
+          "504": {
+            "description": "Request/query deadline exceeded",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Local agent authentication required",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              },
+              "WWW-Authenticate": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "./schema.json#/$defs/ChatRequest"
+              }
+            }
+          }
+        },
+        "x-max-body-bytes": 16384,
+        "x-total-deadline-seconds": 30,
+        "x-acceptance-criteria": [
+          "QA-AC-01",
+          "QA-AC-03",
+          "QA-AC-04",
+          "QA-AC-05",
+          "QA-AC-06",
+          "SEC-AC-06"
+        ],
+        "security": [
+          {
+            "localAgent": []
+          }
+        ]
+      }
+    },
+    "/v1/metrics": {
+      "get": {
+        "operationId": "listApprovedMetrics",
+        "summary": "Inspect currently approved metric definitions",
+        "responses": {
+          "200": {
+            "description": "Inspect currently approved metric definitions",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Catalog"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request, query parameters or JSON",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Unapproved origin",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown opaque artifact ID",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method not allowed",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              },
+              "Allow": {
+                "schema": {
+                  "type": "string",
+                  "const": "GET"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Request body exceeds 16 KiB",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Expected application/json",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal integrity/audit/execution failure",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Local dependency/model unavailable",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          },
+          "504": {
+            "description": "Request/query deadline exceeded",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          }
+        },
+        "x-acceptance-criteria": [
+          "KNOW-AC-01",
+          "KNOW-AC-02",
+          "QA-AC-03"
+        ]
+      }
+    },
+    "/v1/reports": {
+      "get": {
+        "operationId": "listReports",
+        "summary": "List immutable published reports, at most 100 per page",
+        "responses": {
+          "200": {
+            "description": "List immutable published reports, at most 100 per page",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ReportList"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request, query parameters or JSON",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Unapproved origin",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown opaque artifact ID",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method not allowed",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              },
+              "Allow": {
+                "schema": {
+                  "type": "string",
+                  "const": "GET"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Request body exceeds 16 KiB",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Expected application/json",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal integrity/audit/execution failure",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Local dependency/model unavailable",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          },
+          "504": {
+            "description": "Request/query deadline exceeded",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "$ref": "./schema.json#/$defs/OpaqueId"
+            }
+          }
+        ],
+        "x-acceptance-criteria": [
+          "VIEW-AC-05",
+          "VIEW-AC-07"
+        ]
+      }
+    },
+    "/v1/reports/{report_id}": {
+      "get": {
+        "operationId": "getReport",
+        "summary": "Inspect one published report manifest",
+        "responses": {
+          "200": {
+            "description": "Inspect one published report manifest",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ReportDetail"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request, query parameters or JSON",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Unapproved origin",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown opaque artifact ID",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method not allowed",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              },
+              "Allow": {
+                "schema": {
+                  "type": "string",
+                  "const": "GET"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Request body exceeds 16 KiB",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Expected application/json",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal integrity/audit/execution failure",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Local dependency/model unavailable",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          },
+          "504": {
+            "description": "Request/query deadline exceeded",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "report_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "$ref": "./schema.json#/$defs/OpaqueId"
+            }
+          }
+        ],
+        "x-acceptance-criteria": [
+          "VIEW-AC-07",
+          "SEC-AC-06"
+        ]
+      }
+    },
+    "/v1/reports/{report_id}/provenance": {
+      "get": {
+        "operationId": "getReportProvenance",
+        "summary": "Inspect pinned report figures and source queries",
+        "responses": {
+          "200": {
+            "description": "Correlated wrapper around immutable provenance; artifact digest covers canonical JSON bytes of the nested provenance object, not the access wrapper.",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ReportProvenance"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request, query parameters or JSON",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Unapproved origin",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown opaque artifact ID",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method not allowed",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              },
+              "Allow": {
+                "schema": {
+                  "type": "string",
+                  "const": "GET"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Request body exceeds 16 KiB",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Expected application/json",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal integrity/audit/execution failure",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Local dependency/model unavailable",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          },
+          "504": {
+            "description": "Request/query deadline exceeded",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "report_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "$ref": "./schema.json#/$defs/OpaqueId"
+            }
+          }
+        ],
+        "x-acceptance-criteria": [
+          "VIEW-AC-01",
+          "VIEW-AC-07"
+        ]
+      }
+    },
+    "/v1/reports/{report_id}/html": {
+      "get": {
+        "operationId": "getReportHtml",
+        "summary": "Read a locally published synthetic HTML report",
+        "responses": {
+          "200": {
+            "description": "Escaped synthetic HTML report matching published artifact hash",
+            "headers": {
+              "X-Request-ID": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "Content-Security-Policy": {
+                "schema": {
+                  "type": "string",
+                  "const": "default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "text/html": {
+                "schema": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request, query parameters or JSON",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Unapproved origin",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown opaque artifact ID",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method not allowed",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              },
+              "Allow": {
+                "schema": {
+                  "type": "string",
+                  "const": "GET"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Request body exceeds 16 KiB",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Expected application/json",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal integrity/audit/execution failure",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Local dependency/model unavailable",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          },
+          "504": {
+            "description": "Request/query deadline exceeded",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "report_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "$ref": "./schema.json#/$defs/OpaqueId"
+            }
+          }
+        ],
+        "x-acceptance-criteria": [
+          "VIEW-AC-08",
+          "SEC-AC-06"
+        ]
+      }
+    },
+    "/v1/health": {
+      "get": {
+        "operationId": "getHealth",
+        "summary": "Probe bounded local readiness without a model call",
+        "responses": {
+          "200": {
+            "description": "Probe bounded local readiness without a model call",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Health"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request, query parameters or JSON",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Unapproved origin",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown opaque artifact ID",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method not allowed",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              },
+              "Allow": {
+                "schema": {
+                  "type": "string",
+                  "const": "GET"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Request body exceeds 16 KiB",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Expected application/json",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/ClientError"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal integrity/audit/execution failure",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "degraded or not_ready; dependency details are safe enums",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Health"
+                }
+              }
+            }
+          },
+          "504": {
+            "description": "Request/query deadline exceeded",
+            "headers": {
+              "X-Request-ID": {
+                "description": "Equals the JSON request_id.",
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OpaqueId"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string",
+                  "const": "no-store"
+                }
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string",
+                  "const": "nosniff"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/OperationalError"
+                }
+              }
+            }
+          }
+        },
+        "x-acceptance-criteria": [
+          "DEPLOY-AC-02"
+        ]
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ChatRequest": {
+        "$ref": "./schema.json#/$defs/ChatRequest"
+      },
+      "ChatOutcome": {
+        "$ref": "./schema.json#/$defs/ChatOutcome"
+      },
+      "ModelProposal": {
+        "$ref": "./schema.json#/$defs/ModelProposal"
+      },
+      "ResultBundle": {
+        "$ref": "./schema.json#/$defs/ResultBundle"
+      },
+      "MetricDefinition": {
+        "$ref": "./schema.json#/$defs/MetricDefinition"
+      },
+      "ReportManifest": {
+        "$ref": "./schema.json#/$defs/ReportManifest"
+      },
+      "Health": {
+        "$ref": "./schema.json#/$defs/Health"
+      },
+      "ClientError": {
+        "$ref": "./schema.json#/$defs/ClientError"
+      },
+      "OperationalError": {
+        "$ref": "./schema.json#/$defs/OperationalError"
+      }
+    },
+    "securitySchemes": {
+      "localAgent": {
+        "type": "http",
+        "scheme": "basic"
+      }
+    }
+  },
+  "x-required-response-headers": {
+    "Cache-Control": "no-store",
+    "X-Content-Type-Options": "nosniff",
+    "X-Request-ID": "correlates request and safe audit record"
+  },
+  "x-unknown-query-parameters": "reject with 400; no arbitrary filesystem paths, SQL, API keys or approval controls",
+  "x-chat-status-outcome-rules": {
+    "200": [
+      "answer",
+      "clarification",
+      "refusal"
+    ],
+    "400": [
+      "validation_error"
+    ],
+    "403": [
+      "validation_error"
+    ],
+    "404": [
+      "validation_error"
+    ],
+    "405": [
+      "validation_error"
+    ],
+    "413": [
+      "validation_error"
+    ],
+    "415": [
+      "validation_error"
+    ],
+    "500": [
+      "operational_error"
+    ],
+    "503": [
+      "operational_error"
+    ],
+    "504": [
+      "operational_error"
+    ],
+    "401": [
+      "operational_error"
+    ]
+  },
+  "x-chat-error-category-rules": {
+    "400": [
+      "invalid_json",
+      "invalid_request"
+    ],
+    "403": [
+      "origin_not_allowed"
+    ],
+    "404": [
+      "not_found"
+    ],
+    "405": [
+      "method_not_allowed"
+    ],
+    "413": [
+      "payload_too_large"
+    ],
+    "415": [
+      "unsupported_media_type"
+    ],
+    "500": [
+      "model_output_invalid",
+      "integrity_error",
+      "audit_unavailable",
+      "internal_error"
+    ],
+    "503": [
+      "model_unavailable",
+      "model_configuration_missing",
+      "snapshot_unavailable",
+      "agent_configuration_missing"
+    ],
+    "504": [
+      "query_timeout",
+      "request_timeout"
+    ],
+    "401": [
+      "agent_authentication_required"
+    ]
+  }
+}

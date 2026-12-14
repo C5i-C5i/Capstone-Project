@@ -1,0 +1,11 @@
+Command: python -B scripts/check_dashboard.py --url http://127.0.0.1:58228
+Traceback (most recent call last):
+  File "D:\narasimha.murthy-OneDrive\OneDrive - Course5 Intelligence Limted\New folder\Desktop\Capstone Project\Capstone Project\scripts\check_dashboard.py", line 79, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "D:\narasimha.murthy-OneDrive\OneDrive - Course5 Intelligence Limted\New folder\Desktop\Capstone Project\Capstone Project\scripts\check_dashboard.py", line 52, in main
+    assert parsed.values==expected,(filters,parsed.values,expected)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ({'survey': 'all', 'month': '2026-09', 'region': 'all'}, {}, {'eligible_invitations': '281', 'completed_responses': '154', 'completion_rate': '54.80%', 'satisfaction_valid_responses': '141', 'satisfaction_mean': '2.82'})
+
+Exit status: 1

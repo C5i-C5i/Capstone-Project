@@ -1,0 +1,8 @@
+Command: .venv\Scripts\python.exe -B -m unittest discover -s tests -p test_naive_rag.py -k IndexingTests
+...
+----------------------------------------------------------------------
+Ran 3 tests in 2.810s
+
+OK
+
+Exit status: 0

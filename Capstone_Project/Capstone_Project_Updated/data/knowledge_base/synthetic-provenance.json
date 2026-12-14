@@ -1,0 +1,16 @@
+{
+  "files": {
+    "admission-v1.md": "ff1088bd694c7981a25f8704a1fd16ed26cd8c8eb797a2dfa8471adeb2cca31a",
+    "admission-v2.md": "89a6f1257e9faa17188d5ab5643aa98c9e7310aa949f1dd7fd61af7add1088ff",
+    "billing-insurance-v1.md": "1dc28fca856f8c55c19db6ba3a1a489de6b665da28f536993df1e479df5a860c",
+    "clinical-escalation-v1.md": "2e98d73903ae05149a46f54e0995550ebd2f4f5da437b14c0a12f89b11de1bea",
+    "discharge-v1.md": "0951ec504d53ba08c88e2658a082fd38899c59e6fb85a184a74052f9319df26e",
+    "infection-control-v1.md": "6783cc518c90e5805b6adf01b5093ec24be3c46f357c324aa7fe4b33ceb5b4f6",
+    "medication-v1.md": "2a6580e39143ade85720b787c2e15131f6f1daf5074d94fda1a3451bd1140030",
+    "medication-v2.md": "f5406d2cabf8ad05394e932754d56241fb599a8527122f0713382ccf38256f19",
+    "storage-v1.md": "fcabfed35c5b458c82c84dc84d4bb060daa60200cd6c664306cf08a8c01af9fd"
+  },
+  "reviewer": "generated-synthetic-corpus-v1",
+  "synthetic_only": true,
+  "version": 1
+}

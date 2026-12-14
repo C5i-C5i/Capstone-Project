@@ -1,0 +1,51 @@
+name: verified-evaluation
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verified-evaluation:
+    name: verified-evaluation
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    # Configure required reviewers on this environment before enabling paid runs.
+    environment: capstone-evaluation
+    steps:
+      - name: Retrieve exact workflow commit using Git
+        shell: bash
+        env:
+          REPO: ${{ github.repository }}
+          REF: ${{ github.sha }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git init .
+          git remote add origin "https://github.com/$REPO.git"
+          HEADER=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          git -c "http.extraheader=AUTHORIZATION: basic $HEADER" fetch --depth=1 origin "$REF"
+          unset HEADER
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$REF"
+      - name: Reject untrusted fork before model credentials
+        shell: bash
+        env:
+          EVENT: ${{ github.event_name }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ "$EVENT" = pull_request ] && [ "$HEAD_REPO" != "$REPO" ]; then
+            echo 'Fork requires a separate reviewed trusted-context evaluation.'
+            exit 1
+          fi
+      - name: Full suite and mandatory live verified evaluation
+        shell: bash
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+        run: |
+          set -eu
+          python3 --version
+          python3 -B eval/run.py --profile merge

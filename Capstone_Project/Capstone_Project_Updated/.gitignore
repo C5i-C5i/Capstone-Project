@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!/.env.example
+dist/
+data/runtime/
+eval/artifacts/
+docs/evidence/deploy-work/
+.venv/
+*.log

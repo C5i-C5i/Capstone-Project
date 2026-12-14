@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-11",
+  "synthetic": true,
+  "profile": "offline_http_demo",
+  "database_sha256": "16d286a41c661e45c33a68495dad01f7ced81b51ae4347b2d436c5dc1ca9dc25",
+  "http": [
+    {
+      "path": "/",
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "path": "/?survey=1&month=2026-08&region=north",
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "path": "/guided?case=completion&survey=1&month=2026-09",
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "path": "/guided?case=satisfaction&survey=1&month=2026-09",
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "path": "/guided?case=comparison&survey=1&month=2026-09",
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "path": "/guided?case=refusal",
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "path": "/guided?case=unknown",
+      "http_status": 400,
+      "passed": true
+    },
+    {
+      "path": "/?month=2027-01",
+      "http_status": 400,
+      "passed": true
+    }
+  ],
+  "live": [],
+  "p95": "not measured; this is not the approved 100-request workload",
+  "approved_versions": [
+    "eligible_invitations:1",
+    "completed_responses:1",
+    "completion_rate:1",
+    "satisfaction_valid_responses:1",
+    "satisfaction_mean:1",
+    "period_change:1",
+    "segment_change:1"
+  ],
+  "foreign_origin_denied": true,
+  "offline_chat_error_explained": true,
+  "chart_report_independent_parity": {
+    "figures_each": 4,
+    "passed": true
+  },
+  "database_unchanged": true,
+  "git_ignore_policy_in_disposable_repo": {
+    ".env": true,
+    "src/survey_agent/.env": true,
+    ".env.local": true,
+    ".env.example": false,
+    "dist/capstone-demo.zip": true
+  },
+  "actual_repository_history": "unavailable; no Git metadata initialized",
+  "passed": true,
+  "model": "not called"
+}

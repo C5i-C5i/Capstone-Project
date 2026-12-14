@@ -1,0 +1,18 @@
+[
+  {
+    "page": "welcome",
+    "exit": 0,
+    "proof": {
+      "checked": 23,
+      "wrong": []
+    }
+  },
+  {
+    "page": "dashboard",
+    "exit": 0,
+    "proof": {
+      "checked": 15,
+      "wrong": []
+    }
+  }
+]

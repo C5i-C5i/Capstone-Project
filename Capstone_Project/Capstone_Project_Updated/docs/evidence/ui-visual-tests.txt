@@ -1,0 +1,8 @@
+Command: python -B -m unittest discover -s tests -p test_dashboard.py -k VisualSystemTests
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.148s
+
+OK
+
+Exit status: 0

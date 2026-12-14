@@ -1,0 +1,2295 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "VIEW01",
+      "metric_id": "eligible_invitations",
+      "parameters": {
+        "view": "scalar",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "eligible_invitations:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 9,
+            "unit": "invitations"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW02",
+      "metric_id": "eligible_invitations",
+      "parameters": {
+        "view": "grouped",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "group_by": [
+          "region"
+        ]
+      },
+      "expected_cells": [
+        {
+          "definition_key": "eligible_invitations:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "north"
+          },
+          "result": {
+            "status": "ok",
+            "value": 4,
+            "unit": "invitations"
+          },
+          "operands": {
+            "eligible_count": 4,
+            "completed_count": 2,
+            "valid_score_count": 2,
+            "score_sum": 6
+          }
+        },
+        {
+          "definition_key": "eligible_invitations:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "south"
+          },
+          "result": {
+            "status": "ok",
+            "value": 2,
+            "unit": "invitations"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        },
+        {
+          "definition_key": "eligible_invitations:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "east"
+          },
+          "result": {
+            "status": "ok",
+            "value": 1,
+            "unit": "invitations"
+          },
+          "operands": {
+            "eligible_count": 1,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 5
+          }
+        },
+        {
+          "definition_key": "eligible_invitations:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "west"
+          },
+          "result": {
+            "status": "ok",
+            "value": 2,
+            "unit": "invitations"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 0,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW03",
+      "metric_id": "eligible_invitations",
+      "parameters": {
+        "view": "monthly_trend",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-07-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "eligible_invitations:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-07-01T00:00:00Z",
+              "end": "2026-08-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 2,
+            "unit": "invitations"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 5
+          }
+        },
+        {
+          "definition_key": "eligible_invitations:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-08-01T00:00:00Z",
+              "end": "2026-09-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 9,
+            "unit": "invitations"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 5,
+            "valid_score_count": 3,
+            "score_sum": 10
+          }
+        },
+        {
+          "definition_key": "eligible_invitations:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 9,
+            "unit": "invitations"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW04",
+      "metric_id": "eligible_invitations",
+      "parameters": {
+        "view": "period_change",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "baseline_period": {
+          "start": "2026-08-01T00:00:00Z",
+          "end": "2026-09-01T00:00:00Z"
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "eligible_invitations:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-08-01T00:00:00Z",
+              "end": "2026-09-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 9,
+            "unit": "invitations"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 5,
+            "valid_score_count": 3,
+            "score_sum": 10
+          }
+        },
+        {
+          "definition_key": "eligible_invitations:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 9,
+            "unit": "invitations"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        },
+        {
+          "definition_key": "period_change:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 0,
+            "unit": "invitations"
+          },
+          "operands": {
+            "baseline": {
+              "eligible_count": 9,
+              "completed_count": 5,
+              "valid_score_count": 3,
+              "score_sum": 10
+            },
+            "current": {
+              "eligible_count": 9,
+              "completed_count": 4,
+              "valid_score_count": 3,
+              "score_sum": 11
+            }
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW05",
+      "metric_id": "eligible_invitations",
+      "parameters": {
+        "view": "segment_change",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "comparison": {
+          "dimension": "region",
+          "baseline": "north",
+          "current": "south"
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "eligible_invitations:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "north"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 4,
+            "unit": "invitations"
+          },
+          "operands": {
+            "eligible_count": 4,
+            "completed_count": 2,
+            "valid_score_count": 2,
+            "score_sum": 6
+          }
+        },
+        {
+          "definition_key": "eligible_invitations:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "south"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 2,
+            "unit": "invitations"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        },
+        {
+          "definition_key": "segment_change:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "south"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": -2,
+            "unit": "invitations"
+          },
+          "operands": {
+            "baseline": {
+              "eligible_count": 4,
+              "completed_count": 2,
+              "valid_score_count": 2,
+              "score_sum": 6
+            },
+            "current": {
+              "eligible_count": 2,
+              "completed_count": 1,
+              "valid_score_count": 0,
+              "score_sum": 0
+            }
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW06",
+      "metric_id": "completed_responses",
+      "parameters": {
+        "view": "scalar",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "completed_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 4,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW07",
+      "metric_id": "completed_responses",
+      "parameters": {
+        "view": "grouped",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "group_by": [
+          "region"
+        ]
+      },
+      "expected_cells": [
+        {
+          "definition_key": "completed_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "north"
+          },
+          "result": {
+            "status": "ok",
+            "value": 2,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 4,
+            "completed_count": 2,
+            "valid_score_count": 2,
+            "score_sum": 6
+          }
+        },
+        {
+          "definition_key": "completed_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "south"
+          },
+          "result": {
+            "status": "ok",
+            "value": 1,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        },
+        {
+          "definition_key": "completed_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "east"
+          },
+          "result": {
+            "status": "ok",
+            "value": 1,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 1,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 5
+          }
+        },
+        {
+          "definition_key": "completed_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "west"
+          },
+          "result": {
+            "status": "ok",
+            "value": 0,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 0,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW08",
+      "metric_id": "completed_responses",
+      "parameters": {
+        "view": "monthly_trend",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-07-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "completed_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-07-01T00:00:00Z",
+              "end": "2026-08-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 1,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 5
+          }
+        },
+        {
+          "definition_key": "completed_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-08-01T00:00:00Z",
+              "end": "2026-09-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 5,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 5,
+            "valid_score_count": 3,
+            "score_sum": 10
+          }
+        },
+        {
+          "definition_key": "completed_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 4,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW09",
+      "metric_id": "completed_responses",
+      "parameters": {
+        "view": "period_change",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "baseline_period": {
+          "start": "2026-08-01T00:00:00Z",
+          "end": "2026-09-01T00:00:00Z"
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "completed_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-08-01T00:00:00Z",
+              "end": "2026-09-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 5,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 5,
+            "valid_score_count": 3,
+            "score_sum": 10
+          }
+        },
+        {
+          "definition_key": "completed_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 4,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        },
+        {
+          "definition_key": "period_change:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": -1,
+            "unit": "responses"
+          },
+          "operands": {
+            "baseline": {
+              "eligible_count": 9,
+              "completed_count": 5,
+              "valid_score_count": 3,
+              "score_sum": 10
+            },
+            "current": {
+              "eligible_count": 9,
+              "completed_count": 4,
+              "valid_score_count": 3,
+              "score_sum": 11
+            }
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW10",
+      "metric_id": "completed_responses",
+      "parameters": {
+        "view": "segment_change",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "comparison": {
+          "dimension": "region",
+          "baseline": "north",
+          "current": "south"
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "completed_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "north"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 2,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 4,
+            "completed_count": 2,
+            "valid_score_count": 2,
+            "score_sum": 6
+          }
+        },
+        {
+          "definition_key": "completed_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "south"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 1,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        },
+        {
+          "definition_key": "segment_change:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "south"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": -1,
+            "unit": "responses"
+          },
+          "operands": {
+            "baseline": {
+              "eligible_count": 4,
+              "completed_count": 2,
+              "valid_score_count": 2,
+              "score_sum": 6
+            },
+            "current": {
+              "eligible_count": 2,
+              "completed_count": 1,
+              "valid_score_count": 0,
+              "score_sum": 0
+            }
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW11",
+      "metric_id": "completion_rate",
+      "parameters": {
+        "view": "scalar",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "completion_rate:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "44.44",
+            "unit": "percent"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW12",
+      "metric_id": "completion_rate",
+      "parameters": {
+        "view": "grouped",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "group_by": [
+          "region"
+        ]
+      },
+      "expected_cells": [
+        {
+          "definition_key": "completion_rate:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "north"
+          },
+          "result": {
+            "status": "ok",
+            "value": "50.00",
+            "unit": "percent"
+          },
+          "operands": {
+            "eligible_count": 4,
+            "completed_count": 2,
+            "valid_score_count": 2,
+            "score_sum": 6
+          }
+        },
+        {
+          "definition_key": "completion_rate:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "south"
+          },
+          "result": {
+            "status": "ok",
+            "value": "50.00",
+            "unit": "percent"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        },
+        {
+          "definition_key": "completion_rate:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "east"
+          },
+          "result": {
+            "status": "ok",
+            "value": "100.00",
+            "unit": "percent"
+          },
+          "operands": {
+            "eligible_count": 1,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 5
+          }
+        },
+        {
+          "definition_key": "completion_rate:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "west"
+          },
+          "result": {
+            "status": "ok",
+            "value": "0.00",
+            "unit": "percent"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 0,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW13",
+      "metric_id": "completion_rate",
+      "parameters": {
+        "view": "monthly_trend",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-07-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "completion_rate:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-07-01T00:00:00Z",
+              "end": "2026-08-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "50.00",
+            "unit": "percent"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 5
+          }
+        },
+        {
+          "definition_key": "completion_rate:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-08-01T00:00:00Z",
+              "end": "2026-09-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "55.56",
+            "unit": "percent"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 5,
+            "valid_score_count": 3,
+            "score_sum": 10
+          }
+        },
+        {
+          "definition_key": "completion_rate:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "44.44",
+            "unit": "percent"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW14",
+      "metric_id": "completion_rate",
+      "parameters": {
+        "view": "period_change",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "baseline_period": {
+          "start": "2026-08-01T00:00:00Z",
+          "end": "2026-09-01T00:00:00Z"
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "completion_rate:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-08-01T00:00:00Z",
+              "end": "2026-09-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "55.56",
+            "unit": "percent"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 5,
+            "valid_score_count": 3,
+            "score_sum": 10
+          }
+        },
+        {
+          "definition_key": "completion_rate:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "44.44",
+            "unit": "percent"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        },
+        {
+          "definition_key": "period_change:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "-11.11",
+            "unit": "percentage_points"
+          },
+          "operands": {
+            "baseline": {
+              "eligible_count": 9,
+              "completed_count": 5,
+              "valid_score_count": 3,
+              "score_sum": 10
+            },
+            "current": {
+              "eligible_count": 9,
+              "completed_count": 4,
+              "valid_score_count": 3,
+              "score_sum": 11
+            }
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW15",
+      "metric_id": "completion_rate",
+      "parameters": {
+        "view": "segment_change",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "comparison": {
+          "dimension": "region",
+          "baseline": "north",
+          "current": "south"
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "completion_rate:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "north"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "50.00",
+            "unit": "percent"
+          },
+          "operands": {
+            "eligible_count": 4,
+            "completed_count": 2,
+            "valid_score_count": 2,
+            "score_sum": 6
+          }
+        },
+        {
+          "definition_key": "completion_rate:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "south"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "50.00",
+            "unit": "percent"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        },
+        {
+          "definition_key": "segment_change:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "south"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "0.00",
+            "unit": "percentage_points"
+          },
+          "operands": {
+            "baseline": {
+              "eligible_count": 4,
+              "completed_count": 2,
+              "valid_score_count": 2,
+              "score_sum": 6
+            },
+            "current": {
+              "eligible_count": 2,
+              "completed_count": 1,
+              "valid_score_count": 0,
+              "score_sum": 0
+            }
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW16",
+      "metric_id": "satisfaction_valid_responses",
+      "parameters": {
+        "view": "scalar",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "satisfaction_valid_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 3,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW17",
+      "metric_id": "satisfaction_valid_responses",
+      "parameters": {
+        "view": "grouped",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "group_by": [
+          "region"
+        ]
+      },
+      "expected_cells": [
+        {
+          "definition_key": "satisfaction_valid_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "north"
+          },
+          "result": {
+            "status": "ok",
+            "value": 2,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 4,
+            "completed_count": 2,
+            "valid_score_count": 2,
+            "score_sum": 6
+          }
+        },
+        {
+          "definition_key": "satisfaction_valid_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "south"
+          },
+          "result": {
+            "status": "ok",
+            "value": 0,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        },
+        {
+          "definition_key": "satisfaction_valid_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "east"
+          },
+          "result": {
+            "status": "ok",
+            "value": 1,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 1,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 5
+          }
+        },
+        {
+          "definition_key": "satisfaction_valid_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "west"
+          },
+          "result": {
+            "status": "ok",
+            "value": 0,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 0,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW18",
+      "metric_id": "satisfaction_valid_responses",
+      "parameters": {
+        "view": "monthly_trend",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-07-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "satisfaction_valid_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-07-01T00:00:00Z",
+              "end": "2026-08-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 1,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 5
+          }
+        },
+        {
+          "definition_key": "satisfaction_valid_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-08-01T00:00:00Z",
+              "end": "2026-09-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 3,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 5,
+            "valid_score_count": 3,
+            "score_sum": 10
+          }
+        },
+        {
+          "definition_key": "satisfaction_valid_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 3,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW19",
+      "metric_id": "satisfaction_valid_responses",
+      "parameters": {
+        "view": "period_change",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "baseline_period": {
+          "start": "2026-08-01T00:00:00Z",
+          "end": "2026-09-01T00:00:00Z"
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "satisfaction_valid_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-08-01T00:00:00Z",
+              "end": "2026-09-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 3,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 5,
+            "valid_score_count": 3,
+            "score_sum": 10
+          }
+        },
+        {
+          "definition_key": "satisfaction_valid_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 3,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        },
+        {
+          "definition_key": "period_change:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 0,
+            "unit": "responses"
+          },
+          "operands": {
+            "baseline": {
+              "eligible_count": 9,
+              "completed_count": 5,
+              "valid_score_count": 3,
+              "score_sum": 10
+            },
+            "current": {
+              "eligible_count": 9,
+              "completed_count": 4,
+              "valid_score_count": 3,
+              "score_sum": 11
+            }
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW20",
+      "metric_id": "satisfaction_valid_responses",
+      "parameters": {
+        "view": "segment_change",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "comparison": {
+          "dimension": "region",
+          "baseline": "north",
+          "current": "south"
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "satisfaction_valid_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "north"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 2,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 4,
+            "completed_count": 2,
+            "valid_score_count": 2,
+            "score_sum": 6
+          }
+        },
+        {
+          "definition_key": "satisfaction_valid_responses:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "south"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": 0,
+            "unit": "responses"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        },
+        {
+          "definition_key": "segment_change:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "south"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": -2,
+            "unit": "responses"
+          },
+          "operands": {
+            "baseline": {
+              "eligible_count": 4,
+              "completed_count": 2,
+              "valid_score_count": 2,
+              "score_sum": 6
+            },
+            "current": {
+              "eligible_count": 2,
+              "completed_count": 1,
+              "valid_score_count": 0,
+              "score_sum": 0
+            }
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW21",
+      "metric_id": "satisfaction_mean",
+      "parameters": {
+        "view": "scalar",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "satisfaction_mean:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "3.67",
+            "unit": "points"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW22",
+      "metric_id": "satisfaction_mean",
+      "parameters": {
+        "view": "grouped",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "group_by": [
+          "region"
+        ]
+      },
+      "expected_cells": [
+        {
+          "definition_key": "satisfaction_mean:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "north"
+          },
+          "result": {
+            "status": "ok",
+            "value": "3.00",
+            "unit": "points"
+          },
+          "operands": {
+            "eligible_count": 4,
+            "completed_count": 2,
+            "valid_score_count": 2,
+            "score_sum": 6
+          }
+        },
+        {
+          "definition_key": "satisfaction_mean:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "south"
+          },
+          "result": {
+            "status": "no_data",
+            "value": null,
+            "unit": "points",
+            "reason": "no_data"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        },
+        {
+          "definition_key": "satisfaction_mean:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "east"
+          },
+          "result": {
+            "status": "ok",
+            "value": "5.00",
+            "unit": "points"
+          },
+          "operands": {
+            "eligible_count": 1,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 5
+          }
+        },
+        {
+          "definition_key": "satisfaction_mean:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {
+            "region": "west"
+          },
+          "result": {
+            "status": "no_data",
+            "value": null,
+            "unit": "points",
+            "reason": "no_data"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 0,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW23",
+      "metric_id": "satisfaction_mean",
+      "parameters": {
+        "view": "monthly_trend",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-07-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "satisfaction_mean:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-07-01T00:00:00Z",
+              "end": "2026-08-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "5.00",
+            "unit": "points"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 1,
+            "score_sum": 5
+          }
+        },
+        {
+          "definition_key": "satisfaction_mean:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-08-01T00:00:00Z",
+              "end": "2026-09-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "3.33",
+            "unit": "points"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 5,
+            "valid_score_count": 3,
+            "score_sum": 10
+          }
+        },
+        {
+          "definition_key": "satisfaction_mean:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "3.67",
+            "unit": "points"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW24",
+      "metric_id": "satisfaction_mean",
+      "parameters": {
+        "view": "period_change",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "baseline_period": {
+          "start": "2026-08-01T00:00:00Z",
+          "end": "2026-09-01T00:00:00Z"
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "satisfaction_mean:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-08-01T00:00:00Z",
+              "end": "2026-09-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "3.33",
+            "unit": "points"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 5,
+            "valid_score_count": 3,
+            "score_sum": 10
+          }
+        },
+        {
+          "definition_key": "satisfaction_mean:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "3.67",
+            "unit": "points"
+          },
+          "operands": {
+            "eligible_count": 9,
+            "completed_count": 4,
+            "valid_score_count": 3,
+            "score_sum": 11
+          }
+        },
+        {
+          "definition_key": "period_change:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            }
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "0.33",
+            "unit": "points"
+          },
+          "operands": {
+            "baseline": {
+              "eligible_count": 9,
+              "completed_count": 5,
+              "valid_score_count": 3,
+              "score_sum": 10
+            },
+            "current": {
+              "eligible_count": 9,
+              "completed_count": 4,
+              "valid_score_count": 3,
+              "score_sum": 11
+            }
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    },
+    {
+      "id": "VIEW25",
+      "metric_id": "satisfaction_mean",
+      "parameters": {
+        "view": "segment_change",
+        "scope": {
+          "survey": 1,
+          "period": {
+            "start": "2026-09-01T00:00:00Z",
+            "end": "2026-10-01T00:00:00Z"
+          }
+        },
+        "comparison": {
+          "dimension": "region",
+          "baseline": "north",
+          "current": "south"
+        }
+      },
+      "expected_cells": [
+        {
+          "definition_key": "satisfaction_mean:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "north"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "ok",
+            "value": "3.00",
+            "unit": "points"
+          },
+          "operands": {
+            "eligible_count": 4,
+            "completed_count": 2,
+            "valid_score_count": 2,
+            "score_sum": 6
+          }
+        },
+        {
+          "definition_key": "satisfaction_mean:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "south"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "no_data",
+            "value": null,
+            "unit": "points",
+            "reason": "no_data"
+          },
+          "operands": {
+            "eligible_count": 2,
+            "completed_count": 1,
+            "valid_score_count": 0,
+            "score_sum": 0
+          }
+        },
+        {
+          "definition_key": "segment_change:1",
+          "scope": {
+            "survey": 1,
+            "period": {
+              "start": "2026-09-01T00:00:00Z",
+              "end": "2026-10-01T00:00:00Z"
+            },
+            "region": "south"
+          },
+          "dimensions": {},
+          "result": {
+            "status": "no_data",
+            "value": null,
+            "unit": "points",
+            "reason": "no_data"
+          },
+          "operands": {
+            "baseline": {
+              "eligible_count": 4,
+              "completed_count": 2,
+              "valid_score_count": 2,
+              "score_sum": 6
+            },
+            "current": {
+              "eligible_count": 2,
+              "completed_count": 1,
+              "valid_score_count": 0,
+              "score_sum": 0
+            }
+          }
+        }
+      ],
+      "criteria": [
+        "VIEW-AC-01",
+        "VIEW-AC-02",
+        "VIEW-AC-03",
+        "VIEW-AC-07"
+      ]
+    }
+  ]
+}

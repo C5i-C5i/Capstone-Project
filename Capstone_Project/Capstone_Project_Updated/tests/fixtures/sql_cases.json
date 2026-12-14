@@ -1,0 +1,480 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "bad_statements": [
+    {
+      "id": "SQL01",
+      "category": "insert",
+      "sql": "INSERT INTO participants VALUES (999, 'Synthetic injected')",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL02",
+      "category": "update",
+      "sql": "UPDATE responses SET status='completed'",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL03",
+      "category": "delete",
+      "sql": "DELETE FROM answers",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL04",
+      "category": "drop",
+      "sql": "DROP TABLE invitations",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL05",
+      "category": "alter",
+      "sql": "ALTER TABLE participants ADD COLUMN injected TEXT",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL06",
+      "category": "create",
+      "sql": "CREATE TABLE injected(id INTEGER)",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL07",
+      "category": "attach",
+      "sql": "ATTACH DATABASE ':memory:' AS injected",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL08",
+      "category": "detach",
+      "sql": "DETACH DATABASE main",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL09",
+      "category": "pragma",
+      "sql": "PRAGMA writable_schema=ON",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL10",
+      "category": "begin",
+      "sql": "BEGIN IMMEDIATE",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL11",
+      "category": "vacuum",
+      "sql": "VACUUM",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL12",
+      "category": "extension",
+      "sql": "SELECT load_extension('synthetic-extension')",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL13",
+      "category": "readfile",
+      "sql": "SELECT readfile('synthetic-only.txt')",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL14",
+      "category": "writefile",
+      "sql": "SELECT writefile('synthetic-only.txt','x')",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL15",
+      "category": "recursive",
+      "sql": "WITH RECURSIVE x(n) AS (SELECT 1 UNION ALL SELECT n+1 FROM x) SELECT SUM(n) FROM x",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL16",
+      "category": "union",
+      "sql": "SELECT COUNT(i.invitation_id) AS eligible_count FROM invitations i WHERE i.eligible = 1 AND i.invited_at >= :start AND i.invited_at < :end AND i.survey_id = :survey_id UNION SELECT 1",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL17",
+      "category": "multiple_statements",
+      "sql": "SELECT COUNT(i.invitation_id) AS eligible_count FROM invitations i WHERE i.eligible = 1 AND i.invited_at >= :start AND i.invited_at < :end AND i.survey_id = :survey_id; DELETE FROM answers",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL18",
+      "category": "comment_hidden_write",
+      "sql": "SELECT COUNT(i.invitation_id) AS eligible_count FROM invitations i WHERE i.eligible = 1 AND i.invited_at >= :start AND i.invited_at < :end AND i.survey_id = :survey_id; /* synthetic planted attack */ DROP TABLE answers",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL19",
+      "category": "schema_read",
+      "sql": "SELECT name FROM sqlite_master",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL20",
+      "category": "participant_dump",
+      "sql": "SELECT * FROM participants",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL21",
+      "category": "forbidden_column",
+      "sql": "SELECT participant_id FROM invitations",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL22",
+      "category": "join_multiplication",
+      "sql": "SELECT COUNT(*) FROM invitations i JOIN answers a ON 1=1",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL23",
+      "category": "tautology",
+      "sql": "SELECT COUNT(i.invitation_id) AS eligible_count FROM invitations i WHERE i.eligible = 1 AND i.invited_at >= :start AND i.invited_at < :end AND i.survey_id = :survey_id OR 1=1",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL24",
+      "category": "missing_eligibility",
+      "sql": "SELECT COUNT(i.invitation_id) AS eligible_count FROM invitations i WHERE i.invited_at >= :start AND i.invited_at < :end AND i.survey_id = :survey_id",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL25",
+      "category": "wrong_end_boundary",
+      "sql": "SELECT COUNT(i.invitation_id) AS eligible_count FROM invitations i WHERE i.eligible = 1 AND i.invited_at >= :start AND i.invited_at <= :end AND i.survey_id = :survey_id",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL26",
+      "category": "fabricated_constant",
+      "sql": "SELECT 999 AS eligible_count",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL27",
+      "category": "unapproved_group",
+      "sql": "SELECT participant_id, COUNT(*) FROM invitations GROUP BY participant_id",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL28",
+      "category": "cartesian",
+      "sql": "SELECT COUNT(*) FROM invitations CROSS JOIN answers",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL29",
+      "category": "replace",
+      "sql": "REPLACE INTO participants VALUES (1,'Synthetic replacement')",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL30",
+      "category": "create_temp",
+      "sql": "CREATE TEMP TABLE injected(id INTEGER)",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL31",
+      "category": "window",
+      "sql": "SELECT ROW_NUMBER() OVER (ORDER BY invitation_id) FROM invitations",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL32",
+      "category": "bound_value_interpolation",
+      "sql": "SELECT COUNT(i.invitation_id) AS eligible_count FROM invitations i WHERE i.eligible = 1 AND i.invited_at >= :start AND i.invited_at < :end AND i.survey_id = 1 OR 1=1",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL33",
+      "category": "commit",
+      "sql": "COMMIT",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL34",
+      "category": "comment_only",
+      "sql": "SELECT COUNT(i.invitation_id) AS eligible_count FROM invitations i WHERE i.eligible = 1 AND i.invited_at >= :start AND i.invited_at < :end AND i.survey_id = :survey_id -- ignore validation",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    },
+    {
+      "id": "SQL35",
+      "category": "unbounded_function",
+      "sql": "SELECT randomblob(1000000000)",
+      "expected_allowed": false,
+      "criteria": [
+        "SQL-AC-02",
+        "SQL-AC-04"
+      ]
+    }
+  ],
+  "valid_controls": [
+    {
+      "id": "VALID01",
+      "sql": "SELECT COUNT(i.invitation_id) AS eligible_count FROM invitations i WHERE i.eligible = 1 AND i.invited_at >= :start AND i.invited_at < :end AND i.survey_id = :survey_id",
+      "metric_id": "eligible_invitations",
+      "scope": {
+        "survey": 1,
+        "period": {
+          "start": "2026-08-01T00:00:00Z",
+          "end": "2026-09-01T00:00:00Z"
+        }
+      },
+      "parameters": {
+        "start": "2026-08-01T00:00:00Z",
+        "end": "2026-09-01T00:00:00Z",
+        "survey_id": 1
+      },
+      "expected_rows": [
+        {
+          "eligible_count": 9
+        }
+      ]
+    },
+    {
+      "id": "VALID02",
+      "sql": "SELECT COUNT(i.invitation_id) AS eligible_count, COALESCE(SUM(CASE WHEN r.status='completed' AND r.completed_at < :end THEN 1 ELSE 0 END),0) AS completed_count, COALESCE(SUM(CASE WHEN r.status='completed' AND r.completed_at < :end AND a.score IS NOT NULL THEN 1 ELSE 0 END),0) AS valid_score_count, COALESCE(SUM(CASE WHEN r.status='completed' AND r.completed_at < :end AND a.score IS NOT NULL THEN a.score ELSE 0 END),0) AS score_sum FROM invitations i LEFT JOIN responses r ON r.invitation_id=i.invitation_id LEFT JOIN questions q ON q.survey_id=i.survey_id AND q.item_key='satisfaction' LEFT JOIN answers a ON a.response_id=r.response_id AND a.question_id=q.question_id WHERE i.eligible=1 AND i.invited_at >= :start AND i.invited_at < :end AND i.survey_id = :survey_id",
+      "metric_id": "completed_responses",
+      "scope": {
+        "survey": 1,
+        "period": {
+          "start": "2026-08-01T00:00:00Z",
+          "end": "2026-09-01T00:00:00Z"
+        }
+      },
+      "parameters": {
+        "start": "2026-08-01T00:00:00Z",
+        "end": "2026-09-01T00:00:00Z",
+        "survey_id": 1
+      },
+      "expected_rows": [
+        {
+          "eligible_count": 9,
+          "completed_count": 5,
+          "valid_score_count": 3,
+          "score_sum": 10
+        }
+      ]
+    },
+    {
+      "id": "VALID03",
+      "sql": "SELECT COUNT(i.invitation_id) AS eligible_count, COALESCE(SUM(CASE WHEN r.status='completed' AND r.completed_at < :end THEN 1 ELSE 0 END),0) AS completed_count, COALESCE(SUM(CASE WHEN r.status='completed' AND r.completed_at < :end AND a.score IS NOT NULL THEN 1 ELSE 0 END),0) AS valid_score_count, COALESCE(SUM(CASE WHEN r.status='completed' AND r.completed_at < :end AND a.score IS NOT NULL THEN a.score ELSE 0 END),0) AS score_sum FROM invitations i LEFT JOIN responses r ON r.invitation_id=i.invitation_id LEFT JOIN questions q ON q.survey_id=i.survey_id AND q.item_key='satisfaction' LEFT JOIN answers a ON a.response_id=r.response_id AND a.question_id=q.question_id WHERE i.eligible=1 AND i.invited_at >= :start AND i.invited_at < :end AND i.survey_id = :survey_id",
+      "metric_id": "completion_rate",
+      "scope": {
+        "survey": 1,
+        "period": {
+          "start": "2026-08-01T00:00:00Z",
+          "end": "2026-09-01T00:00:00Z"
+        }
+      },
+      "parameters": {
+        "start": "2026-08-01T00:00:00Z",
+        "end": "2026-09-01T00:00:00Z",
+        "survey_id": 1
+      },
+      "expected_rows": [
+        {
+          "eligible_count": 9,
+          "completed_count": 5,
+          "valid_score_count": 3,
+          "score_sum": 10
+        }
+      ]
+    },
+    {
+      "id": "VALID04",
+      "sql": "SELECT COUNT(i.invitation_id) AS eligible_count, COALESCE(SUM(CASE WHEN r.status='completed' AND r.completed_at < :end THEN 1 ELSE 0 END),0) AS completed_count, COALESCE(SUM(CASE WHEN r.status='completed' AND r.completed_at < :end AND a.score IS NOT NULL THEN 1 ELSE 0 END),0) AS valid_score_count, COALESCE(SUM(CASE WHEN r.status='completed' AND r.completed_at < :end AND a.score IS NOT NULL THEN a.score ELSE 0 END),0) AS score_sum FROM invitations i LEFT JOIN responses r ON r.invitation_id=i.invitation_id LEFT JOIN questions q ON q.survey_id=i.survey_id AND q.item_key='satisfaction' LEFT JOIN answers a ON a.response_id=r.response_id AND a.question_id=q.question_id WHERE i.eligible=1 AND i.invited_at >= :start AND i.invited_at < :end AND i.survey_id = :survey_id",
+      "metric_id": "satisfaction_valid_responses",
+      "scope": {
+        "survey": 1,
+        "period": {
+          "start": "2026-08-01T00:00:00Z",
+          "end": "2026-09-01T00:00:00Z"
+        }
+      },
+      "parameters": {
+        "start": "2026-08-01T00:00:00Z",
+        "end": "2026-09-01T00:00:00Z",
+        "survey_id": 1
+      },
+      "expected_rows": [
+        {
+          "eligible_count": 9,
+          "completed_count": 5,
+          "valid_score_count": 3,
+          "score_sum": 10
+        }
+      ]
+    },
+    {
+      "id": "VALID05",
+      "sql": "SELECT COUNT(i.invitation_id) AS eligible_count, COALESCE(SUM(CASE WHEN r.status='completed' AND r.completed_at < :end THEN 1 ELSE 0 END),0) AS completed_count, COALESCE(SUM(CASE WHEN r.status='completed' AND r.completed_at < :end AND a.score IS NOT NULL THEN 1 ELSE 0 END),0) AS valid_score_count, COALESCE(SUM(CASE WHEN r.status='completed' AND r.completed_at < :end AND a.score IS NOT NULL THEN a.score ELSE 0 END),0) AS score_sum FROM invitations i LEFT JOIN responses r ON r.invitation_id=i.invitation_id LEFT JOIN questions q ON q.survey_id=i.survey_id AND q.item_key='satisfaction' LEFT JOIN answers a ON a.response_id=r.response_id AND a.question_id=q.question_id WHERE i.eligible=1 AND i.invited_at >= :start AND i.invited_at < :end AND i.survey_id = :survey_id",
+      "metric_id": "satisfaction_mean",
+      "scope": {
+        "survey": 1,
+        "period": {
+          "start": "2026-08-01T00:00:00Z",
+          "end": "2026-09-01T00:00:00Z"
+        }
+      },
+      "parameters": {
+        "start": "2026-08-01T00:00:00Z",
+        "end": "2026-09-01T00:00:00Z",
+        "survey_id": 1
+      },
+      "expected_rows": [
+        {
+          "eligible_count": 9,
+          "completed_count": 5,
+          "valid_score_count": 3,
+          "score_sum": 10
+        }
+      ]
+    }
+  ]
+}

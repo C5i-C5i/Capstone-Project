@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "runs": [
+    {
+      "ok": true,
+      "checks": [
+        "closed by default with visible icon",
+        "composer moved into popup",
+        "no automatic microphone access",
+        "icon opens modal and focuses question",
+        "voice asks consent then starts",
+        "dictation appends editable transcript without sending",
+        "stop releases draft editing",
+        "close stops mic and restores focus",
+        "reopening preserves draft",
+        "permission denial explained",
+        "pending blocks duplicate requests",
+        "selected filters sent to existing endpoint",
+        "answer stays in modal",
+        "real result retains SQL evidence",
+        "SQL anchors are isolated from dashboard",
+        "print isolates selected result",
+        "example fills question without navigation",
+        "network failure preserves draft and explains retry",
+        "guided example appears inside popup",
+        "memory bounded with explicit notice",
+        "no duplicate DOM IDs",
+        "dictation respects question length"
+      ],
+      "mode": "supported"
+    },
+    {
+      "ok": true,
+      "checks": [
+        "unsupported voice stays disabled",
+        "typing fallback explained",
+        "popup still opens without speech support",
+        "typing remains available"
+      ],
+      "mode": "unsupported"
+    },
+    {
+      "ok": true,
+      "checks": [
+        "application scripts blocked by CSP; inline native form remains visible; floating icon hidden"
+      ],
+      "mode": "no-javascript"
+    }
+  ],
+  "browser": "Installed Microsoft Edge headless",
+  "recognition": "mock; no audio captured",
+  "transport": "mock fetch; actual SQLite guided answer HTML",
+  "database_unchanged": true
+}

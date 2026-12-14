@@ -1,0 +1,53 @@
+{
+  "browser": "Installed Edge headless",
+  "source": "final actual HTTP /main HTML; local review probe only",
+  "html_sha256": "69541de1d16afad0108081cdce07b3e5aa00731433a4298d68c48a8be6b14585",
+  "mobile_method": "320 CSS px iframe with readiness polling",
+  "runs": [
+    {
+      "mode": "after",
+      "viewport": 1416,
+      "pageWidth": 1401,
+      "bodySize": "16px",
+      "lightPanels": true,
+      "labelColor": "rgb(71, 85, 105)",
+      "placeholderColor": "rgb(71, 85, 105)",
+      "noticeVisible": true,
+      "dialogOpen": false,
+      "ok": true,
+      "exit": 0,
+      "screenshot": "ui-after.png",
+      "created": true
+    },
+    {
+      "mode": "panel",
+      "viewport": 1416,
+      "pageWidth": 1401,
+      "bodySize": "16px",
+      "lightPanels": true,
+      "labelColor": "rgb(71, 85, 105)",
+      "placeholderColor": "rgb(71, 85, 105)",
+      "noticeVisible": true,
+      "dialogOpen": true,
+      "ok": true,
+      "exit": 0,
+      "screenshot": "ui-panel.png",
+      "created": true
+    },
+    {
+      "mode": "mobile-320",
+      "viewport": 320,
+      "pageWidth": 320,
+      "bodySize": "16px",
+      "lightPanels": true,
+      "labelColor": "rgb(71, 85, 105)",
+      "placeholderColor": "rgb(71, 85, 105)",
+      "noticeVisible": true,
+      "dialogOpen": false,
+      "ok": true,
+      "exit": 0,
+      "screenshot": "ui-mobile-320.png",
+      "created": true
+    }
+  ]
+}
